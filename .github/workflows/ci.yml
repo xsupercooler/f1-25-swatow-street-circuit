@@ -1,0 +1,73 @@
+name: Repository Integrity & Lint
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Syntax-check all Python scripts
+        run: |
+          python - <<'PY'
+          import pathlib, py_compile, sys
+
+          scripts = sorted(pathlib.Path("scripts").rglob("*.py"))
+          assert scripts, "No Python scripts found under scripts/"
+          errors = []
+          for path in scripts:
+              try:
+                  py_compile.compile(str(path), doraise=True)
+              except Exception as exc:
+                  errors.append((str(path), str(exc)))
+          print(f"Checked {len(scripts)} Python scripts; errors={len(errors)}")
+          if errors:
+              for p, e in errors:
+                  print(f"ERROR in {p}: {e}", file=sys.stderr)
+              sys.exit(1)
+          PY
+
+      - name: Validate JSON definitions & release verification manifest
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+
+          json_files = [
+              *sorted(pathlib.Path("track-definition").rglob("*.json")),
+              *sorted(pathlib.Path("release").glob("release-verify-*.json")),
+          ]
+          assert json_files, "No JSON files found to validate"
+          for path in json_files:
+              with path.open("r", encoding="utf-8") as f:
+                  json.load(f)
+          print(f"Validated {len(json_files)} JSON files cleanly.")
+
+          ver_path = pathlib.Path("release/release-verify-v1.0.0.json")
+          rep = json.loads(ver_path.read_text(encoding="utf-8"))
+          assert rep["status"] == "PASS"
+          assert rep["standalone_zero_dependency"] is True
+          assert rep["requires"] == []
+          assert rep["traeger_byte_hits_remaining"] == 0
+          assert rep["empty_draws"] == 0
+          print("Release verification manifest v1.0.0 checks PASSED.")
+          PY
+
+      - name: Verify open-source governance files
+        run: |
+          test -f LICENSE
+          test -f README.md
+          test -f CHANGELOG.md
+          test -f CONTRIBUTING.md
+          test -f SECURITY.md
+          echo "All OSS governance files present."

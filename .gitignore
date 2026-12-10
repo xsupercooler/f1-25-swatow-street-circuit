@@ -1,0 +1,27 @@
+# Large compiled releases & binaries (distributed via Swofty & GitHub Releases)
+release/*.zip
+release/*.erp
+release/swofty-publish/*.png
+
+# Local 3D source models, raw elevation DEMs, binary meshes & large toolchains
+assets/models/*.glb
+assets/models/*.blend
+*.glb
+*.obj
+*.npz
+docs/reference/elevation/*.tif
+tools/Mapeditor-0.6.0/
+tools/python-deps/
+
+# Local Swofty runtime & user game profiles/saves
+runtime/
+.sp/
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.log
+.DS_Store
+Thumbs.db
