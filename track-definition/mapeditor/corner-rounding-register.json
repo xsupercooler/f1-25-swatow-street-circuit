@@ -1,0 +1,661 @@
+{
+  "source_sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+  "corners": [
+    {
+      "osm_node_id": 5048947368,
+      "wgs84": [
+        116.682329,
+        23.3538459
+      ],
+      "source_station_m": 349.313671,
+      "road_before": "海滨路",
+      "road_after": "新兴路",
+      "source_deflection_deg": 93.79494763776918,
+      "source_apex_to_curve_m": 4.150832172399786,
+      "curve_to_source_max_within25m_m": 2.7712744008078363,
+      "source_to_curve_max_within25m_m": 3.9216375480043246,
+      "derived_min_raw_radius_within25m_m": 5.979851143916992,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947676,
+      "wgs84": [
+        116.6818826,
+        23.3575588
+      ],
+      "source_station_m": 765.382299,
+      "road_before": "新兴路",
+      "road_after": "外马路",
+      "source_deflection_deg": 75.26698720745473,
+      "source_apex_to_curve_m": 2.1806517065724074,
+      "curve_to_source_max_within25m_m": 1.441486294526423,
+      "source_to_curve_max_within25m_m": 1.9272549531489345,
+      "derived_min_raw_radius_within25m_m": 5.411373761046731,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5352677780,
+      "wgs84": [
+        116.6787563,
+        23.3575747
+      ],
+      "source_station_m": 1085.683082,
+      "road_before": "外马路",
+      "road_after": "外马路",
+      "source_deflection_deg": 17.72718605393716,
+      "source_apex_to_curve_m": 0.7160958799373783,
+      "curve_to_source_max_within25m_m": 2.0209906077131983,
+      "source_to_curve_max_within25m_m": 3.5722153373407024,
+      "derived_min_raw_radius_within25m_m": 5.982268182464308,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947381,
+      "wgs84": [
+        116.678537,
+        23.3576569
+      ],
+      "source_station_m": 1109.891524,
+      "road_before": "外马路",
+      "road_after": "公园路",
+      "source_deflection_deg": 90.22887295310454,
+      "source_apex_to_curve_m": 3.6152485004203823,
+      "curve_to_source_max_within25m_m": 2.4009570672594007,
+      "source_to_curve_max_within25m_m": 3.5722153373407024,
+      "derived_min_raw_radius_within25m_m": 5.59727394735854,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408904,
+      "wgs84": [
+        116.6794193,
+        23.3596186
+      ],
+      "source_station_m": 1346.151221,
+      "road_before": "公园路",
+      "road_after": "公园路",
+      "source_deflection_deg": 41.00177235427241,
+      "source_apex_to_curve_m": 1.122836467037167,
+      "curve_to_source_max_within25m_m": 0.9611227282761807,
+      "source_to_curve_max_within25m_m": 1.0526968432220576,
+      "derived_min_raw_radius_within25m_m": 12.813618773005064,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408921,
+      "wgs84": [
+        116.6793271,
+        23.3621682
+      ],
+      "source_station_m": 1630.628958,
+      "road_before": "公园路",
+      "road_after": "月眉路主路",
+      "source_deflection_deg": 78.26607534964036,
+      "source_apex_to_curve_m": 2.229755304281336,
+      "curve_to_source_max_within25m_m": 1.607201928498984,
+      "source_to_curve_max_within25m_m": 2.035836618741117,
+      "derived_min_raw_radius_within25m_m": 5.405625741535979,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5509806663,
+      "wgs84": [
+        116.6772287,
+        23.3626356
+      ],
+      "source_station_m": 1852.379667,
+      "road_before": "月眉路主路",
+      "road_after": "月眉路主路",
+      "source_deflection_deg": 17.54567828580567,
+      "source_apex_to_curve_m": 0.49155225482117276,
+      "curve_to_source_max_within25m_m": 0.4295813783603454,
+      "source_to_curve_max_within25m_m": 0.4217004656819908,
+      "derived_min_raw_radius_within25m_m": 31.774378037237813,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408941,
+      "wgs84": [
+        116.6764384,
+        23.3633216
+      ],
+      "source_station_m": 1963.533647,
+      "road_before": "月眉路主路",
+      "road_after": "月眉路主路",
+      "source_deflection_deg": 27.47723371762594,
+      "source_apex_to_curve_m": 0.7652879363386463,
+      "curve_to_source_max_within25m_m": 0.6626772379549423,
+      "source_to_curve_max_within25m_m": 0.6788218235530133,
+      "derived_min_raw_radius_within25m_m": 20.140412779827116,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408949,
+      "wgs84": [
+        116.6758099,
+        23.3649852
+      ],
+      "source_station_m": 2159.54788,
+      "road_before": "月眉路主路",
+      "road_after": "韩堤路",
+      "source_deflection_deg": 27.55708491522813,
+      "source_apex_to_curve_m": 0.7635442157815212,
+      "curve_to_source_max_within25m_m": 1.2484332254525572,
+      "source_to_curve_max_within25m_m": 1.707583884205833,
+      "derived_min_raw_radius_within25m_m": 6.733071499887191,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5134481868,
+      "wgs84": [
+        116.6756507,
+        23.365123
+      ],
+      "source_station_m": 2181.909244,
+      "road_before": "韩堤路",
+      "road_after": "韩堤路",
+      "source_deflection_deg": 64.48057122704873,
+      "source_apex_to_curve_m": 1.7119474008185736,
+      "curve_to_source_max_within25m_m": 1.2484332254525572,
+      "source_to_curve_max_within25m_m": 1.707583884205833,
+      "derived_min_raw_radius_within25m_m": 6.733071499887191,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408948,
+      "wgs84": [
+        116.673993,
+        23.364241
+      ],
+      "source_station_m": 2377.987217,
+      "road_before": "韩堤路",
+      "road_after": "民权路",
+      "source_deflection_deg": 55.40501598560119,
+      "source_apex_to_curve_m": 1.49366778113422,
+      "curve_to_source_max_within25m_m": 1.0916678875913126,
+      "source_to_curve_max_within25m_m": 1.4492902163102181,
+      "derived_min_raw_radius_within25m_m": 8.568875279686655,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408932,
+      "wgs84": [
+        116.673885,
+        23.3626211
+      ],
+      "source_station_m": 2558.651144,
+      "road_before": "民权路",
+      "road_after": "瑞平路",
+      "source_deflection_deg": 91.03604127313038,
+      "source_apex_to_curve_m": 3.3828997440591513,
+      "curve_to_source_max_within25m_m": 2.1764759011208414,
+      "source_to_curve_max_within25m_m": 3.2084609356574654,
+      "derived_min_raw_radius_within25m_m": 5.793419480845896,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408930,
+      "wgs84": [
+        116.6739735,
+        23.3626176
+      ],
+      "source_station_m": 2567.704226,
+      "road_before": "瑞平路",
+      "road_after": "瑞平路",
+      "source_deflection_deg": 16.684966613909683,
+      "source_apex_to_curve_m": 0.48653087820234425,
+      "curve_to_source_max_within25m_m": 2.1764759011208414,
+      "source_to_curve_max_within25m_m": 3.2084609356574654,
+      "derived_min_raw_radius_within25m_m": 5.793419480845896,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408920,
+      "wgs84": [
+        116.6753733,
+        23.3620813
+      ],
+      "source_station_m": 2723.012229,
+      "road_before": "瑞平路",
+      "road_after": "中山一横路",
+      "source_deflection_deg": 64.77859544288036,
+      "source_apex_to_curve_m": 1.7253890566969747,
+      "curve_to_source_max_within25m_m": 1.2187662589792416,
+      "source_to_curve_max_within25m_m": 1.6535492786376764,
+      "derived_min_raw_radius_within25m_m": 6.785812771408567,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947344,
+      "wgs84": [
+        116.6753537,
+        23.3610027
+      ],
+      "source_station_m": 2843.09814,
+      "road_before": "中山一横路",
+      "road_after": "中山中路",
+      "source_deflection_deg": 83.30018622289388,
+      "source_apex_to_curve_m": 2.778383586630188,
+      "curve_to_source_max_within25m_m": 1.7706375063659388,
+      "source_to_curve_max_within25m_m": 2.6284218423694634,
+      "derived_min_raw_radius_within25m_m": 5.496767933278602,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947671,
+      "wgs84": [
+        116.6723518,
+        23.3608146
+      ],
+      "source_station_m": 3151.165632,
+      "road_before": "中山中路",
+      "road_after": "金凤坛机动车环",
+      "source_deflection_deg": 61.2752032340459,
+      "source_apex_to_curve_m": 2.0007741832091557,
+      "curve_to_source_max_within25m_m": 1.5179244116694415,
+      "source_to_curve_max_within25m_m": 1.8430962778889755,
+      "derived_min_raw_radius_within25m_m": 10.02537721049237,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1316036850,
+      "wgs84": [
+        116.6722229,
+        23.3609678
+      ],
+      "source_station_m": 3173.16862,
+      "road_before": "金凤坛机动车环",
+      "road_after": "金凤坛机动车环",
+      "source_deflection_deg": 16.891895782566937,
+      "source_apex_to_curve_m": 0.6070488351924831,
+      "curve_to_source_max_within25m_m": 2.0419304593254113,
+      "source_to_curve_max_within25m_m": 2.950664234937325,
+      "derived_min_raw_radius_within25m_m": 5.313054918492849,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947596,
+      "wgs84": [
+        116.672132,
+        23.3610001
+      ],
+      "source_station_m": 3183.130151,
+      "road_before": "金凤坛机动车环",
+      "road_after": "民族路",
+      "source_deflection_deg": 89.51511301698561,
+      "source_apex_to_curve_m": 3.139135888057578,
+      "curve_to_source_max_within25m_m": 2.0419304593254113,
+      "source_to_curve_max_within25m_m": 2.950664234937325,
+      "derived_min_raw_radius_within25m_m": 5.313054918492849,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947674,
+      "wgs84": [
+        116.6727767,
+        23.3626173
+      ],
+      "source_station_m": 3374.847296,
+      "road_before": "民族路",
+      "road_after": "民族路",
+      "source_deflection_deg": 15.845414539306324,
+      "source_apex_to_curve_m": 0.44265974916379736,
+      "curve_to_source_max_within25m_m": 0.3918624763634732,
+      "source_to_curve_max_within25m_m": 0.442558668711944,
+      "derived_min_raw_radius_within25m_m": 35.717479463709836,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947398,
+      "wgs84": [
+        116.6727626,
+        23.3640829
+      ],
+      "source_station_m": 3538.410089,
+      "road_before": "民族路",
+      "road_after": "韩堤路",
+      "source_deflection_deg": 98.81632238520737,
+      "source_apex_to_curve_m": 4.601917333125902,
+      "curve_to_source_max_within25m_m": 2.7237021761127824,
+      "source_to_curve_max_within25m_m": 4.281296188177931,
+      "derived_min_raw_radius_within25m_m": 5.315810922681825,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 736886419,
+      "wgs84": [
+        116.670118,
+        23.3627025
+      ],
+      "source_station_m": 3850.03079,
+      "road_before": "韩堤路",
+      "road_after": "福平路",
+      "source_deflection_deg": 74.62583984696079,
+      "source_apex_to_curve_m": 2.128771189393552,
+      "curve_to_source_max_within25m_m": 1.6327722824845619,
+      "source_to_curve_max_within25m_m": 2.002922090222785,
+      "derived_min_raw_radius_within25m_m": 5.461513542340225,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342911,
+      "wgs84": [
+        116.6702006,
+        23.3606458
+      ],
+      "source_station_m": 4079.805451,
+      "road_before": "福平路",
+      "road_after": "镇平路",
+      "source_deflection_deg": 85.68154615402139,
+      "source_apex_to_curve_m": 3.0372788336015155,
+      "curve_to_source_max_within25m_m": 2.0739740977673633,
+      "source_to_curve_max_within25m_m": 3.031497358582572,
+      "derived_min_raw_radius_within25m_m": 5.514627756802116,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947548,
+      "wgs84": [
+        116.6685089,
+        23.3605769
+      ],
+      "source_station_m": 4253.018313,
+      "road_before": "镇平路",
+      "road_after": "镇平路",
+      "source_deflection_deg": 28.013707005577125,
+      "source_apex_to_curve_m": 1.446525934828917,
+      "curve_to_source_max_within25m_m": 3.3400344023811672,
+      "source_to_curve_max_within25m_m": 6.4113250201062,
+      "derived_min_raw_radius_within25m_m": 5.56490840554896,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1316037178,
+      "wgs84": [
+        116.6683846,
+        23.3606338
+      ],
+      "source_station_m": 4267.21332,
+      "road_before": "镇平路",
+      "road_after": "同平路",
+      "source_deflection_deg": 115.07781871825355,
+      "source_apex_to_curve_m": 6.762353296004728,
+      "curve_to_source_max_within25m_m": 3.3400344023811672,
+      "source_to_curve_max_within25m_m": 6.4113250201062,
+      "derived_min_raw_radius_within25m_m": 5.56490840554896,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408879,
+      "wgs84": [
+        116.6684114,
+        23.3579694
+      ],
+      "source_station_m": 4564.23424,
+      "road_before": "同平路",
+      "road_after": "升平路",
+      "source_deflection_deg": 88.08388324932605,
+      "source_apex_to_curve_m": 3.3980149843300516,
+      "curve_to_source_max_within25m_m": 2.1175589512577297,
+      "source_to_curve_max_within25m_m": 3.0937482225603063,
+      "derived_min_raw_radius_within25m_m": 5.8077886358198905,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342825,
+      "wgs84": [
+        116.6693158,
+        23.3579702
+      ],
+      "source_station_m": 4656.663901,
+      "road_before": "升平路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 124.77010338685605,
+      "source_apex_to_curve_m": 5.853493259708492,
+      "curve_to_source_max_within25m_m": 2.4110456198351407,
+      "source_to_curve_max_within25m_m": 5.738819297976552,
+      "derived_min_raw_radius_within25m_m": 4.525016410209705,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342822,
+      "wgs84": [
+        116.6692792,
+        23.3579217
+      ],
+      "source_station_m": 4663.232053,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 20.092790160369688,
+      "source_apex_to_curve_m": 0.3249690168670799,
+      "curve_to_source_max_within25m_m": 2.4110456198351407,
+      "source_to_curve_max_within25m_m": 5.738819297976552,
+      "derived_min_raw_radius_within25m_m": 4.525016410209705,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342821,
+      "wgs84": [
+        116.6692634,
+        23.3578661
+      ],
+      "source_station_m": 4669.628589,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 19.47592052132218,
+      "source_apex_to_curve_m": 1.5506158534010728,
+      "curve_to_source_max_within25m_m": 2.4110456198351407,
+      "source_to_curve_max_within25m_m": 5.738819297976552,
+      "derived_min_raw_radius_within25m_m": 4.525016410209705,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342817,
+      "wgs84": [
+        116.6692687,
+        23.3578088
+      ],
+      "source_station_m": 4676.030153,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 19.595120245854833,
+      "source_apex_to_curve_m": 1.8479544916103545,
+      "curve_to_source_max_within25m_m": 2.4110456198351407,
+      "source_to_curve_max_within25m_m": 5.738819297976552,
+      "derived_min_raw_radius_within25m_m": 4.525016410209705,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342816,
+      "wgs84": [
+        116.6692946,
+        23.3577565
+      ],
+      "source_station_m": 4682.425643,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 19.454269922984388,
+      "source_apex_to_curve_m": 1.7188568581093457,
+      "curve_to_source_max_within25m_m": 2.3730538365133937,
+      "source_to_curve_max_within25m_m": 4.833604645917553,
+      "derived_min_raw_radius_within25m_m": 4.525016410209705,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342815,
+      "wgs84": [
+        116.669338,
+        23.3577151
+      ],
+      "source_station_m": 4688.821962,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 19.57811216049307,
+      "source_apex_to_curve_m": 1.3575515304107697,
+      "curve_to_source_max_within25m_m": 2.3730538365133937,
+      "source_to_curve_max_within25m_m": 3.6369894847126742,
+      "derived_min_raw_radius_within25m_m": 5.434977445236133,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342814,
+      "wgs84": [
+        116.6693941,
+        23.3576894
+      ],
+      "source_station_m": 4695.229525,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 19.51895763895201,
+      "source_apex_to_curve_m": 0.18929057084377424,
+      "curve_to_source_max_within25m_m": 2.3730538365133937,
+      "source_to_curve_max_within25m_m": 3.6369894847126742,
+      "derived_min_raw_radius_within25m_m": 5.434977445236133,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408873,
+      "wgs84": [
+        116.6694562,
+        23.3576824
+      ],
+      "source_station_m": 4701.6238,
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "安平路",
+      "source_deflection_deg": 100.03491221255577,
+      "source_apex_to_curve_m": 3.7615509854971934,
+      "curve_to_source_max_within25m_m": 2.3730538365133937,
+      "source_to_curve_max_within25m_m": 3.6369894847126742,
+      "derived_min_raw_radius_within25m_m": 5.434977445236133,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408866,
+      "wgs84": [
+        116.669323,
+        23.3573578
+      ],
+      "source_station_m": 4740.314979,
+      "road_before": "安平路",
+      "road_after": "安平路",
+      "source_deflection_deg": 17.059281561223575,
+      "source_apex_to_curve_m": 0.5210923901482865,
+      "curve_to_source_max_within25m_m": 0.4774055980625302,
+      "source_to_curve_max_within25m_m": 0.45345717479430203,
+      "derived_min_raw_radius_within25m_m": 35.527794711183176,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408859,
+      "wgs84": [
+        116.6682992,
+        23.3566818
+      ],
+      "source_station_m": 4870.878786,
+      "road_before": "安平路",
+      "road_after": "居平路",
+      "source_deflection_deg": 101.36229104511834,
+      "source_apex_to_curve_m": 6.5915633894459456,
+      "curve_to_source_max_within25m_m": 3.945009217668627,
+      "source_to_curve_max_within25m_m": 6.515375133702627,
+      "derived_min_raw_radius_within25m_m": 9.378947902690523,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408844,
+      "wgs84": [
+        116.6699875,
+        23.3560246
+      ],
+      "source_station_m": 5070.482762,
+      "road_before": "居平路",
+      "road_after": "外马路",
+      "source_deflection_deg": 127.33021379176967,
+      "source_apex_to_curve_m": 7.699234625268333,
+      "curve_to_source_max_within25m_m": 3.0964967072307457,
+      "source_to_curve_max_within25m_m": 7.446370052178211,
+      "derived_min_raw_radius_within25m_m": 4.339317051258292,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5171342732,
+      "wgs84": [
+        116.6698826,
+        23.3559105
+      ],
+      "source_station_m": 5087.103967,
+      "road_before": "外马路",
+      "road_after": "外马路",
+      "source_deflection_deg": 25.697852637023736,
+      "source_apex_to_curve_m": 0.6856543144045747,
+      "curve_to_source_max_within25m_m": 3.0964967072307457,
+      "source_to_curve_max_within25m_m": 7.446370052178211,
+      "derived_min_raw_radius_within25m_m": 4.339317051258292,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 1603408833,
+      "wgs84": [
+        116.6696107,
+        23.3549995
+      ],
+      "source_station_m": 5192.996124,
+      "road_before": "外马路",
+      "road_after": "外马路",
+      "source_deflection_deg": 23.70391854847454,
+      "source_apex_to_curve_m": 0.6600033881915461,
+      "curve_to_source_max_within25m_m": 0.594127187548436,
+      "source_to_curve_max_within25m_m": 0.6148083400311735,
+      "derived_min_raw_radius_within25m_m": 23.54925781159163,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5472455868,
+      "wgs84": [
+        116.6696685,
+        23.3538134
+      ],
+      "source_station_m": 5325.164247,
+      "road_before": "外马路",
+      "road_after": "招商横路",
+      "source_deflection_deg": 90.50276987423666,
+      "source_apex_to_curve_m": 3.401701138737027,
+      "curve_to_source_max_within25m_m": 2.347794293470877,
+      "source_to_curve_max_within25m_m": 3.1303436967320843,
+      "derived_min_raw_radius_within25m_m": 5.334861170452928,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5472455867,
+      "wgs84": [
+        116.6716922,
+        23.3539125
+      ],
+      "source_station_m": 5532.280256,
+      "road_before": "招商横路",
+      "road_after": "招商路",
+      "source_deflection_deg": 89.08737882762311,
+      "source_apex_to_curve_m": 3.3753044609070963,
+      "curve_to_source_max_within25m_m": 2.193573533301912,
+      "source_to_curve_max_within25m_m": 3.0585274524842414,
+      "derived_min_raw_radius_within25m_m": 5.438220626416521,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    },
+    {
+      "osm_node_id": 5048947595,
+      "wgs84": [
+        116.6718091,
+        23.3523662
+      ],
+      "source_station_m": 5704.827693,
+      "road_before": "招商路",
+      "road_after": "海滨路",
+      "source_deflection_deg": 98.87704239758877,
+      "source_apex_to_curve_m": 4.807841657865141,
+      "curve_to_source_max_within25m_m": 3.060301467503907,
+      "source_to_curve_max_within25m_m": 4.740990570752044,
+      "derived_min_raw_radius_within25m_m": 5.74439803482993,
+      "status": "Derived technical rounding; street-view clearance and driving behaviour not accepted yet"
+    }
+  ]
+}

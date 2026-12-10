@@ -1,0 +1,19 @@
+{
+  "canonical_source": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+  "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+  "original_transform": {
+    "scale": 1.0,
+    "input_axes": "x=east,z=-north,y=up",
+    "input_bbox_centre_xz_m": [
+      -228.45261899999997,
+      -599.483288
+    ],
+    "rotation_deg": 19.448999999999863,
+    "world_offset_xz_m": [
+      133.65035210996479,
+      -39.53796513946713
+    ],
+    "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+  },
+  "no_source_write": true
+}

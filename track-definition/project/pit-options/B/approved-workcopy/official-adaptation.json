@@ -1,0 +1,452 @@
+{
+  "vorlage_boxeneinfahrt_main": 0.9644434210923567,
+  "boxenlinie_verlaengert": [
+    303.4423820115167,
+    196.12156111134072,
+    959.9879678700781
+  ],
+  "kurven_begrenzt": {
+    "vorher": 30,
+    "nachher": 15,
+    "grenze_bremslinien": 15,
+    "zusammengelegt": [
+      {
+        "gerade_fortschritt": 0.0,
+        "ende_gate": 307,
+        "anfang_gate": 307
+      },
+      {
+        "gerade_fortschritt": 0.0,
+        "ende_gate": 331,
+        "anfang_gate": 331
+      },
+      {
+        "gerade_fortschritt": 0.00236,
+        "ende_gate": 308,
+        "anfang_gate": 309
+      },
+      {
+        "gerade_fortschritt": 0.00236,
+        "ende_gate": 209,
+        "anfang_gate": 210
+      },
+      {
+        "gerade_fortschritt": 0.00237,
+        "ende_gate": 318,
+        "anfang_gate": 319
+      },
+      {
+        "gerade_fortschritt": 0.00237,
+        "ende_gate": 338,
+        "anfang_gate": 339
+      },
+      {
+        "gerade_fortschritt": 0.00473,
+        "ende_gate": 333,
+        "anfang_gate": 335
+      },
+      {
+        "gerade_fortschritt": 0.00711,
+        "ende_gate": 302,
+        "anfang_gate": 305
+      },
+      {
+        "gerade_fortschritt": 0.01184,
+        "ende_gate": 124,
+        "anfang_gate": 129
+      },
+      {
+        "gerade_fortschritt": 0.01421,
+        "ende_gate": 181,
+        "anfang_gate": 187
+      },
+      {
+        "gerade_fortschritt": 0.01658,
+        "ende_gate": 341,
+        "anfang_gate": 348
+      },
+      {
+        "gerade_fortschritt": 0.01895,
+        "ende_gate": 224,
+        "anfang_gate": 232
+      },
+      {
+        "gerade_fortschritt": 0.02131,
+        "ende_gate": 272,
+        "anfang_gate": 281
+      },
+      {
+        "gerade_fortschritt": 0.02132,
+        "ende_gate": 170,
+        "anfang_gate": 179
+      },
+      {
+        "gerade_fortschritt": 0.02132,
+        "ende_gate": 364,
+        "anfang_gate": 373
+      }
+    ]
+  },
+  "bremslinien_kurven": {
+    "kurven": 15,
+    "mit_generator_bremse": 14,
+    "regel": "frühestes Gate mit ≥ 92 % der Scheitelkrümmung",
+    "lage": [
+      {
+        "gate": 23,
+        "gates_vor_scheitel": 0,
+        "radius_m": 26.9,
+        "scheitel_radius_m": 26.9
+      },
+      {
+        "gate": 51,
+        "gates_vor_scheitel": 0,
+        "radius_m": 27.7,
+        "scheitel_radius_m": 27.7
+      },
+      {
+        "gate": 73,
+        "gates_vor_scheitel": 0,
+        "radius_m": 24.4,
+        "scheitel_radius_m": 24.4
+      },
+      {
+        "gate": 108,
+        "gates_vor_scheitel": 0,
+        "radius_m": 31.5,
+        "scheitel_radius_m": 31.5
+      },
+      {
+        "gate": 125,
+        "gates_vor_scheitel": 0,
+        "radius_m": 194.6,
+        "scheitel_radius_m": 194.6
+      },
+      {
+        "gate": 144,
+        "gates_vor_scheitel": 0,
+        "radius_m": 31.9,
+        "scheitel_radius_m": 31.9
+      },
+      {
+        "gate": 157,
+        "gates_vor_scheitel": 0,
+        "radius_m": 61.6,
+        "scheitel_radius_m": 61.6
+      },
+      {
+        "gate": 188,
+        "gates_vor_scheitel": 0,
+        "radius_m": 28.9,
+        "scheitel_radius_m": 28.9
+      },
+      {
+        "gate": 209,
+        "gates_vor_scheitel": 1,
+        "radius_m": 38.3,
+        "scheitel_radius_m": 35.6
+      },
+      {
+        "gate": 234,
+        "gates_vor_scheitel": 0,
+        "radius_m": 21.7,
+        "scheitel_radius_m": 21.7
+      },
+      {
+        "gate": 254,
+        "gates_vor_scheitel": 0,
+        "radius_m": 37.4,
+        "scheitel_radius_m": 37.4
+      },
+      {
+        "gate": 282,
+        "gates_vor_scheitel": 0,
+        "radius_m": 25.6,
+        "scheitel_radius_m": 25.6
+      },
+      {
+        "gate": 332,
+        "gates_vor_scheitel": 1,
+        "radius_m": 17.1,
+        "scheitel_radius_m": 16.7
+      },
+      {
+        "gate": 374,
+        "gates_vor_scheitel": 0,
+        "radius_m": 24.3,
+        "scheitel_radius_m": 24.3
+      },
+      {
+        "gate": 89,
+        "gates_vor_scheitel": 0,
+        "radius_m": 225.3,
+        "scheitel_radius_m": 225.3
+      }
+    ]
+  },
+  "bremslinien": [
+    {
+      "id": 0,
+      "gate": 23,
+      "fortschritt": 0.0544,
+      "box": false
+    },
+    {
+      "id": 10,
+      "gate": 51,
+      "fortschritt": 0.1206,
+      "box": false
+    },
+    {
+      "id": 20,
+      "gate": 73,
+      "fortschritt": 0.1727,
+      "box": false
+    },
+    {
+      "id": 30,
+      "gate": 89,
+      "fortschritt": 0.2105,
+      "box": false
+    },
+    {
+      "id": 40,
+      "gate": 108,
+      "fortschritt": 0.2555,
+      "box": false
+    },
+    {
+      "id": 50,
+      "gate": 125,
+      "fortschritt": 0.2957,
+      "box": false
+    },
+    {
+      "id": 60,
+      "gate": 144,
+      "fortschritt": 0.3407,
+      "box": false
+    },
+    {
+      "id": 70,
+      "gate": 157,
+      "fortschritt": 0.3714,
+      "box": false
+    },
+    {
+      "id": 80,
+      "gate": 188,
+      "fortschritt": 0.4447,
+      "box": false
+    },
+    {
+      "id": 90,
+      "gate": 209,
+      "fortschritt": 0.4943,
+      "box": false
+    },
+    {
+      "id": 100,
+      "gate": 234,
+      "fortschritt": 0.5533,
+      "box": false
+    },
+    {
+      "id": 110,
+      "gate": 254,
+      "fortschritt": 0.6007,
+      "box": false
+    },
+    {
+      "id": 120,
+      "gate": 282,
+      "fortschritt": 0.6668,
+      "box": false
+    },
+    {
+      "id": 130,
+      "gate": 332,
+      "fortschritt": 0.7849,
+      "box": false
+    },
+    {
+      "id": 135,
+      "gate": 374,
+      "fortschritt": 0.884,
+      "box": false
+    },
+    {
+      "id": 909,
+      "gate": 423,
+      "fortschritt": 0.3161,
+      "box": true
+    },
+    {
+      "id": 910,
+      "gate": 426,
+      "fortschritt": 0.3625,
+      "box": true
+    },
+    {
+      "id": 911,
+      "gate": 460,
+      "fortschritt": 0.8844,
+      "box": true
+    }
+  ],
+  "x_mode_eigene": false,
+  "zeitfahren_angepasst": {
+    "rollingstart_tt": [
+      0.8164,
+      0.8788
+    ],
+    "tt_invalidate_lap": [
+      0.8715,
+      1.0
+    ],
+    "safety_car_main": [
+      0.0,
+      0.0749
+    ],
+    "safety_car_player_control_countdown": [
+      0.8311,
+      0.0
+    ],
+    "rollingstart_fly": [
+      0.6768,
+      0.7473
+    ],
+    "rollingstart_osq": [
+      0.8861,
+      0.0
+    ],
+    "ers_override_detection_1": [
+      0.9109,
+      0.9127
+    ],
+    "ers_override_activation_1": [
+      0.9446,
+      0.9468
+    ],
+    "x_mode_1": [
+      0.9611,
+      0.0705
+    ],
+    "x_mode_2": [
+      0.1814,
+      0.2402
+    ],
+    "ai_flying_lap_trigger": [
+      0.8215,
+      0.8516
+    ]
+  },
+  "tm": {
+    "zonen": 117,
+    "aus_generator": 21,
+    "entfernt": {
+      "crowd_excitement_zone": 4
+    },
+    "boxenabbildung": [
+      0.3161,
+      0.379,
+      0.7328,
+      0.8999
+    ]
+  },
+  "boxen_korrektur": {
+    "rand_min_m": 2.0,
+    "einfahrt_ab_m": 357.6,
+    "ts_box_volumes": [
+      15,
+      25
+    ],
+    "haupt_tore_aussen_begrenzt": 136,
+    "einfahrtszonen_verschoben_m": {
+      "pitlane_entry_zone": [
+        357.6,
+        363.8
+      ],
+      "pitlane_entry_osd": [
+        357.6,
+        363.8
+      ],
+      "pit_safety_car_exemption": [
+        357.6,
+        763.9
+      ],
+      "lockup_zone_pit": [
+        357.6,
+        388.2
+      ],
+      "pit_entry": [
+        357.6,
+        364.9
+      ]
+    },
+    "box_kurven_gates": [
+      [
+        423,
+        426
+      ],
+      [
+        427,
+        450
+      ],
+      [
+        451,
+        460
+      ]
+    ],
+    "box_kurven_m": [
+      [
+        303.4,
+        348.0
+      ],
+      [
+        362.8,
+        704.5
+      ],
+      [
+        719.3,
+        849.0
+      ]
+    ],
+    "box_bremslinien": {
+      "909": [
+        425,
+        333.1
+      ],
+      "910": [
+        427,
+        362.8
+      ],
+      "911": [
+        453,
+        749.0
+      ]
+    },
+    "pair": [
+      451,
+      22
+    ]
+  },
+  "plaetze": {
+    "vehicles": 62,
+    "vehicles_myteam": 4,
+    "vehicles_current_myteam": 6,
+    "safety_car": 1
+  },
+  "garagen_vorlage_abstand_zur_box_m": [
+    1.49,
+    8.23
+  ],
+  "box_extrapoliert": [
+    12
+  ],
+  "garagen": {
+    "gebaeude": true,
+    "seite": "rechts",
+    "f1garage_gedreht_180": false
+  }
+}

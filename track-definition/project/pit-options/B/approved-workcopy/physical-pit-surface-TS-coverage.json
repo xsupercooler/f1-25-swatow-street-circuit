@@ -1,0 +1,10 @@
+{
+  "method": "Every generated pit-asphalt triangle centroid and all its referenced vertices tested against engine three-strip half-planes. Includes pavement extending under garage; no runtime grid candidates are reproduced.",
+  "vertices": 560,
+  "triangle_centroids": 556,
+  "coverage": {
+    "samples": 1116,
+    "misses": 0,
+    "first_missing": []
+  }
+}

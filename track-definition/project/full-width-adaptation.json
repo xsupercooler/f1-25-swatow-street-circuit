@@ -1,0 +1,83 @@
+{
+  "schema": "shantou.f125.full-width-adaptation/1",
+  "adopted_date_china": "2026-11-28",
+  "status": "wide022_driving_pass_relocated_city_candidate_in_progress",
+  "feedback_id": "FB-20261128-F125-FULL-ROAD-WIDTH",
+  "user_instruction_zh": "整条赛道要把双向车道都合并作为赛道，如果中间有隔离栏或花坛的去除这些隔离障碍。对于老城区有些转角过窄或者过于尖锐的角，可以不遵循真实道路情况，做一定的弧度和宽度扩展优化",
+  "carriageway_policy": {
+    "scope": "All 24 road legs of adopted N, both directions of the road",
+    "divided_roads": "Combine both carriageways and the intervening separator into one continuous authored racing surface; locate left and right outer edges independently",
+    "undivided_roads": "Use the full two-way carriageway; a single map axis is not evidence for half width or a reason to double width mechanically",
+    "remove_from_racing_surface": [
+      "Central metal guardrails and their bases",
+      "Central flower beds, shrubs and separator kerbs",
+      "Other separator obstacles inside the combined racing pavement"
+    ],
+    "surface_and_collision": "Replace removed separators with connected pavement in both visible mesh and driveable collision; rebuild AI, progress, TrackSpace and pit interfaces together",
+    "evidence": "Numeric cross-sections are Mod design values informed by available road evidence, not surveyed present-day widths",
+    "legacy_12_10_8_m": "Historical greybox only; superseded as the target for the new workcopy"
+  },
+  "old_town_corner_policy": {
+    "allowed": [
+      "Local increase of corner radius",
+      "Local widening and gradual width transitions",
+      "Local kerb, pavement and ordinary roadside-furniture adaptation",
+      "Local outward relocation of conflicting building instances",
+      "Omit or simplify occluded back-row buildings"
+    ],
+    "priorities": [
+      "T10 Minquan/Ruiping",
+      "T18 Fuping/Zhenping",
+      "T25 Juping/Waima",
+      "Other sharp or narrow old-town corners"
+    ],
+    "preserve": [
+      "Recognisable street blocks and landmark appearances",
+      "Small Park pavilion",
+      "Jinfeng landmark"
+    ],
+    "validation": "Quantify radius, deviation from source street, width, barrier separation and building/adjacent-road intersections; static checks do not replace driving"
+  },
+  "route_invariants": {
+    "start": "Outside People Square south gate on Haibin Road, eastbound",
+    "length_target_m": [
+      6000,
+      7000
+    ],
+    "main_straight_target_m_approx": 1000,
+    "global_scale": 1,
+    "canonical_reference": "track.json",
+    "canonical_reference_sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf"
+  },
+  "pit": {
+    "adopted_option": "B sea-side west of start",
+    "greenbelt_and_walkway_local_adaptation_authorized": true,
+    "cross_section_frozen": false,
+    "required": "Recalculate entire pit lane, all garages and rear barrier against new main-road edge, People Square and historical shoreline; do not infer usable land from map blanks"
+  },
+  "parallel_art": {
+    "feedback_id": "FB-20261128-F125-PARALLEL-BUILDINGS",
+    "authorization": "User explicitly requested subagents to model roadside buildings concurrently with road work",
+    "independent_building_production": "Proceed now using retained references and source assets",
+    "first_active_batch": "Fuping six groups source/12 GLBs/native checks delivered;7772 corner repair in progress",
+    "integration_gate": "Recheck street-facing placement and collision against the new road envelope before integration; verify appearance in game separately",
+    "second_active_batch": "Small Park west ~180m: four retained-source building refinements in progress",
+    "building_placement_policy": "User authorizes local relocation and background reduction; prior fixed anchors superseded for ordinary conflict resolution"
+  },
+  "test_priority": "Rebuild physical geometry before further runtime tests of the superseded narrow-road AI candidate; preserve old candidates and receipts as diagnostic evidence",
+  "runtime_acceptance": "pending",
+  "current_geometry_candidate": {
+    "path": "F125_Shantou/n-test/wide-v1/revisions/r03-final2/mapeditor",
+    "length_m": 6296.004228344192,
+    "width_range_m": [
+      8.0,
+      24.63441439654861
+    ],
+    "width_status": "authored_Mod_design_not_surveyed",
+    "surface_evidence": "maintenance/f125-full-loop-20261128/root-wide-surface-wide-v1-r03.json",
+    "footprint_evidence": "maintenance/f125-full-loop-20261128/root-wide-footprints-wide-v1-r03.json",
+    "packaged_or_runtime_accepted": false
+  },
+  "latest_runtime_evidence": "maintenance/f125-full-loop-20261128/n-wide022-TT-driving-receipt.json",
+  "urban_adaptation": "F125_Shantou/project/urban-adaptation.json"
+}

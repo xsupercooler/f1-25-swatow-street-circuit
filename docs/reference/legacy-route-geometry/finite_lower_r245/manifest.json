@@ -1,0 +1,3050 @@
+{
+  "schema": "p8.lower8-raw-split-candidate/1",
+  "Source_only": false,
+  "models": [
+    {
+      "id": "CITY_OSM_way_572662179",
+      "lod": 0.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662179_LOD0/CITY_OSM_way_572662179_LOD0_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "d37bf5c04786b658ceb3a7e5ecc180ab11b40d29c528235ccfe914328c83426a",
+          "9da055c604c35197a0dc634ee80f6a93a2ac93c08b751f979adf0dacab0c1010",
+          "eb8fed7316762149da2869e173a1da617224268be340cef128b09ab7d55fbdef",
+          "cd80ad1d23c96e8fb9d8ae1872edf06e44954940a6d24c850cee840101ca1996",
+          "310a59ab5bfe51aa73a94b345bc9978033bc17f238c309b4f44f85564701b0c3"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "9b196e0427950b3e12b728a3ce5bd989b4dda8e2afd3243a4d4c672b86d2b920",
+            "slot": 0.0,
+            "value_count": 308.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "d40ec9638a47f1130a575ab5a5fb607bc2ffe68a565179f9ae44952fec61c370",
+            "slot": 1.0,
+            "value_count": 308.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "216b88af0d205eaf391399e8793ef10f489a7eba524595739c784e77b041a53e",
+            "slot": 2.0,
+            "value_count": 1232.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "ae5bdde1720db29090bbc0132e7aab02321e804f3eca8c4ddec57391a0000fcd",
+            "slot": 4.0,
+            "value_count": 308.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "2af35e05b19aac0d6ecb5d9758ee441423061c6131cb096b0ae2f197472e46dc",
+            "slot": 12.0,
+            "value_count": 462.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "1bb40e5ac3fd9b3d2e39bf592f2145d975bdeb2235f0109bce66b38c78d065cb",
+          "5053b6fe00031ac25464c764273b4465c69ecd4e8a11010878ce4db44be82e00",
+          "972d19b1a795e24f733dea37bb3b9d4f3bc3378b5b501f9c8636d4232f7a328e",
+          "4070a0e79ae61f59d85e502f19e3c878df1a564eeacd7628c64e3fef285c62d6",
+          "5f777ff4e0fcf4aac94911a02ffb616389c41402f881c9d8fcd6e043a2171473"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "d37bf5c04786b658ceb3a7e5ecc180ab11b40d29c528235ccfe914328c83426a",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                730.73681640625,
+                0.219999998807907,
+                -474.480285644531,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                728.024780273438,
+                0.219999998807907,
+                -473.969604492188,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                728.024780273438,
+                2.59995079040527,
+                -473.969604492188,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                730.73681640625,
+                2.59995079040527,
+                -474.480285644531,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "1bb40e5ac3fd9b3d2e39bf592f2145d975bdeb2235f0109bce66b38c78d065cb",
+            "actual_triangle_indices": [
+              [
+                36.0,
+                37.0,
+                38.0
+              ],
+              [
+                36.0,
+                39.0,
+                37.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "9da055c604c35197a0dc634ee80f6a93a2ac93c08b751f979adf0dacab0c1010",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                722.760192871094,
+                0.219999998807907,
+                -472.977752685547,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                720.048156738281,
+                0.219999998807907,
+                -472.466705322266,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                720.048156738281,
+                2.59995079040527,
+                -472.466705322266,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                722.760192871094,
+                2.59995079040527,
+                -472.977752685547,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "5053b6fe00031ac25464c764273b4465c69ecd4e8a11010878ce4db44be82e00",
+            "actual_triangle_indices": [
+              [
+                40.0,
+                41.0,
+                42.0
+              ],
+              [
+                40.0,
+                43.0,
+                41.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "eb8fed7316762149da2869e173a1da617224268be340cef128b09ab7d55fbdef",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                718.771850585938,
+                0.219999998807907,
+                -472.226287841797,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                716.059814453125,
+                0.219999998807907,
+                -471.715240478516,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                716.059814453125,
+                2.59995079040527,
+                -471.715240478516,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                718.771850585938,
+                2.59995079040527,
+                -472.226287841797,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "972d19b1a795e24f733dea37bb3b9d4f3bc3378b5b501f9c8636d4232f7a328e",
+            "actual_triangle_indices": [
+              [
+                44.0,
+                45.0,
+                46.0
+              ],
+              [
+                44.0,
+                47.0,
+                45.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "cd80ad1d23c96e8fb9d8ae1872edf06e44954940a6d24c850cee840101ca1996",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                719.981079101563,
+                0.219999998807907,
+                -462.208892822266,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                717.944641113281,
+                0.219999998807907,
+                -461.822998046875,
+                2.07244443893433,
+                0.779940128326416
+              ],
+              [
+                717.944641113281,
+                2.59995079040527,
+                -461.822998046875,
+                2.07244443893433,
+                -1.60032570362091
+              ],
+              [
+                719.981079101563,
+                2.59995079040527,
+                -462.208892822266,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "4070a0e79ae61f59d85e502f19e3c878df1a564eeacd7628c64e3fef285c62d6",
+            "actual_triangle_indices": [
+              [
+                144.0,
+                145.0,
+                146.0
+              ],
+              [
+                144.0,
+                147.0,
+                145.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "310a59ab5bfe51aa73a94b345bc9978033bc17f238c309b4f44f85564701b0c3",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                732.7333984375,
+                0.219999998807907,
+                -462.816009521484,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                730.558227539063,
+                0.219999998807907,
+                -462.407165527344,
+                2.21326613426209,
+                0.779940128326416
+              ],
+              [
+                730.558227539063,
+                2.59995079040527,
+                -462.407165527344,
+                2.21326613426209,
+                -1.60032570362091
+              ],
+              [
+                732.7333984375,
+                2.59995079040527,
+                -462.816009521484,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "5f777ff4e0fcf4aac94911a02ffb616389c41402f881c9d8fcd6e043a2171473",
+            "actual_triangle_indices": [
+              [
+                280.0,
+                281.0,
+                282.0
+              ],
+              [
+                280.0,
+                283.0,
+                281.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662179",
+        "lod": 0.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662179_LOD0/CITY_OSM_way_572662179_LOD0_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662179_lod0.json",
+      "guard_file_sha256": "422a872cf12d9aca7cdf8db1a8a976373802f402310d904e01cd298f83369b2e",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662179_lod0.json",
+      "candidate_file_sha256": "7f6ef95da9273b519958dee49e0897407585c85e9c9f549a13d5a677f53e148a"
+    },
+    {
+      "id": "CITY_OSM_way_572662179",
+      "lod": 1.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662179_LOD1/CITY_OSM_way_572662179_LOD1_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "d37bf5c04786b658ceb3a7e5ecc180ab11b40d29c528235ccfe914328c83426a",
+          "9da055c604c35197a0dc634ee80f6a93a2ac93c08b751f979adf0dacab0c1010",
+          "eb8fed7316762149da2869e173a1da617224268be340cef128b09ab7d55fbdef",
+          "cd80ad1d23c96e8fb9d8ae1872edf06e44954940a6d24c850cee840101ca1996",
+          "310a59ab5bfe51aa73a94b345bc9978033bc17f238c309b4f44f85564701b0c3"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "fa28264c754d5bd16e1340c8c0f557cec1a2da97d91b87c99573e28c1fda81db",
+            "slot": 0.0,
+            "value_count": 236.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "a66447a9ab4faccc0a20564c28c3c3bbf3495672523b7fa70a8b91bab1a5832c",
+            "slot": 1.0,
+            "value_count": 236.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "bc2ce60dc0e44f9c63979eabb7247ac9c8728de951d0952f094b4cd43fce50a0",
+            "slot": 2.0,
+            "value_count": 944.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "142c9d6cf932ce818aaaadf964ae831bafff3d5328b1a1b1793981e5c8e17c4d",
+            "slot": 4.0,
+            "value_count": 236.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "bd259cefa72f1f42b52f2d1f49edb269b82ef31aa387c50ec84cda722805f7b9",
+            "slot": 12.0,
+            "value_count": 354.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "1cb02359e49fe60393e4f7b2daa4f014b46bac3d2eb33f9a672e4ccc573c49d5",
+          "ce82025bbeeb2cd9b1cb1e75a80b9afbed3d919455cb7e3a616f047e7a1ed19c",
+          "a201f60bdcd8f7ddac8d44c98bfb7da82c4bb6b9053628c7fce98d5f33fc3ec2",
+          "1b376bebd0ca7fcc58df1f00619f5cf0ed38374bddcc2cc247a8500b749bfc35",
+          "01b78b57999da05932ae451defaa9876ae38935399ef643cd25cf0abe5cb9a9d"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "d37bf5c04786b658ceb3a7e5ecc180ab11b40d29c528235ccfe914328c83426a",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                730.736755371094,
+                0.219999998807907,
+                -474.480285644531,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                728.024841308594,
+                0.219999998807907,
+                -473.969451904297,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                728.024841308594,
+                2.59995079040527,
+                -473.969451904297,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                730.736755371094,
+                2.59995079040527,
+                -474.480285644531,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "1cb02359e49fe60393e4f7b2daa4f014b46bac3d2eb33f9a672e4ccc573c49d5",
+            "actual_triangle_indices": [
+              [
+                36.0,
+                37.0,
+                38.0
+              ],
+              [
+                36.0,
+                39.0,
+                37.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "9da055c604c35197a0dc634ee80f6a93a2ac93c08b751f979adf0dacab0c1010",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                722.76025390625,
+                0.219999998807907,
+                -472.977630615234,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                720.048095703125,
+                0.219999998807907,
+                -472.466796875,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                720.048095703125,
+                2.59995079040527,
+                -472.466796875,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                722.76025390625,
+                2.59995079040527,
+                -472.977630615234,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "ce82025bbeeb2cd9b1cb1e75a80b9afbed3d919455cb7e3a616f047e7a1ed19c",
+            "actual_triangle_indices": [
+              [
+                40.0,
+                41.0,
+                42.0
+              ],
+              [
+                40.0,
+                43.0,
+                41.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "eb8fed7316762149da2869e173a1da617224268be340cef128b09ab7d55fbdef",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                718.771728515625,
+                0.219999998807907,
+                -472.226104736328,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                716.059814453125,
+                0.219999998807907,
+                -471.715270996094,
+                2.75979208946228,
+                0.779940128326416
+              ],
+              [
+                716.059814453125,
+                2.59995079040527,
+                -471.715270996094,
+                2.75979208946228,
+                -1.60032570362091
+              ],
+              [
+                718.771728515625,
+                2.59995079040527,
+                -472.226104736328,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "a201f60bdcd8f7ddac8d44c98bfb7da82c4bb6b9053628c7fce98d5f33fc3ec2",
+            "actual_triangle_indices": [
+              [
+                44.0,
+                45.0,
+                46.0
+              ],
+              [
+                44.0,
+                47.0,
+                45.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "cd80ad1d23c96e8fb9d8ae1872edf06e44954940a6d24c850cee840101ca1996",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                719.98095703125,
+                0.219999998807907,
+                -462.209228515625,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                717.94482421875,
+                0.219999998807907,
+                -461.822875976563,
+                2.07244443893433,
+                0.779940128326416
+              ],
+              [
+                717.94482421875,
+                2.59995079040527,
+                -461.822875976563,
+                2.07244443893433,
+                -1.60032570362091
+              ],
+              [
+                719.98095703125,
+                2.59995079040527,
+                -462.209228515625,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "1b376bebd0ca7fcc58df1f00619f5cf0ed38374bddcc2cc247a8500b749bfc35",
+            "actual_triangle_indices": [
+              [
+                120.0,
+                121.0,
+                122.0
+              ],
+              [
+                120.0,
+                123.0,
+                121.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "310a59ab5bfe51aa73a94b345bc9978033bc17f238c309b4f44f85564701b0c3",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                732.7333984375,
+                0.219999998807907,
+                -462.815856933594,
+                -4.21110853494611e-05,
+                0.779940128326416
+              ],
+              [
+                730.558227539063,
+                0.219999998807907,
+                -462.407287597656,
+                2.21326613426209,
+                0.779940128326416
+              ],
+              [
+                730.558227539063,
+                2.59995079040527,
+                -462.407287597656,
+                2.21326613426209,
+                -1.60032570362091
+              ],
+              [
+                732.7333984375,
+                2.59995079040527,
+                -462.815856933594,
+                -4.21110853494611e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "01b78b57999da05932ae451defaa9876ae38935399ef643cd25cf0abe5cb9a9d",
+            "actual_triangle_indices": [
+              [
+                208.0,
+                209.0,
+                210.0
+              ],
+              [
+                208.0,
+                211.0,
+                209.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662179",
+        "lod": 1.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662179_LOD1/CITY_OSM_way_572662179_LOD1_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662179_lod1.json",
+      "guard_file_sha256": "4063b8f19257fe3cbd98f9b5ad6c1c1633cd7e6240b749775ba20fb9374bb8dc",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662179_lod1.json",
+      "candidate_file_sha256": "ffa088d38c6f8a7c7ed6466a1ef08c141c1ff37084c5518a5ec33e5b85279d65"
+    },
+    {
+      "id": "CITY_OSM_way_572662232",
+      "lod": 0.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662232_LOD0/CITY_OSM_way_572662232_LOD0_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "5017e4ab5241576a8cc809690358b0dae5453e9e26ab6cc8b56779caa5119584",
+          "9419d87f5344c20bb032faf2300501e29e0894b11c68aca90a5bec35bc119037",
+          "4d1f55297b18712257fb9d0eb9550db0632573899dbd20176284b56a1f3c252b",
+          "c2429d97ad1a36b1ebe26cb565ef885ef33dedc2fa790917047cc8f1031a7fc3",
+          "11c605c218c72f4386a5290a7011fa5148152d03dddadcdd0823769cd591dbbe"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "c7517efbdab3f2723ce46b77ef4143214e81d07e7ed2876b2093de5827ba4670",
+            "slot": 0.0,
+            "value_count": 272.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "9ab9178b93fa66964530ac486c94b49080f170364384e9deb7145d45e2aafaf0",
+            "slot": 1.0,
+            "value_count": 272.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "23c76f9a2215cbb5be99d287d8e0ce37880ba43ca9bd3317df1b6e1ea44f19ba",
+            "slot": 2.0,
+            "value_count": 1088.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "924c72afeefc38119ab03d04df7eb37c7d688c78bc6e4c816f378fe5dd070e1f",
+            "slot": 4.0,
+            "value_count": 272.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "ccb93966d1fea9d796d63bbbfb838382caa5f57ad9be9eeabbbf38dcaefc9cc4",
+            "slot": 12.0,
+            "value_count": 408.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "bd3f22ccca1771231b10e8fb1b9f28e2fdd131638de038e8f55e5dd73b4db0ad",
+          "77b384bb4da7f4c0784c3d0caead20e906d5be45f8c429fed11bf30a0e100ead",
+          "e9b6de8d788b9a011ebed003d856a900c00e9f9530ebeffd52be716505564b73",
+          "0540e190b1e118a3e268a69c8e8e639ab3b4571056a9f90908ef49a5a752a49e",
+          "81d5c815d6e7a610253727a14d38d62dc865804d377708b79f2b5168d60a9bf2"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "5017e4ab5241576a8cc809690358b0dae5453e9e26ab6cc8b56779caa5119584",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                886.895935058594,
+                0.219999998807907,
+                -500.538208007813,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                883.966491699219,
+                0.219999998807907,
+                -499.988311767578,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                883.966491699219,
+                2.59995079040527,
+                -499.988311767578,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                886.895935058594,
+                2.59995079040527,
+                -500.538208007813,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "bd3f22ccca1771231b10e8fb1b9f28e2fdd131638de038e8f55e5dd73b4db0ad",
+            "actual_triangle_indices": [
+              [
+                132.0,
+                133.0,
+                134.0
+              ],
+              [
+                132.0,
+                135.0,
+                133.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "9419d87f5344c20bb032faf2300501e29e0894b11c68aca90a5bec35bc119037",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                878.280334472656,
+                0.219999998807907,
+                -498.920440673828,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                875.351318359375,
+                0.219999998807907,
+                -498.370330810547,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                875.351318359375,
+                2.59995079040527,
+                -498.370330810547,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                878.280334472656,
+                2.59995079040527,
+                -498.920440673828,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "77b384bb4da7f4c0784c3d0caead20e906d5be45f8c429fed11bf30a0e100ead",
+            "actual_triangle_indices": [
+              [
+                136.0,
+                137.0,
+                138.0
+              ],
+              [
+                136.0,
+                139.0,
+                137.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "4d1f55297b18712257fb9d0eb9550db0632573899dbd20176284b56a1f3c252b",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                873.972778320313,
+                0.219999998807907,
+                -498.111328125,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                871.043273925781,
+                0.219999998807907,
+                -497.561218261719,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                871.043273925781,
+                2.59995079040527,
+                -497.561218261719,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                873.972778320313,
+                2.59995079040527,
+                -498.111328125,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "e9b6de8d788b9a011ebed003d856a900c00e9f9530ebeffd52be716505564b73",
+            "actual_triangle_indices": [
+              [
+                140.0,
+                141.0,
+                142.0
+              ],
+              [
+                140.0,
+                143.0,
+                141.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "c2429d97ad1a36b1ebe26cb565ef885ef33dedc2fa790917047cc8f1031a7fc3",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                865.357116699219,
+                0.219999998807907,
+                -496.493347167969,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                862.428161621094,
+                0.219999998807907,
+                -495.943237304688,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                862.428161621094,
+                2.59995079040527,
+                -495.943237304688,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                865.357116699219,
+                2.59995079040527,
+                -496.493347167969,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "0540e190b1e118a3e268a69c8e8e639ab3b4571056a9f90908ef49a5a752a49e",
+            "actual_triangle_indices": [
+              [
+                144.0,
+                145.0,
+                146.0
+              ],
+              [
+                144.0,
+                147.0,
+                145.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "11c605c218c72f4386a5290a7011fa5148152d03dddadcdd0823769cd591dbbe",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                861.049560546875,
+                0.219999998807907,
+                -495.684478759766,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                858.12060546875,
+                0.219999998807907,
+                -495.134338378906,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                858.12060546875,
+                2.59995079040527,
+                -495.134338378906,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                861.049560546875,
+                2.59995079040527,
+                -495.684478759766,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "81d5c815d6e7a610253727a14d38d62dc865804d377708b79f2b5168d60a9bf2",
+            "actual_triangle_indices": [
+              [
+                148.0,
+                149.0,
+                150.0
+              ],
+              [
+                148.0,
+                151.0,
+                149.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662232",
+        "lod": 0.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662232_LOD0/CITY_OSM_way_572662232_LOD0_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662232_lod0.json",
+      "guard_file_sha256": "508ac2a3266e7aa33a5086132bf7bf71636cc50d243acfc64af9251d894e64b9",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662232_lod0.json",
+      "candidate_file_sha256": "7acecfe03ba7f0638e331064a914de8fce5849c6531ae091d33ee2f4bd4e14fb"
+    },
+    {
+      "id": "CITY_OSM_way_572662232",
+      "lod": 1.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662232_LOD1/CITY_OSM_way_572662232_LOD1_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "5017e4ab5241576a8cc809690358b0dae5453e9e26ab6cc8b56779caa5119584",
+          "9419d87f5344c20bb032faf2300501e29e0894b11c68aca90a5bec35bc119037",
+          "4d1f55297b18712257fb9d0eb9550db0632573899dbd20176284b56a1f3c252b",
+          "c2429d97ad1a36b1ebe26cb565ef885ef33dedc2fa790917047cc8f1031a7fc3",
+          "11c605c218c72f4386a5290a7011fa5148152d03dddadcdd0823769cd591dbbe"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "c63983486ad41794b68ff6a7196f721d53cb9e2d3cd6833e042071efd49fa356",
+            "slot": 0.0,
+            "value_count": 128.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "c242624b4a9973a31157f00fd86a4bc08b607948ff72e37661ad33bb67d9d403",
+            "slot": 1.0,
+            "value_count": 128.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "d60f743930528a84249aa43ce9c1376370bd725ec27fcf2f5bb5fd62e114363a",
+            "slot": 2.0,
+            "value_count": 512.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "dfd5dae153ee62b3cb21155b885064d33eeacffa8f0eb4d44e1420b295e85578",
+            "slot": 4.0,
+            "value_count": 128.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "414c52f85ae96e2588dd0deca9ecdfe7e89b7849ad5b382e897d54928a5595a4",
+            "slot": 12.0,
+            "value_count": 192.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "cf13dd3db30cc1e599fdd5210dba2d5930357fbbb30646ab7aa3986d17d506e7",
+          "8196599ac6f9739dedd4c37162fbc56113db8cc5871df147061f29ad307ad6eb",
+          "a89d59e448d0f9f983ed8d0711e60a58bb6b63477b19811bbc39deda82659ecb",
+          "6419744ac6e1ccfa4e6a676e517c89886dda4fe33d94346448b1a648ab29d6eb",
+          "badc6ead1d918e4724998913cb6df1e46bd03bd52c7c3cef7d20b650ba16de5f"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "5017e4ab5241576a8cc809690358b0dae5453e9e26ab6cc8b56779caa5119584",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                886.895751953125,
+                0.219999998807907,
+                -500.538208007813,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                883.966430664063,
+                0.219999998807907,
+                -499.98828125,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                883.966430664063,
+                2.59995079040527,
+                -499.98828125,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                886.895751953125,
+                2.59995079040527,
+                -500.538208007813,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "cf13dd3db30cc1e599fdd5210dba2d5930357fbbb30646ab7aa3986d17d506e7",
+            "actual_triangle_indices": [
+              [
+                60.0,
+                61.0,
+                62.0
+              ],
+              [
+                60.0,
+                63.0,
+                61.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "9419d87f5344c20bb032faf2300501e29e0894b11c68aca90a5bec35bc119037",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                878.280212402344,
+                0.219999998807907,
+                -498.920318603516,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                875.351318359375,
+                0.219999998807907,
+                -498.370178222656,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                875.351318359375,
+                2.59995079040527,
+                -498.370178222656,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                878.280212402344,
+                2.59995079040527,
+                -498.920318603516,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "8196599ac6f9739dedd4c37162fbc56113db8cc5871df147061f29ad307ad6eb",
+            "actual_triangle_indices": [
+              [
+                64.0,
+                65.0,
+                66.0
+              ],
+              [
+                64.0,
+                67.0,
+                65.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "4d1f55297b18712257fb9d0eb9550db0632573899dbd20176284b56a1f3c252b",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                873.972900390625,
+                0.219999998807907,
+                -498.111480712891,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                871.043579101563,
+                0.219999998807907,
+                -497.561340332031,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                871.043579101563,
+                2.59995079040527,
+                -497.561340332031,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                873.972900390625,
+                2.59995079040527,
+                -498.111480712891,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "a89d59e448d0f9f983ed8d0711e60a58bb6b63477b19811bbc39deda82659ecb",
+            "actual_triangle_indices": [
+              [
+                68.0,
+                69.0,
+                70.0
+              ],
+              [
+                68.0,
+                71.0,
+                69.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "c2429d97ad1a36b1ebe26cb565ef885ef33dedc2fa790917047cc8f1031a7fc3",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                865.357299804688,
+                0.219999998807907,
+                -496.493377685547,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                862.427978515625,
+                0.219999998807907,
+                -495.943237304688,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                862.427978515625,
+                2.59995079040527,
+                -495.943237304688,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                865.357299804688,
+                2.59995079040527,
+                -496.493377685547,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "6419744ac6e1ccfa4e6a676e517c89886dda4fe33d94346448b1a648ab29d6eb",
+            "actual_triangle_indices": [
+              [
+                72.0,
+                73.0,
+                74.0
+              ],
+              [
+                72.0,
+                75.0,
+                73.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "11c605c218c72f4386a5290a7011fa5148152d03dddadcdd0823769cd591dbbe",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                861.049499511719,
+                0.219999998807907,
+                -495.684326171875,
+                -4.54776818514802e-05,
+                0.779940128326416
+              ],
+              [
+                858.120666503906,
+                0.219999998807907,
+                -495.134185791016,
+                2.9804253578186,
+                0.779940128326416
+              ],
+              [
+                858.120666503906,
+                2.59995079040527,
+                -495.134185791016,
+                2.9804253578186,
+                -1.60032570362091
+              ],
+              [
+                861.049499511719,
+                2.59995079040527,
+                -495.684326171875,
+                -4.54776818514802e-05,
+                -1.60032570362091
+              ]
+            ],
+            "actual_graph_fingerprint": "badc6ead1d918e4724998913cb6df1e46bd03bd52c7c3cef7d20b650ba16de5f",
+            "actual_triangle_indices": [
+              [
+                76.0,
+                77.0,
+                78.0
+              ],
+              [
+                76.0,
+                79.0,
+                77.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662232",
+        "lod": 1.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662232_LOD1/CITY_OSM_way_572662232_LOD1_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662232_lod1.json",
+      "guard_file_sha256": "f0a69acafab0f08fa30267ff4e9670d69474e81b99f281027c7eeff4a0de80cd",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662232_lod1.json",
+      "candidate_file_sha256": "2c017bf8887c0365177906c5db6c2a37feebaff883b5a27c373887dab34e3fb0"
+    },
+    {
+      "id": "CITY_OSM_way_572662308",
+      "lod": 0.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662308_LOD0/CITY_OSM_way_572662308_LOD0_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "1ec105a5a9332849e16f65fe5e80b755c22f87e2832abb9a222e571ec0686e18",
+          "978d5530c18ca0d40c1768c824297b482f0a5b8ab78af55ef66249448ddb0923"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "794b3a3ad4b5a912bda43a77f237fd38cebcbe12133a14da61b1525f7c63d468",
+            "slot": 0.0,
+            "value_count": 872.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "272cee2fd5bf6ab7bde53adc3fb57cc75d25e85977a1ed54f8e22155692730c0",
+            "slot": 1.0,
+            "value_count": 872.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "f05dc1b9f51f27b4df85561a461a84b035ffaae4b2742b30adf54b14e089a219",
+            "slot": 2.0,
+            "value_count": 3488.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "08d22f38d804c7b19acc0d9ad5b2f5e3b38309c5bab31d92a9c6f7d23c22bb7f",
+            "slot": 4.0,
+            "value_count": 872.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "96dcfbb8c4f9028e90dc778e41b608bf8244700840109b9f115f2e6d900c7a36",
+            "slot": 12.0,
+            "value_count": 1308.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "4075825c5c24960276189a510083562719577069496083d558982ca8148ae380",
+          "a8022dac9f751bd855f9830e387eb54229efe966404862bffaa78e4d4d53c74d"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "1ec105a5a9332849e16f65fe5e80b755c22f87e2832abb9a222e571ec0686e18",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1049.05651855469,
+                0.219999998807907,
+                -312.839324951172,
+                -4.13894777011592e-05,
+                0.779687345027924
+              ],
+              [
+                1049.06567382813,
+                0.219999998807907,
+                -315.551818847656,
+                2.71250081062317,
+                0.779687345027924
+              ],
+              [
+                1049.06567382813,
+                2.89952325820923,
+                -315.551818847656,
+                2.71250081062317,
+                -1.90045368671417
+              ],
+              [
+                1049.05651855469,
+                2.89952325820923,
+                -312.839324951172,
+                -4.13894777011592e-05,
+                -1.90045368671417
+              ]
+            ],
+            "actual_graph_fingerprint": "4075825c5c24960276189a510083562719577069496083d558982ca8148ae380",
+            "actual_triangle_indices": [
+              [
+                288.0,
+                289.0,
+                290.0
+              ],
+              [
+                288.0,
+                291.0,
+                289.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "978d5530c18ca0d40c1768c824297b482f0a5b8ab78af55ef66249448ddb0923",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1049.08337402344,
+                0.219999998807907,
+                -320.817260742188,
+                -4.13894777011592e-05,
+                0.779687345027924
+              ],
+              [
+                1049.09301757813,
+                0.219999998807907,
+                -323.529724121094,
+                2.71250081062317,
+                0.779687345027924
+              ],
+              [
+                1049.09301757813,
+                2.89952325820923,
+                -323.529724121094,
+                2.71250081062317,
+                -1.90045368671417
+              ],
+              [
+                1049.08337402344,
+                2.89952325820923,
+                -320.817260742188,
+                -4.13894777011592e-05,
+                -1.90045368671417
+              ]
+            ],
+            "actual_graph_fingerprint": "a8022dac9f751bd855f9830e387eb54229efe966404862bffaa78e4d4d53c74d",
+            "actual_triangle_indices": [
+              [
+                292.0,
+                293.0,
+                294.0
+              ],
+              [
+                292.0,
+                295.0,
+                293.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662308",
+        "lod": 0.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_572662308_LOD0/CITY_OSM_way_572662308_LOD0_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662308_lod0.json",
+      "guard_file_sha256": "697e6ba61b1d400421862e62755deaad884ae27bf8920220dc2d57b56cb6e553",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662308_lod0.json",
+      "candidate_file_sha256": "4544ff81ce895b084a0f0b5777393745a9ff102101dacd512038e1d2c72b35ad"
+    },
+    {
+      "id": "CITY_OSM_way_572662308",
+      "lod": 1.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662308_LOD1/CITY_OSM_way_572662308_LOD1_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "1ec105a5a9332849e16f65fe5e80b755c22f87e2832abb9a222e571ec0686e18",
+          "978d5530c18ca0d40c1768c824297b482f0a5b8ab78af55ef66249448ddb0923"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "383ed81e2874427c71f30594a047459554e1a773c89360c3b3d3d69dd551cb1b",
+            "slot": 0.0,
+            "value_count": 392.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "74a8ff9d4ddfdba79ffdea65b1020fb0524efb00ffa31b16c93df61f1c140acf",
+            "slot": 1.0,
+            "value_count": 392.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "38ac16ac4e66dc93acf6108b332f0aec3f87e48360f92673972df8062d012833",
+            "slot": 2.0,
+            "value_count": 1568.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "b8a34a21b71180cef8c5310f7b06b39832e813e46f4d381694738214826c4e8d",
+            "slot": 4.0,
+            "value_count": 392.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "79f1308a36786a03cbb4e3a787b4ddb634b641b6ec7d00ad489a98f98a8c6919",
+            "slot": 12.0,
+            "value_count": 588.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "e3c29479d93aa242090ea4bb78263fb81c9fa8f4ad4fc8a8775ecd944266ef38",
+          "12bdb1e0baadb7ec1c4c2e6465077c37759b8acd2858df68c45ac03d17f16137"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "1ec105a5a9332849e16f65fe5e80b755c22f87e2832abb9a222e571ec0686e18",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1049.05651855469,
+                0.219999998807907,
+                -312.839385986328,
+                -4.13894777011592e-05,
+                0.779687345027924
+              ],
+              [
+                1049.06567382813,
+                0.219999998807907,
+                -315.551788330078,
+                2.71250081062317,
+                0.779687345027924
+              ],
+              [
+                1049.06567382813,
+                2.89952325820923,
+                -315.551788330078,
+                2.71250081062317,
+                -1.90045368671417
+              ],
+              [
+                1049.05651855469,
+                2.89952325820923,
+                -312.839385986328,
+                -4.13894777011592e-05,
+                -1.90045368671417
+              ]
+            ],
+            "actual_graph_fingerprint": "e3c29479d93aa242090ea4bb78263fb81c9fa8f4ad4fc8a8775ecd944266ef38",
+            "actual_triangle_indices": [
+              [
+                96.0,
+                97.0,
+                98.0
+              ],
+              [
+                96.0,
+                99.0,
+                97.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "978d5530c18ca0d40c1768c824297b482f0a5b8ab78af55ef66249448ddb0923",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1049.08337402344,
+                0.219999998807907,
+                -320.817138671875,
+                -4.13894777011592e-05,
+                0.779687345027924
+              ],
+              [
+                1049.09301757813,
+                0.219999998807907,
+                -323.529754638672,
+                2.71250081062317,
+                0.779687345027924
+              ],
+              [
+                1049.09301757813,
+                2.89952325820923,
+                -323.529754638672,
+                2.71250081062317,
+                -1.90045368671417
+              ],
+              [
+                1049.08337402344,
+                2.89952325820923,
+                -320.817138671875,
+                -4.13894777011592e-05,
+                -1.90045368671417
+              ]
+            ],
+            "actual_graph_fingerprint": "12bdb1e0baadb7ec1c4c2e6465077c37759b8acd2858df68c45ac03d17f16137",
+            "actual_triangle_indices": [
+              [
+                100.0,
+                101.0,
+                102.0
+              ],
+              [
+                100.0,
+                103.0,
+                101.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_572662308",
+        "lod": 1.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_572662308_LOD1/CITY_OSM_way_572662308_LOD1_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_572662308_lod1.json",
+      "guard_file_sha256": "8a29ee37aa387eff8416c13945f23f05d45c15bce285f1023bc96b7e331e4d6e",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_572662308_lod1.json",
+      "candidate_file_sha256": "58ccec9f30039146457cff1b0aadb7f677385e844cf594ed35c67956221e5c9e"
+    },
+    {
+      "id": "CITY_OSM_way_577499307",
+      "lod": 0.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_577499307_LOD0/CITY_OSM_way_577499307_LOD0_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "f3ba62f3de9ced0a9c2db6c00f79791c90ae7618d7de959697fa87a2091306e9",
+          "b2cbacec5036c6c260169148f3f033c2bf876011ed332621d616cd1664265d5d",
+          "b922288882931b1c07bbf9e509578575e54e65ba6d95cc7a45c17dafc4b3d0ae",
+          "fe0a57c787134cd6e05eea80af50f876e6388819085ea7b4b829d7633d6d9489"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "e9a4e5b3b82820269e32b95c48b674f4f0571245b2264dc5c12d117264f01248",
+            "slot": 0.0,
+            "value_count": 160.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "a427c5e0c0dfe86f0bc9e6e330d40a3e23f70ebf3dd95be61066d57eb7dc543e",
+            "slot": 1.0,
+            "value_count": 160.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "5e01514552cf5b820cea043fca0b34d7716dae55c1ef933351c775aa416e2319",
+            "slot": 2.0,
+            "value_count": 640.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "f0a2493dc5d3c1119e9fad7756fef9bd6b2075d3ccd4cd31d119ed910324266d",
+            "slot": 4.0,
+            "value_count": 160.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "5194254f46bbd8583045790feb0a9d98fda5fe7e169c4e9337ec2615bc3efb20",
+            "slot": 12.0,
+            "value_count": 240.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "f3522b9f075b2771fdd2c4a2b6bee49bdaea5c7942c7aac2d8c0c3a50d8214d6",
+          "8c77c6cc574ad76caa623a3e8b2ef3dfd1c7f1448d049500494eaa0c63615690",
+          "5146a37ce30ef592980a8313a8399e0ca636f57594ba8bbf375e8ba2c4bae19d",
+          "11ec534582fcc29a732d9130eacdcc21cbcd0a6badca2d78305bd9356c8cebf7"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "f3ba62f3de9ced0a9c2db6c00f79791c90ae7618d7de959697fa87a2091306e9",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1699.93933105469,
+                0.219999998807907,
+                -1233.40295410156,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1697.26782226563,
+                0.219999998807907,
+                -1233.41674804688,
+                2.67092728614807,
+                0.779964923858643
+              ],
+              [
+                1697.26782226563,
+                2.59991192817688,
+                -1233.41674804688,
+                2.67092728614807,
+                -1.60013735294342
+              ],
+              [
+                1699.93933105469,
+                2.59991192817688,
+                -1233.40295410156,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "f3522b9f075b2771fdd2c4a2b6bee49bdaea5c7942c7aac2d8c0c3a50d8214d6",
+            "actual_triangle_indices": [
+              [
+                52.0,
+                53.0,
+                54.0
+              ],
+              [
+                52.0,
+                55.0,
+                53.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "b2cbacec5036c6c260169148f3f033c2bf876011ed332621d616cd1664265d5d",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1692.08349609375,
+                0.219999998807907,
+                -1233.44287109375,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1689.41259765625,
+                0.219999998807907,
+                -1233.45654296875,
+                2.67092728614807,
+                0.779964923858643
+              ],
+              [
+                1689.41259765625,
+                2.59991192817688,
+                -1233.45654296875,
+                2.67092728614807,
+                -1.60013735294342
+              ],
+              [
+                1692.08349609375,
+                2.59991192817688,
+                -1233.44287109375,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "8c77c6cc574ad76caa623a3e8b2ef3dfd1c7f1448d049500494eaa0c63615690",
+            "actual_triangle_indices": [
+              [
+                64.0,
+                65.0,
+                66.0
+              ],
+              [
+                64.0,
+                67.0,
+                65.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "b922288882931b1c07bbf9e509578575e54e65ba6d95cc7a45c17dafc4b3d0ae",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1684.19885253906,
+                0.219999998807907,
+                -1233.48303222656,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1681.51086425781,
+                0.219999998807907,
+                -1233.49682617188,
+                2.68790745735169,
+                0.779964923858643
+              ],
+              [
+                1681.51086425781,
+                2.59991192817688,
+                -1233.49682617188,
+                2.68790745735169,
+                -1.60013735294342
+              ],
+              [
+                1684.19885253906,
+                2.59991192817688,
+                -1233.48303222656,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "5146a37ce30ef592980a8313a8399e0ca636f57594ba8bbf375e8ba2c4bae19d",
+            "actual_triangle_indices": [
+              [
+                76.0,
+                77.0,
+                78.0
+              ],
+              [
+                76.0,
+                79.0,
+                77.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "fe0a57c787134cd6e05eea80af50f876e6388819085ea7b4b829d7633d6d9489",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1676.3955078125,
+                0.219999998807907,
+                -1233.54248046875,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1673.76733398438,
+                0.219999998807907,
+                -1233.56713867188,
+                2.62810778617859,
+                0.779964923858643
+              ],
+              [
+                1673.76733398438,
+                2.59991192817688,
+                -1233.56713867188,
+                2.62810778617859,
+                -1.60013735294342
+              ],
+              [
+                1676.3955078125,
+                2.59991192817688,
+                -1233.54248046875,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "11ec534582fcc29a732d9130eacdcc21cbcd0a6badca2d78305bd9356c8cebf7",
+            "actual_triangle_indices": [
+              [
+                88.0,
+                89.0,
+                90.0
+              ],
+              [
+                88.0,
+                91.0,
+                89.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_577499307",
+        "lod": 0.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod0/CITY_OSM_way_577499307_LOD0/CITY_OSM_way_577499307_LOD0_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_577499307_lod0.json",
+      "guard_file_sha256": "15e1259927dab395e7e7d0c428600ab63ed84601640657409e686c83fd558d8f",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_577499307_lod0.json",
+      "candidate_file_sha256": "ab37a8cab45e366a206abd240c41ecb47604499cb50741d6abe369abb1be6cd3"
+    },
+    {
+      "id": "CITY_OSM_way_577499307",
+      "lod": 1.0,
+      "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_577499307_LOD1/CITY_OSM_way_577499307_LOD1_ST_GLASS",
+      "surface": 0,
+      "selector": {
+        "Source_bay_fingerprints": [
+          "f3ba62f3de9ced0a9c2db6c00f79791c90ae7618d7de959697fa87a2091306e9",
+          "b2cbacec5036c6c260169148f3f033c2bf876011ed332621d616cd1664265d5d",
+          "b922288882931b1c07bbf9e509578575e54e65ba6d95cc7a45c17dafc4b3d0ae",
+          "fe0a57c787134cd6e05eea80af50f876e6388819085ea7b4b829d7633d6d9489"
+        ],
+        "actual_all13_array_receipts": [
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "e51bde08650d61e861961a4ce0f1259091e41c70e311c4c0552a9807a2e38be4",
+            "slot": 0.0,
+            "value_count": 112.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "d8b16547ad94c5d51632cb8ca98b62a32ba90c94adeaab308afaa752fb1c3d77",
+            "slot": 1.0,
+            "value_count": 112.0,
+            "variant_type": 36.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "3fb8dc45966ae278e724373f2e4ff03558f752cf8eec46278097c6e5ea913999",
+            "slot": 2.0,
+            "value_count": 448.0,
+            "variant_type": 32.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 3.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "31717e989b4b0a604ca5394f0470671867e67aa6cc537d501dbc13cdaaa92464",
+            "slot": 4.0,
+            "value_count": 112.0,
+            "variant_type": 35.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 5.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 6.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 7.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 8.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 9.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 10.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": true,
+            "raw_variant_bytes_sha256": null,
+            "slot": 11.0,
+            "value_count": null,
+            "variant_type": 0.0
+          },
+          {
+            "null": false,
+            "raw_variant_bytes_sha256": "40e8498de1a9ad1493aa3e76e9d504b6f2fefd7bfb74f82e47b5212e8ce03db1",
+            "slot": 12.0,
+            "value_count": 168.0,
+            "variant_type": 30.0
+          }
+        ],
+        "actual_geometry_poses": {
+          "global_basis_inverse_transpose": "Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)",
+          "global_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)",
+          "local_transform": "Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)"
+        },
+        "actual_graph_fingerprints": [
+          "ee07add460ea7eb0ef99a37bb0c349ff4c6ba5fb2a117d3fb99f53ba9da73576",
+          "35a0af085edbaf6d38a04eb332954ba279e2bca53a03a86a8d0b0b2543305d9a",
+          "17afe7f1f46b73ce9339a67573333cc2b05b1c61060ec8c8329bdc884047d058",
+          "8f7a6cfaf63113b32ba34bf6e1fe96e13ea6ee586163c2dc093f4f3f1826974e"
+        ],
+        "actual_mesh_class_required": "ArrayMesh",
+        "captured_surface_count_field_present": false,
+        "category": "lower83",
+        "expected_charts": [
+          {
+            "Source_literal_fingerprint": "f3ba62f3de9ced0a9c2db6c00f79791c90ae7618d7de959697fa87a2091306e9",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1699.93872070313,
+                0.219999998807907,
+                -1233.40295410156,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1697.26770019531,
+                0.219999998807907,
+                -1233.41674804688,
+                2.67092728614807,
+                0.779964923858643
+              ],
+              [
+                1697.26770019531,
+                2.59991192817688,
+                -1233.41674804688,
+                2.67092728614807,
+                -1.60013735294342
+              ],
+              [
+                1699.93872070313,
+                2.59991192817688,
+                -1233.40295410156,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "ee07add460ea7eb0ef99a37bb0c349ff4c6ba5fb2a117d3fb99f53ba9da73576",
+            "actual_triangle_indices": [
+              [
+                28.0,
+                29.0,
+                30.0
+              ],
+              [
+                28.0,
+                31.0,
+                29.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "b2cbacec5036c6c260169148f3f033c2bf876011ed332621d616cd1664265d5d",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1692.08312988281,
+                0.219999998807907,
+                -1233.44287109375,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1689.41271972656,
+                0.219999998807907,
+                -1233.45666503906,
+                2.67092728614807,
+                0.779964923858643
+              ],
+              [
+                1689.41271972656,
+                2.59991192817688,
+                -1233.45666503906,
+                2.67092728614807,
+                -1.60013735294342
+              ],
+              [
+                1692.08312988281,
+                2.59991192817688,
+                -1233.44287109375,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "35a0af085edbaf6d38a04eb332954ba279e2bca53a03a86a8d0b0b2543305d9a",
+            "actual_triangle_indices": [
+              [
+                40.0,
+                41.0,
+                42.0
+              ],
+              [
+                40.0,
+                43.0,
+                41.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "b922288882931b1c07bbf9e509578575e54e65ba6d95cc7a45c17dafc4b3d0ae",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1684.19873046875,
+                0.219999998807907,
+                -1233.48315429688,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1681.51062011719,
+                0.219999998807907,
+                -1233.49694824219,
+                2.68790745735169,
+                0.779964923858643
+              ],
+              [
+                1681.51062011719,
+                2.59991192817688,
+                -1233.49694824219,
+                2.68790745735169,
+                -1.60013735294342
+              ],
+              [
+                1684.19873046875,
+                2.59991192817688,
+                -1233.48315429688,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "17afe7f1f46b73ce9339a67573333cc2b05b1c61060ec8c8329bdc884047d058",
+            "actual_triangle_indices": [
+              [
+                52.0,
+                53.0,
+                54.0
+              ],
+              [
+                52.0,
+                55.0,
+                53.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          },
+          {
+            "Source_literal_fingerprint": "fe0a57c787134cd6e05eea80af50f876e6388819085ea7b4b829d7633d6d9489",
+            "actual_four_corners_f32_in_Source_corner_order": [
+              [
+                1676.3955078125,
+                0.219999998807907,
+                -1233.54260253906,
+                -4.10142129112501e-05,
+                0.779964923858643
+              ],
+              [
+                1673.76721191406,
+                0.219999998807907,
+                -1233.5673828125,
+                2.62810778617859,
+                0.779964923858643
+              ],
+              [
+                1673.76721191406,
+                2.59991192817688,
+                -1233.5673828125,
+                2.62810778617859,
+                -1.60013735294342
+              ],
+              [
+                1676.3955078125,
+                2.59991192817688,
+                -1233.54260253906,
+                -4.10142129112501e-05,
+                -1.60013735294342
+              ]
+            ],
+            "actual_graph_fingerprint": "8f7a6cfaf63113b32ba34bf6e1fe96e13ea6ee586163c2dc093f4f3f1826974e",
+            "actual_triangle_indices": [
+              [
+                64.0,
+                65.0,
+                66.0
+              ],
+              [
+                64.0,
+                67.0,
+                65.0
+              ]
+            ],
+            "actual_triangles_in_Source_corner_node_order": [
+              [
+                0.0,
+                2.0,
+                1.0
+              ],
+              [
+                0.0,
+                3.0,
+                2.0
+              ]
+            ],
+            "actual_winding_same_Source_triangle_template": false
+          }
+        ],
+        "id": "CITY_OSM_way_577499307",
+        "lod": 1.0,
+        "mesh_path": "ShantouProductionVisual/ShantouCity/city_lod1/CITY_OSM_way_577499307_LOD1/CITY_OSM_way_577499307_LOD1_ST_GLASS",
+        "native_actual_JSON_SHA256": "822aeb5d7c3edb2a22b63c13b2a33ee6aa5c62e315b0ef04a70d762a603e38f6",
+        "native_support_count": null,
+        "native_surface_format_decimal": "34896613399",
+        "purpose": "Read-only current raw/instance/registered material receipt; no geometry/material activation",
+        "runtime_activation": 0.0,
+        "source_alias": "ST_GLASS",
+        "surface": 0.0,
+        "surface_count_required_before_install": 1.0
+      },
+      "guard_file": "res://content/tracks/shantou/finite_lower_r245/guard_CITY_OSM_way_577499307_lod1.json",
+      "guard_file_sha256": "3f1c3fa4803edc03ee130de33fc299ef0bbb5d595dfd082d037c9d681ba28a44",
+      "candidate_file": "res://content/tracks/shantou/finite_lower_r245/candidate_CITY_OSM_way_577499307_lod1.json",
+      "candidate_file_sha256": "0bf9ceb102df81ed85641075c32c2f9855e6bbc2b6d2f85dc245c23c59c6fbdb"
+    }
+  ],
+  "native_actual_packet_sha256": "f5c7ef22f2011752adb05547ca85a46e0348bf3d696d3f069f92e48b36c573fd",
+  "native_engine_executable_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "engine": "4.7.2-stable ed1daf0bf001b61586d9930840f2f1394092c079",
+  "owners": 4,
+  "surfaces": 8,
+  "charts": 32,
+  "retained_triangles": 1176,
+  "child_triangles": 64,
+  "original_allocated_vertices_per_raw_copy": 2480,
+  "child_used_vertices": 128,
+  "new_complete_building_bodies": 0,
+  "new_material_author_changes": 0,
+  "child_instance_author_change": "role name/mesh/localidentity/top_levelfalse/localvisibletrue pluscast_shadowOFF",
+  "parent_original_complete_shadow_object_and_cast_held": true,
+  "union_geometry_exact_same": true,
+  "shadow_strategy_forbidden_if_geometry_changes_or_new_material_alpha_differs": true,
+  "lower_activation_here": 0,
+  "native_lower_supported_count": null,
+  "native_acceptance_pending_ROOT": true,
+  "guard_subset_exact_Reader_keys": true,
+  "guard_normalization_version": "A10 RID literal nonzero -> rid_valid; only ROOT appended geometry is not a Reader row field",
+  "geometry_supplement_authority": {
+    "path": "D:/Codex/RacingGame/development/source_work/projects/P8_CityArt_20261005/r245/main_reception/native_read_shantou_r1/actual_lower8_full_fields.json",
+    "sha256": "f5c7ef22f2011752adb05547ca85a46e0348bf3d696d3f069f92e48b36c573fd",
+    "reader_does_not_emit_this_ROOT_added_key": "geometry",
+    "separate_evidence": "native_geometry_supplement.json",
+    "decoded_all13_raw_encoding_pose_fullRegisteredPBR_instance_are_still_guarded": true
+  },
+  "metadata_guard_rebase": {
+    "fresh_native_packet": {
+      "path": "D:/Codex/RacingGame/development/source_work/projects/P8_CityArt_20261005/r245/main_reception/native_lower_private_r3/actual_lower8_before_full_fields.json",
+      "sha256": "45efb171238edc2460ebf68dd71f182a9ac011d1cbc0c18b0329b9b3753526aa",
+      "bytes": 7138412
+    },
+    "all_only_selector_expected_charts_actual_four_corners_f32_scalars": true,
+    "full_old_to_new_guard_diff_exactly_ROOT_list": true,
+    "all640_joint_f32_scalar_bits_held": true,
+    "no_numeric_tolerance_or_PBR_comparison_weakening": true,
+    "manifest_selectors_exact_original_A10": true,
+    "runtime_helper_SHA_byteheld": "a1f98ae8f67259376d0b2c01fb2f77beb60e3adf85d2c16759d8fb8d742d4f70",
+    "native_canonical_metadata_scalar_authority": {
+      "path": "D:/Codex/RacingGame/development/source_work/projects/P8_CityArt_20261005/r245/main_reception/native_lower_private_r3/fresh_full_guard_differences.json",
+      "sha256": "1270e874572a9862006605dc462bbd666eba14df082decaad5f3ac5310c9dbe5",
+      "bytes": 22898
+    },
+    "before_packet_values_equal_old_guard_until_second_Godot_stringify_parse": true,
+    "CPU_does_not_emulate_Godot_JSON_parser": true,
+    "fresh_native_attempt_failed_apply_not_native_accepted": true
+  },
+  "enabled": true,
+  "ROOT_source_manifest_sha256": "4f0e47db2af92d6c7a80d1f5d3e1a53799b417f04f246daf9e83d18c82de444d",
+  "scope": "Four exact owners/eight near-far opaque surfaces; geometry union, original materials and complete parent shadows preserved; no new imagery or body."
+}

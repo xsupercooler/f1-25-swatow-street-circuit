@@ -1,0 +1,90 @@
+{
+  "schema": "f125.shantou.pit-site-observation-requests/1",
+  "status": "planned_not_cameras",
+  "targets": [
+    {
+      "option": "A",
+      "signed_main_station_m": -200,
+      "planned_target_wgs84": [
+        116.67698469886066,
+        23.353328515123117
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    },
+    {
+      "option": "A",
+      "signed_main_station_m": 0,
+      "planned_target_wgs84": [
+        116.67892737870395,
+        23.3535416845493
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    },
+    {
+      "option": "A",
+      "signed_main_station_m": 100,
+      "planned_target_wgs84": [
+        116.6798998849028,
+        23.353640749572367
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    },
+    {
+      "option": "B",
+      "signed_main_station_m": -650,
+      "planned_target_wgs84": [
+        116.67266656894998,
+        23.352545568760757
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    },
+    {
+      "option": "B",
+      "signed_main_station_m": -480,
+      "planned_target_wgs84": [
+        116.67429205193109,
+        23.352869374076626
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    },
+    {
+      "option": "B",
+      "signed_main_station_m": -300,
+      "planned_target_wgs84": [
+        116.67601764017182,
+        23.353193092782302
+      ],
+      "actual_camera_wgs84": null,
+      "questions": [
+        "Both kerbs/median and usable carriageway width",
+        "Sea-side trees, grass, path and shore edge",
+        "Existing city-side buildings and public entrances"
+      ]
+    }
+  ]
+}

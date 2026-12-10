@@ -1,0 +1,144 @@
+{
+ "format": "ego-strecke-netz",
+ "version": 1,
+ "koordinatensystem": {
+  "achsen": "y_oben_rechtshaendig",
+  "einheit": "m",
+  "hinweis": "Dreiecke gegen den Uhrzeigersinn von der Normalenseite gesehen (bei rechtshändigen Achsen); Bodenflächen zeigen nach oben"
+ },
+ "anzahl_vertices": 98500,
+ "anzahl_dreiecke": 97828,
+ "oberflaechen": [
+  {
+   "id": 0,
+   "name": "asphalt",
+   "code": "SDT+",
+   "code_status": "sehr plausibel",
+   "dreiecke": 6342,
+   "flaeche_m2": 62682.3
+  },
+  {
+   "id": 1,
+   "name": "randstein",
+   "code": "RMBL",
+   "code_status": "sehr plausibel",
+   "dreiecke": 11151,
+   "flaeche_m2": 1791.5
+  },
+  {
+   "id": 2,
+   "name": "gras",
+   "code": "GRS+",
+   "code_status": "sehr plausibel",
+   "dreiecke": 25556,
+   "flaeche_m2": 24222.2
+  },
+  {
+   "id": 3,
+   "name": "kies",
+   "code": "HDG+",
+   "code_status": "sehr plausibel",
+   "dreiecke": 0,
+   "flaeche_m2": 0.0
+  },
+  {
+   "id": 4,
+   "name": "mauer",
+   "code": "SCON",
+   "code_status": "vermutet",
+   "dreiecke": 38734,
+   "flaeche_m2": 36130.7
+  },
+  {
+   "id": 5,
+   "name": "boxengasse",
+   "code": "SDT+",
+   "code_status": "sehr plausibel",
+   "dreiecke": 556,
+   "flaeche_m2": 4212.1
+  },
+  {
+   "id": 6,
+   "name": "linie",
+   "code": "MKNG",
+   "code_status": "sehr plausibel",
+   "dreiecke": 12690,
+   "flaeche_m2": 2542.7
+  },
+  {
+   "id": 7,
+   "name": "auslauf",
+   "code": "SDT+",
+   "code_status": "sehr plausibel",
+   "dreiecke": 0,
+   "flaeche_m2": 0.0
+  },
+  {
+   "id": 8,
+   "name": "startbox",
+   "code": "MKNG",
+   "code_status": "sehr plausibel",
+   "dreiecke": 1044,
+   "flaeche_m2": 85.1
+  },
+  {
+   "id": 9,
+   "name": "gebaeude",
+   "code": "SCON",
+   "code_status": "vermutet",
+   "dreiecke": 1038,
+   "flaeche_m2": 5896.4
+  },
+  {
+   "id": 10,
+   "name": "wulst",
+   "code": "BUMP",
+   "code_status": "sehr plausibel",
+   "dreiecke": 0,
+   "flaeche_m2": 0.0
+  },
+  {
+   "id": 11,
+   "name": "randstein_anfang",
+   "code": "RMBL",
+   "code_status": "sehr plausibel",
+   "dreiecke": 414,
+   "flaeche_m2": 65.4
+  },
+  {
+   "id": 12,
+   "name": "randstein_ende",
+   "code": "RMBL",
+   "code_status": "sehr plausibel",
+   "dreiecke": 303,
+   "flaeche_m2": 23.6
+  },
+  {
+   "id": 13,
+   "name": "randstein_tief",
+   "code": "RMBO",
+   "code_status": "sehr plausibel",
+   "dreiecke": 0,
+   "flaeche_m2": 0.0
+  },
+  {
+   "id": 14,
+   "name": "kunstrasen",
+   "code": "ASTR",
+   "code_status": "sehr plausibel",
+   "dreiecke": 0,
+   "flaeche_m2": 0.0
+  }
+ ],
+ "dateien": {
+  "npz": "strecke.npz",
+  "obj": "strecke.obj"
+ },
+ "felder": {
+  "vertices": "[x, y, z] je Vertex",
+  "normalen": "[x, y, z] je Vertex",
+  "uv": "[u, v] je Vertex",
+  "dreiecke": "[i0, i1, i2] je Dreieck (0-basiert)",
+  "oberflaeche": "Oberflächen-Index je Dreieck (siehe oberflaechen)"
+ }
+}

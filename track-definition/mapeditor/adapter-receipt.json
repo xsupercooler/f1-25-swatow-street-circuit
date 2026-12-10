@@ -1,0 +1,65 @@
+{
+  "schema": "shantou.mapeditor-adapter/1",
+  "source_path": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+  "source_sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+  "reference_length_m": 6444.706947304261,
+  "canonical_points": 138,
+  "derived_control_points": 137,
+  "scale": 1.0,
+  "rotation_deg": 19.448999999999863,
+  "world_offset_xz_m": [
+    133.65035210996479,
+    -39.53796513946713
+  ],
+  "input_transform_reapplied": false,
+  "editor_versatz": [
+    0,
+    0,
+    0
+  ],
+  "approximation_m": 0.0,
+  "point_positions_preserved_from_canonical": true,
+  "width_adjustments": [
+    {
+      "station_start_m": 4620.0,
+      "station_end_m": 4730.0,
+      "width_m": 8.0,
+      "basis": "Explicit short Xiaogongyuan entry/perimeter/exit greybox adjustment to preserve landmark alignment, not a surveyed road width"
+    },
+    {
+      "station_start_m": 5030.0,
+      "station_end_m": 5115.0,
+      "width_m": 8.0,
+      "basis": "Explicit constrained Juping-Waima corner greybox adjustment, not a surveyed road width"
+    }
+  ],
+  "pit_concept": {
+    "side": "left city side",
+    "entry_before_start_m": 520,
+    "exit_after_start_m": 230,
+    "pit_width_m": 12,
+    "gap_from_road_m": 20,
+    "garage_depth_default_m": 15,
+    "estimated_lateral_extent_from_centerline_m": 59,
+    "status": "Concept only; footprint may conflict with square/urban uses and needs surveyed reference verification. No route inside People Square."
+  },
+  "completed_scope": "Adapter only; official generator/preflight and game acceptance recorded separately",
+  "method": "adaptive",
+  "source_control_reference": "source-controls.json",
+  "derived_curve_positions_differ_by_recorded_rounding": true,
+  "rounding_design": "rounding-design.json",
+  "explicit_corner_radii": [
+    {
+      "osm_node_id": 1603408844,
+      "source_station_m": 5070.482762,
+      "requested_radius_m": 5.0,
+      "reason": "Explicit derived corner design; street reference and game verification remain required"
+    },
+    {
+      "osm_node_id": 1603408859,
+      "source_station_m": 4870.878786,
+      "requested_radius_m": 10.0,
+      "reason": "Explicit derived corner design; street reference and game verification remain required"
+    }
+  ]
+}

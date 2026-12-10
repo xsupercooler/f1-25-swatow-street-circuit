@@ -1,0 +1,7 @@
+{
+  "policy_file": "maintenance/f125-full-loop-20261128/asset-full-width-policy.json",
+  "policy_sha256": "5949f79a93d22516b77d194d437a71c1b6af5f576c4f64eac3591992bcd47eb0",
+  "source_mapping_sha256": "e6bb911d08cf8302c48d6f6ab348bca8cec0842a6e4ac06e1887f4868ba535b5",
+  "centreline_xyz_unchanged": true,
+  "grid_visuals_and_AI_not_accepted": "Official default grid also requires an asymmetric-road adaptation by owner; not handled in geometry-only comparison."
+}

@@ -1,0 +1,45 @@
+newmtl asphalt
+Kd 0.330 0.330 0.350
+
+newmtl randstein
+Kd 0.850 0.150 0.150
+
+newmtl gras
+Kd 0.350 0.600 0.300
+
+newmtl kies
+Kd 0.820 0.740 0.550
+
+newmtl mauer
+Kd 0.750 0.750 0.750
+
+newmtl boxengasse
+Kd 0.450 0.450 0.470
+
+newmtl linie
+Kd 0.950 0.950 0.950
+
+newmtl auslauf
+Kd 0.400 0.400 0.430
+
+newmtl startbox
+Kd 0.970 0.970 0.970
+
+newmtl gebaeude
+Kd 0.620 0.620 0.660
+
+newmtl wulst
+Kd 0.950 0.800 0.100
+
+newmtl randstein_anfang
+Kd 0.920 0.920 0.920
+
+newmtl randstein_ende
+Kd 0.920 0.920 0.920
+
+newmtl randstein_tief
+Kd 0.600 0.150 0.150
+
+newmtl kunstrasen
+Kd 0.250 0.700 0.300
+

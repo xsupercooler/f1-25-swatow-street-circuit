@@ -1,0 +1,78 @@
+{
+  "schema": "shantou.haibin.dsm-crosscheck/1",
+  "tile": {
+    "file": "F125_Shantou/reference/elevation/Copernicus_DSM_COG_10_N23_00_E116_00_DEM.tif",
+    "sha256": "86e1aa21497ad74fefd444871f2bf193ee737f7a34bfa85d5af2ac6b4e493ff4"
+  },
+  "track": {
+    "file": "F125_Shantou/project/track.json",
+    "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf"
+  },
+  "alignment": {
+    "file": "F125_Shantou/assets/n-landmark-integration/haibin-t1-east-visual-road-r01/source/alignment.json",
+    "sha256": "f5115b452fe1270807ad994051dd2bdbfecd799f3d220327f74ef79f9b3062e6"
+  },
+  "product": "Copernicus DEM GLO-30, distributed 2021 release, approx 30m surface model. WGS84 horizontal, EGM2008 orthometric elevations.",
+  "dataset_url": "https://doi.org/10.5270/esa-c5d3d65",
+  "download_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N23_00_E116_00_DEM/Copernicus_DSM_COG_10_N23_00_E116_00_DEM.tif",
+  "licence_notice": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "mapped_walk_and_road_height_remain_authored_not_surveyed": true,
+  "nearest_source_cells_on_all_road_axes": 20,
+  "unique_road_cells_elevation_m": {
+    "min": 4.946867942810059,
+    "p10": 5.87885856628418,
+    "median": 7.9487388134002686,
+    "p90": 9.633436870574952,
+    "max": 11.111543655395508
+  },
+  "per_transect_sample_statistics_m": {
+    "north_carriageway": {
+      "min": 4.946867942810059,
+      "p10": 5.831565856933594,
+      "median": 8.093610763549805,
+      "p90": 9.805584907531738,
+      "max": 11.111543655395508
+    },
+    "road_median": {
+      "min": 4.946867942810059,
+      "p10": 5.831565856933594,
+      "median": 8.093610763549805,
+      "p90": 9.805584907531738,
+      "max": 11.111543655395508
+    },
+    "south_carriageway": {
+      "min": 4.946867942810059,
+      "p10": 5.831565856933594,
+      "median": 8.093610763549805,
+      "p90": 9.805584907531738,
+      "max": 11.111543655395508
+    },
+    "landward_35m": {
+      "min": 4.201893329620361,
+      "p10": 5.039052486419678,
+      "median": 6.5722270011901855,
+      "p90": 13.36504077911377,
+      "max": 15.879372596740723
+    },
+    "seaward_55m": {
+      "min": 0.0,
+      "p10": 0.0,
+      "median": 0.0,
+      "p90": 1.843920350074768,
+      "max": 2.225722074508667
+    }
+  },
+  "donor_terrain_audit": {
+    "file": "F125_Shantou/assets/n-landmark-integration/haibin-t1-east-visual-road-r01/source/all-render-ground-supplement.json",
+    "sha256": "5e9921ecf3442148a53158f3befc59e90cf03f2d6d5bf8f13484fdb088c5f9c0"
+  },
+  "donor_terrain_relative_world_Y_range_m": [
+    -29.486973873464656,
+    2.442912368643958
+  ],
+  "evidence_use": "Coastal relief plausibility only. These cells can include rooftop/vegetation and sea mixing. Do not use as detailed pavement elevation, heights relative to track Y, legal coastline or bathymetry.",
+  "samples": {
+    "file": "F125_Shantou/reference/elevation/haibin-east-copernicus-samples.csv",
+    "sha256": "6c2aeab83d3d9bc0545d12003cc070002bcd5c6f33f10f4feeddca03e9ebe742"
+  }
+}

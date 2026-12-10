@@ -1,0 +1,19 @@
+{
+  "status": "B_layout_adopted_wide_compact_dimensions_candidate",
+  "authoritative_readme": "maintenance/f125-full-loop-20261128/pit-b-wide-findings.md",
+  "current_checked_mesh": "F125_Shantou/n-test/wide-v1/revisions/r02/mapeditor/generated/strecke.npz",
+  "current_checked_mesh_sha256": "79af621d756916dd5f1b1e4c7bb887320dc76251ad9a50698fe939b9bf6f899b",
+  "current_curve_length_m": 6294.0602514278335,
+  "kwargs": {
+    "pit_width_m": 6.5,
+    "gap_m": 1.2,
+    "garage_depth_m": 7.5,
+    "rear_reserve_m": 0.6,
+    "entry_before_m": 680,
+    "exit_before_m": 280,
+    "garage_pitch_m": 13.2,
+    "pit_limit_kph": 60
+  },
+  "runtime_service_accepted": false,
+  "prior12m_baseline_unchanged": true
+}

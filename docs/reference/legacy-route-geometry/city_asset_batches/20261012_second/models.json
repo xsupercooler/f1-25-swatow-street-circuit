@@ -1,0 +1,515 @@
+{
+  "batch_id": "Shantou_ROOT_latest_eight_r01",
+  "track_id": "shantou.street.main",
+  "models": [
+    {
+      "id": "OSM_way_573786065",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786065_lod0.glb",
+      "entry_sha256": "422e849c6261a6f63da6faef983df183d1e039519680ce553209e353171433bc",
+      "triangles": 9120,
+      "material_batches": 20
+    },
+    {
+      "id": "OSM_way_573786065",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786065_lod1.glb",
+      "entry_sha256": "660e6fb3b50b7ee6861eb88953a99aead136b87830eae5ba9ddb8d9e5a1738a1",
+      "triangles": 3156,
+      "material_batches": 20
+    },
+    {
+      "id": "OSM_way_573786070",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786070_lod0.glb",
+      "entry_sha256": "1e6f7c0d4fcf24fab3a8c2c02e5e10b8df54c2031670988552f436d6b0afc3d6",
+      "triangles": 8532,
+      "material_batches": 20
+    },
+    {
+      "id": "OSM_way_573786070",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786070_lod1.glb",
+      "entry_sha256": "4764c2ab5ad701b8adb2bb4ec682f6712a96c6ac900ff0c1286659ba9ad984d2",
+      "triangles": 2988,
+      "material_batches": 20
+    },
+    {
+      "id": "OSM_way_573786087",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786087_lod0.glb",
+      "entry_sha256": "51ff3a6d3e14b934f29a178d08011fa4f95183e80961db323b0b65d5729c0a84",
+      "triangles": 13984,
+      "material_batches": 28
+    },
+    {
+      "id": "OSM_way_573786087",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_573786087_lod1.glb",
+      "entry_sha256": "14d4667b69e15dc2a5df63f7d02d367273f08e9e27c5dd89c90d6dcde12ed016",
+      "triangles": 4860,
+      "material_batches": 28
+    },
+    {
+      "id": "OSM_way_571889764",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_571889764_lod0.glb",
+      "entry_sha256": "859a4ec7918454947f06b376cce9f693b1e6d57fb54874442fa6c84ebd9a52c1",
+      "triangles": 2970,
+      "material_batches": 8
+    },
+    {
+      "id": "OSM_way_571889764",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_571889764_lod1.glb",
+      "entry_sha256": "adfdbec255edeb07b94c335f9847b508d9c4ad1b3e19ad0c220b0d5316216862",
+      "triangles": 2022,
+      "material_batches": 8
+    },
+    {
+      "id": "OSM_way_572764951",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_572764951_lod0.glb",
+      "entry_sha256": "3466ad24d74e00086eb8cb7d92fb70d55c1808a8f73f1b85eb0da00cd19d1338",
+      "triangles": 7293,
+      "material_batches": 8
+    },
+    {
+      "id": "OSM_way_572764951",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_572764951_lod1.glb",
+      "entry_sha256": "4e721b9fb79789028ee9f526fcf5882f05cafb50f94b18875909f6d11f9bee89",
+      "triangles": 3897,
+      "material_batches": 8
+    },
+    {
+      "id": "OSM_way_570881988",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_570881988_lod0.glb",
+      "entry_sha256": "540ec5c5d205c5a812800327c1463f0379d92d283719a0f53dd5e56a62afe899",
+      "triangles": 2068,
+      "material_batches": 7
+    },
+    {
+      "id": "OSM_way_570881988",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_570881988_lod1.glb",
+      "entry_sha256": "2cd4f0d085efe0342ac46ca6e8387e5bc4da3c6fcffe82a7cf1576b32669783f",
+      "triangles": 1384,
+      "material_batches": 7
+    },
+    {
+      "id": "OSM_way_579202072",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_579202072_lod0.glb",
+      "entry_sha256": "2051dcd879a5cd74c772d529820b2b44138b2196dd9aae77d30a11ec6c4e4c2d",
+      "triangles": 4412,
+      "material_batches": 12
+    },
+    {
+      "id": "OSM_way_579202072",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_579202072_lod1.glb",
+      "entry_sha256": "d52f747177a2e92fc79a3f02534b18300f85f47dadccbbbdc38c17dd481dad9c",
+      "triangles": 2956,
+      "material_batches": 12
+    },
+    {
+      "id": "OSM_way_577499391",
+      "lod": 0,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_577499391_lod0.glb",
+      "entry_sha256": "b2429c532d5ebae11b1b29613ada5c7685a952ff9d225e47875aab2b399330a4",
+      "triangles": 7544,
+      "material_batches": 9
+    },
+    {
+      "id": "OSM_way_577499391",
+      "lod": 1,
+      "entry_asset": "res://content/tracks/shantou/city_asset_batches/20261012_second/OSM_way_577499391_lod1.glb",
+      "entry_sha256": "19ac6ff356a61416e68a93d1548d28d949b19a26c75e7a4e125c76f67f1fcc6b",
+      "triangles": 4976,
+      "material_batches": 9
+    }
+  ],
+  "buildings": [
+    {
+      "id": "OSM_way_573786065",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_573786065",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_573786065",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            -154.8482208251953,
+            0.0,
+            -882.1345825195312
+          ],
+          "max": [
+            -138.43492126464844,
+            21.050365447998047,
+            -869.4107666015625
+          ]
+        },
+        {
+          "min": [
+            -154.8482208251953,
+            0.0,
+            -882.1345825195312
+          ],
+          "max": [
+            -138.43492126464844,
+            21.050365447998047,
+            -869.4107666015625
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_573786070",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_573786070",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_573786070",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            -53.40457534790039,
+            0.0,
+            -891.2962036132812
+          ],
+          "max": [
+            -36.98104476928711,
+            21.234535217285156,
+            -878.5723876953125
+          ]
+        },
+        {
+          "min": [
+            -53.40457534790039,
+            0.0,
+            -891.2962036132812
+          ],
+          "max": [
+            -36.98104476928711,
+            21.234535217285156,
+            -878.5723876953125
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_573786087",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_573786087",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_573786087",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            -145.7728729248047,
+            0.0,
+            -841.6032104492188
+          ],
+          "max": [
+            -89.41983032226562,
+            32.89651107788086,
+            -821.287353515625
+          ]
+        },
+        {
+          "min": [
+            -145.7728729248047,
+            0.0,
+            -841.6032104492188
+          ],
+          "max": [
+            -89.41983032226562,
+            32.89651107788086,
+            -821.287353515625
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_571889764",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_571889764",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_571889764",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            1615.1217041015625,
+            0.03999999910593033,
+            -281.5659484863281
+          ],
+          "max": [
+            1644.9129638671875,
+            23.5,
+            -250.04026794433594
+          ]
+        },
+        {
+          "min": [
+            1615.1217041015625,
+            0.03999999910593033,
+            -281.5659484863281
+          ],
+          "max": [
+            1644.9129638671875,
+            23.5,
+            -250.04026794433594
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_572764951",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_572764951",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_572764951",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            1491.7664794921875,
+            0.03999999910593033,
+            -326.40545654296875
+          ],
+          "max": [
+            1540.8939208984375,
+            24.299999237060547,
+            -309.72979736328125
+          ]
+        },
+        {
+          "min": [
+            1491.7664794921875,
+            0.03999999910593033,
+            -326.40545654296875
+          ],
+          "max": [
+            1540.8939208984375,
+            24.299999237060547,
+            -309.72979736328125
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_570881988",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_570881988",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_570881988",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            1358.9576416015625,
+            0.03999999910593033,
+            -281.4212341308594
+          ],
+          "max": [
+            1419.3271484375,
+            23.0,
+            -267.584228515625
+          ]
+        },
+        {
+          "min": [
+            1358.9576416015625,
+            0.03999999910593033,
+            -281.4212341308594
+          ],
+          "max": [
+            1419.3271484375,
+            23.0,
+            -267.584228515625
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_579202072",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_579202072",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_579202072",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            1950.0411376953125,
+            0.07999999821186066,
+            -1140.1175537109375
+          ],
+          "max": [
+            1990.461181640625,
+            22.600000381469727,
+            -1083.990234375
+          ]
+        },
+        {
+          "min": [
+            1950.0411376953125,
+            0.07999999821186066,
+            -1140.1175537109375
+          ],
+          "max": [
+            1990.461181640625,
+            22.600000381469727,
+            -1083.990234375
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    },
+    {
+      "id": "OSM_way_577499391",
+      "provider": "city_dictionary",
+      "loader_path": "ShantouProductionVisual/ShantouCity",
+      "group_id": "CITY_OSM_way_577499391",
+      "created_group": false,
+      "registered_owner_id": "city/CITY_OSM_way_577499391",
+      "existing_group_path": "ShantouProductionVisual/ShantouCity",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y": 0.0,
+      "original_paving_nodes": [],
+      "glass_materials": [],
+      "vertex_color_nodes": [],
+      "retained_runtime_parts": [],
+      "source_bounds": [
+        {
+          "min": [
+            1910.6021728515625,
+            0.07999999821186066,
+            -1150.3812255859375
+          ],
+          "max": [
+            1922.85595703125,
+            16.78008270263672,
+            -1105.17431640625
+          ]
+        },
+        {
+          "min": [
+            1910.6021728515625,
+            0.07999999821186066,
+            -1150.3812255859375
+          ],
+          "max": [
+            1922.85595703125,
+            16.78008270263672,
+            -1105.17431640625
+          ]
+        }
+      ],
+      "retention_scope": "Complete authored body and saved Source roundtrip; no claim of retaining previous generic roof or facade"
+    }
+  ],
+  "shared_retirement": [],
+  "native_manifest": "res://content/tracks/shantou/city_asset_batches/20261012_second/native_assets.json",
+  "texture_directory": "res://content/tracks/shantou/city_asset_batches/20261012_second",
+  "texture_pools": [
+    "res://content/tracks/shantou/city_asset_batches/20261012_first/native_assets.json"
+  ],
+  "current_material_bindings": [],
+  "expected_colliders": 72,
+  "source_only_final_art_accepted": false,
+  "source_roundtrip_not_prior_game_retention": true,
+  "pending_runtime_delta": {}
+}

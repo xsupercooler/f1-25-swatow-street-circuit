@@ -1,0 +1,626 @@
+{
+  "name": "Shantou actual-wide-r02 independent pit-B geometry",
+  "beschreibung": "Independent full-width design candidate; flat unsurveyed height; user-authorized local corner adaptation. Not runtime accepted.",
+  "mittellinie": {
+    "art": "csv",
+    "datei": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\B\\wide-coupled\\input-pins\\wide-centreline-fc16001d898eb828.csv",
+    "csv_achsen": "y_oben_rechtshaendig",
+    "abtastung_m": 1.0,
+    "approximation_m": 0.0,
+    "glaettung_m": 0.0,
+    "hoehen_glaettung_m": 0.0,
+    "umkehren": false
+  },
+  "fahrbahn": {
+    "breite": 10.0,
+    "uebergang_m": 15.0,
+    "randlinie_breite": 0.2
+  },
+  "randstein": {
+    "breite": 0.5,
+    "profil_hoehe_m": 0.025
+  },
+  "gruenstreifen": {
+    "breite": 0.5
+  },
+  "kiesbett": {
+    "aktiv": false
+  },
+  "barriere": {
+    "abstand": 2.0,
+    "mindestabstand": 2.0,
+    "hoehe": 1.2,
+    "dicke": 0.4,
+    "luecke_m": 2.0
+  },
+  "start_ziel": {
+    "punkt": [
+      289.00543,
+      629.555817
+    ],
+    "s": 0.0
+  },
+  "startaufstellung": {
+    "anzahl": 20,
+    "abstand_m": 8.0,
+    "abstand_pole_m": 6.0,
+    "pole_seite": "rechts",
+    "seitenversatz_m": 4.5
+  },
+  "boxengasse": {
+    "aktiv": true,
+    "seite": "rechts",
+    "einfahrt_vor_start_m": 680.0,
+    "ausfahrt_nach_start_m": -280.0,
+    "breite": 6.5,
+    "abstand_fahrbahn": 1.2,
+    "boxen": 11,
+    "ausfahrt_spur_m": 100.0,
+    "gebaeude": true,
+    "gebaeude_modell": "generiert",
+    "anlauf_m": 30.0,
+    "uebergang_m": 70.0,
+    "box_abstand_m": 13.2,
+    "gebaeude_tiefe_m": 7.5,
+    "hinter_box_m": 0.6,
+    "tempolimit_kmh": 60.0,
+    "mauer_abstand_m": 0.6,
+    "mauer_dicke": 0.4
+  },
+  "drs": {
+    "anzahl": 1
+  },
+  "geometrie": {
+    "schritt_m": 1.0
+  },
+  "ausgabe": {
+    "achsen": "y_oben_rechtshaendig",
+    "netz_json_voll": false
+  },
+  "shantou_provenance": {
+    "canonical_source": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+    "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+    "candidate": "N",
+    "reference_polyline_length_m": 6444.706947304261,
+    "source_transform": {
+      "scale": 1.0,
+      "input_axes": "x=east,z=-north,y=up",
+      "input_bbox_centre_xz_m": [
+        -228.45261899999997,
+        -599.483288
+      ],
+      "rotation_deg": 19.448999999999863,
+      "world_offset_xz_m": [
+        133.65035210996479,
+        -39.53796513946713
+      ],
+      "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+    },
+    "coordinates_already_in_world_space": true,
+    "extra_world_offset": [
+      0,
+      0,
+      0
+    ],
+    "automatic_fit_or_rescale": false,
+    "flat_elevation_not_surveyed": true,
+    "local_width_adjustments": [],
+    "rounding_design": "rounding-design.json",
+    "explicit_corner_radii": [
+      {
+        "canonical_index": 10,
+        "osm_node_id": 5048947368,
+        "source_station_m": 349.313671,
+        "turn_deg": 92.68319089552243,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 20.959246635485115,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.8104315177200005,
+        "right_halfwidth_m": 9.9804303
+      },
+      {
+        "canonical_index": 17,
+        "osm_node_id": 5048947676,
+        "source_station_m": 765.382299,
+        "turn_deg": 88.22552611222223,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 13.572992403416572,
+        "trim_limited": false,
+        "left_halfwidth_m": 8.520252957379995,
+        "right_halfwidth_m": 5.641208302680001
+      },
+      {
+        "canonical_index": 21,
+        "osm_node_id": 5352677780,
+        "source_station_m": 1085.683082,
+        "turn_deg": 17.727186053937107,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 18.783633151230113,
+        "trim_each_side_m": 2.929211458512468,
+        "trim_limited": true,
+        "left_halfwidth_m": 16.041933991479997,
+        "right_halfwidth_m": 5.0
+      },
+      {
+        "canonical_index": 22,
+        "osm_node_id": 5048947381,
+        "source_station_m": 1109.891524,
+        "turn_deg": 90.22756647641144,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 18.783633151230116,
+        "trim_each_side_m": 18.858386239952615,
+        "trim_limited": true,
+        "left_halfwidth_m": 10.033325863840066,
+        "right_halfwidth_m": 6.318837979679985
+      },
+      {
+        "canonical_index": 24,
+        "osm_node_id": 1603408904,
+        "source_station_m": 1346.151221,
+        "turn_deg": 41.00966236522503,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 7.479615792728639,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.0,
+        "right_halfwidth_m": 7.0
+      },
+      {
+        "canonical_index": 30,
+        "osm_node_id": 1603408921,
+        "source_station_m": 1630.628958,
+        "turn_deg": 77.8971423277079,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 16.165978134898833,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.0,
+        "right_halfwidth_m": 7.0
+      },
+      {
+        "canonical_index": 31,
+        "osm_node_id": 1603408927,
+        "source_station_m": 1813.268046,
+        "turn_deg": 14.81063177791054,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 2.599433392782668,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.0,
+        "right_halfwidth_m": 7.0
+      },
+      {
+        "canonical_index": 32,
+        "osm_node_id": 5509806663,
+        "source_station_m": 1852.379667,
+        "turn_deg": 17.543441926006253,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 3.086056537624369,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.0,
+        "right_halfwidth_m": 7.0
+      },
+      {
+        "canonical_index": 34,
+        "osm_node_id": 1603408941,
+        "source_station_m": 1963.533647,
+        "turn_deg": 27.476346873643966,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 4.889593647632648,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.924424166379999,
+        "right_halfwidth_m": 7.075575833620001
+      },
+      {
+        "canonical_index": 35,
+        "osm_node_id": 1603408949,
+        "source_station_m": 2159.54788,
+        "turn_deg": 27.55708491522814,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 4.9045299197055146,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.363447361599995,
+        "right_halfwidth_m": 6.363447361599995
+      },
+      {
+        "canonical_index": 36,
+        "osm_node_id": 5134481868,
+        "source_station_m": 2181.909244,
+        "turn_deg": 64.48057122704873,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 8.830023878899164,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 38,
+        "osm_node_id": 1603408948,
+        "source_station_m": 2377.987217,
+        "turn_deg": 55.40501598560119,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 7.350946075149532,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.064955770439983,
+        "right_halfwidth_m": 7.064955770439983
+      },
+      {
+        "canonical_index": 39,
+        "osm_node_id": 1603408932,
+        "source_station_m": 2558.651144,
+        "turn_deg": 76.07132443816589,
+        "requested_radius_m": 22.0,
+        "allocated_radius_m": 22.0,
+        "trim_each_side_m": 17.210346318795985,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.846529481920009,
+        "right_halfwidth_m": 6.846529481920009
+      },
+      {
+        "canonical_index": 42,
+        "osm_node_id": 1603408920,
+        "source_station_m": 2723.012229,
+        "turn_deg": 64.78461258757365,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 13.999999999999998,
+        "trim_each_side_m": 8.882033338297408,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 44,
+        "osm_node_id": 5048947344,
+        "source_station_m": 2843.09814,
+        "turn_deg": 83.30273798165794,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.000000000000002,
+        "trim_each_side_m": 12.452245465841852,
+        "trim_limited": false,
+        "left_halfwidth_m": 11.180099144800037,
+        "right_halfwidth_m": 5.730069975199998
+      },
+      {
+        "canonical_index": 49,
+        "osm_node_id": 5048947671,
+        "source_station_m": 3151.165632,
+        "turn_deg": 54.12030852270893,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 18.55888958458283,
+        "trim_each_side_m": 9.48078306131978,
+        "trim_limited": true,
+        "left_halfwidth_m": 12.474888719359862,
+        "right_halfwidth_m": 5.705538858240006
+      },
+      {
+        "canonical_index": 51,
+        "osm_node_id": 1316037165,
+        "source_station_m": 3165.835884,
+        "turn_deg": 31.13470580503827,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 11.4543673168812,
+        "trim_each_side_m": 3.1910824551064856,
+        "trim_limited": true,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 53,
+        "osm_node_id": 5048947596,
+        "source_station_m": 3183.130151,
+        "turn_deg": 82.3566956635317,
+        "requested_radius_m": 15.829327482599906,
+        "allocated_radius_m": 13.956725661887738,
+        "trim_each_side_m": 12.208876395395562,
+        "trim_limited": true,
+        "left_halfwidth_m": 5.45798153132001,
+        "right_halfwidth_m": 10.829327482599906
+      },
+      {
+        "canonical_index": 57,
+        "osm_node_id": 5048947674,
+        "source_station_m": 3374.847296,
+        "turn_deg": 15.920392700470048,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 20.0,
+        "trim_each_side_m": 2.7966495477575366,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.0,
+        "right_halfwidth_m": 14.0
+      },
+      {
+        "canonical_index": 62,
+        "osm_node_id": 5048947398,
+        "source_station_m": 3538.410089,
+        "turn_deg": 98.81632238520737,
+        "requested_radius_m": 20.0,
+        "allocated_radius_m": 18.979328806412585,
+        "trim_each_side_m": 22.149947319461248,
+        "trim_limited": true,
+        "left_halfwidth_m": 5.560684734519998,
+        "right_halfwidth_m": 10.894806982160022
+      },
+      {
+        "canonical_index": 63,
+        "osm_node_id": 5048947529,
+        "source_station_m": 3564.86142,
+        "turn_deg": 13.938766814272652,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 13.548932798746291,
+        "trim_each_side_m": 1.6562510825858354,
+        "trim_limited": true,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 64,
+        "osm_node_id": 736886419,
+        "source_station_m": 3850.03079,
+        "turn_deg": 74.62583984696079,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 10.670131828447587,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 65,
+        "osm_node_id": 736886896,
+        "source_station_m": 3870.978233,
+        "turn_deg": 12.803605359739718,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 1.5707976303630604,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 70,
+        "osm_node_id": 5171342911,
+        "source_station_m": 4079.805451,
+        "turn_deg": 87.96509348738323,
+        "requested_radius_m": 22.0,
+        "allocated_radius_m": 22.0,
+        "trim_each_side_m": 21.232205703966233,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 77,
+        "osm_node_id": 5048947548,
+        "source_station_m": 4253.018313,
+        "turn_deg": 29.041460646154647,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 6.9775841074803555,
+        "trim_each_side_m": 1.8072196264679554,
+        "trim_limited": true,
+        "left_halfwidth_m": 4.198404462279983,
+        "right_halfwidth_m": 7.40322356341998
+      },
+      {
+        "canonical_index": 78,
+        "osm_node_id": 1316037178,
+        "source_station_m": 4267.21332,
+        "turn_deg": 115.07423431079718,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 6.9775841074803555,
+        "trim_each_side_m": 10.968286636725889,
+        "trim_limited": true,
+        "left_halfwidth_m": 5.640228392799998,
+        "right_halfwidth_m": 6.359771607200002
+      },
+      {
+        "canonical_index": 81,
+        "osm_node_id": 1603573822,
+        "source_station_m": 4462.514331,
+        "turn_deg": 12.430283472815148,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 1.5246302962417624,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.631796024299993,
+        "right_halfwidth_m": 3.7314174164600056
+      },
+      {
+        "canonical_index": 84,
+        "osm_node_id": 1603408879,
+        "source_station_m": 4564.23424,
+        "turn_deg": 88.0824808322473,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 13.539130624837084,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.9562442175999974,
+        "right_halfwidth_m": 6.0437557824000026
+      },
+      {
+        "canonical_index": 85,
+        "osm_node_id": 5171342825,
+        "source_station_m": 4656.663901,
+        "turn_deg": 105.05337102723057,
+        "requested_radius_m": 10.0,
+        "allocated_radius_m": 8.913519310744078,
+        "trim_each_side_m": 11.627533649330092,
+        "trim_limited": true,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 88,
+        "osm_node_id": 5171342817,
+        "source_station_m": 4676.030153,
+        "turn_deg": 39.44709856792126,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 7.614495561330969,
+        "trim_each_side_m": 2.729915524672599,
+        "trim_limited": true,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 89,
+        "osm_node_id": 5171342816,
+        "source_station_m": 4682.425643,
+        "turn_deg": 39.01094657845979,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 8.5426365230989,
+        "trim_each_side_m": 3.0260246668757933,
+        "trim_limited": true,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 92,
+        "osm_node_id": 1603408873,
+        "source_station_m": 4701.6238,
+        "turn_deg": 80.49451906858603,
+        "requested_radius_m": 10.0,
+        "allocated_radius_m": 10.0,
+        "trim_each_side_m": 8.464803842780368,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.800133039999979,
+        "right_halfwidth_m": 6.199866960000021
+      },
+      {
+        "canonical_index": 94,
+        "osm_node_id": 1603408866,
+        "source_station_m": 4740.314979,
+        "turn_deg": 17.05928156122355,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 2.3996788218275245,
+        "trim_limited": false,
+        "left_halfwidth_m": 3.5,
+        "right_halfwidth_m": 6.750201633099979
+      },
+      {
+        "canonical_index": 96,
+        "osm_node_id": 1603408861,
+        "source_station_m": 4816.996047,
+        "turn_deg": 13.681053497267524,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 1.9193635816793104,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.096981003799979,
+        "right_halfwidth_m": 6.503370417900053
+      },
+      {
+        "canonical_index": 97,
+        "osm_node_id": 1603408859,
+        "source_station_m": 4870.878786,
+        "turn_deg": 101.36229104511833,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 19.535060875673263,
+        "trim_limited": false,
+        "left_halfwidth_m": 7.288187000639961,
+        "right_halfwidth_m": 4.489530575080039
+      },
+      {
+        "canonical_index": 103,
+        "osm_node_id": 5573741605,
+        "source_station_m": 4994.195756,
+        "turn_deg": 16.425729199692263,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 2.3093024134243167,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.079129313839996,
+        "right_halfwidth_m": 5.551730082800008
+      },
+      {
+        "canonical_index": 106,
+        "osm_node_id": 1603408844,
+        "source_station_m": 5070.482762,
+        "turn_deg": 105.70902727350946,
+        "requested_radius_m": 18.0,
+        "allocated_radius_m": 18.0,
+        "trim_each_side_m": 23.76103417746903,
+        "trim_limited": false,
+        "left_halfwidth_m": 9.023179203479865,
+        "right_halfwidth_m": 5.467819085080024
+      },
+      {
+        "canonical_index": 113,
+        "osm_node_id": 1603408833,
+        "source_station_m": 5192.996124,
+        "turn_deg": 23.674907505983715,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 3.353491175554787,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.231006825279973,
+        "right_halfwidth_m": 5.933190774160008
+      },
+      {
+        "canonical_index": 117,
+        "osm_node_id": 5472455868,
+        "source_station_m": 5325.164247,
+        "turn_deg": 90.49158326816722,
+        "requested_radius_m": 16.0,
+        "allocated_radius_m": 16.0,
+        "trim_each_side_m": 16.1378682281965,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 122,
+        "osm_node_id": 5472455867,
+        "source_station_m": 5532.280256,
+        "turn_deg": 89.08289664782149,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 14.0,
+        "trim_each_side_m": 13.777683878829233,
+        "trim_limited": false,
+        "left_halfwidth_m": 6.0,
+        "right_halfwidth_m": 6.0
+      },
+      {
+        "canonical_index": 125,
+        "osm_node_id": 5048947595,
+        "source_station_m": 5704.827693,
+        "turn_deg": 98.86537982905865,
+        "requested_radius_m": 14.0,
+        "allocated_radius_m": 13.999999999999998,
+        "trim_each_side_m": 16.35295356632243,
+        "trim_limited": false,
+        "left_halfwidth_m": 5.672441269239994,
+        "right_halfwidth_m": 14.72702916766016
+      }
+    ],
+    "width_policy": "D:\\Codex\\RacingGame\\maintenance\\f125-full-loop-20261128\\asset-full-width-policy.json",
+    "width_policy_sha256": "5949f79a93d22516b77d194d437a71c1b6af5f576c4f64eac3591992bcd47eb0",
+    "full_carriageway": true,
+    "central_obstacles_removed_from_authored_racing_surface": true,
+    "canonical_controls_preserved": 138,
+    "derived_control_count": 69
+  },
+  "seitenraum": {
+    "abschnitte": [
+      {
+        "von_s": 6154.0602514278335,
+        "bis_s": 140.0,
+        "seite": "links",
+        "barriere_abstand": 0.5
+      },
+      {
+        "von_s": 6154.0602514278335,
+        "bis_s": 140.0,
+        "seite": "links",
+        "barriere_abstand": 0.5
+      }
+    ]
+  }
+}

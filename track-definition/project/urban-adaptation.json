@@ -1,0 +1,66 @@
+{
+  "schema": "shantou.f125.urban-adaptation/1",
+  "adopted_date_china": "2026-11-28",
+  "feedback_id": "FB-20261128-F125-BUILDING-RELOCATION",
+  "user_instruction_zh": "我的想法是你拓宽赛道或修改转角弧度，如果穿过建筑，可以把建筑往赛道外挪，毕竟街边建筑后边的那些建筑很多是看不到，反而你可以缩减掉那些建筑。这样赛道处理起来更灵活。",
+  "priority": "Preserve full two-way racing pavement and useful corner radii. Resolve conflicts through local scenery relocation and selective background reduction.",
+  "supersedes": [
+    "Absolute requirement to preserve every ordinary building anchor",
+    "Preference for millimetre-clearance roadside wall adaptations solely to retain an ordinary building position"
+  ],
+  "permitted": [
+    "Move conflicting roadside building instances outward from the race corridor",
+    "Adjust adjacent ordinary building placement to preserve a coherent visible street frontage",
+    "Omit or simplify obscured back-row building instances and their unneeded export resources",
+    "Apply modest orientation adjustments when needed for a continuous frontage"
+  ],
+  "recognition_targets": [
+    "People Square south-gate start on Haibin Road, eastbound",
+    "Shantou waterfront character",
+    "Small Park and Jinfeng landmark relationships",
+    "Recognisable roadside building massing, facade colours and materials"
+  ],
+  "working_clearance_target": {
+    "ordinary_building_to_barrier_m": 0.5,
+    "status": "Initial authoring target chosen for practical clearance; not a user-specified threshold or surveyed safety standard",
+    "exceptions": "Review actual geometry and driving visibility; do not silently accept intersections or shrink the racing road to satisfy a background footprint"
+  },
+  "first_work_items": [
+    "oldtown_1069111041",
+    "oldtown_1069111021",
+    "oldtown_1069111039",
+    "fuping_1069107772"
+  ],
+  "implementation": {
+    "base": "Validated full-width 0.2.2 road and ordinary barriers",
+    "candidate_directory": "F125_Shantou/assets/n-landmark-integration/relocated-city-r01",
+    "retired_as_preferred_approach": "city-next-1041-r01 millimetre-clearance body-boundary scheme; retain as diagnostic evidence, do not integrate by default",
+    "source_policy": "Keep reusable editable models and textures; move instances in the new candidate. Omitted background means absent from the candidate export, not erasing the only source file.",
+    "required_ledger": "For each change, record old/new transform, displacement, removed or simplified background IDs, visibility rationale and geometry checks",
+    "checks": [
+      "Full-width road and collision continuity",
+      "Building/barrier and building/building intersections",
+      "Driver-view frontage continuity and Shantou recognition",
+      "LOD and camera visibility",
+      "Actual ERP and game validation after integration"
+    ]
+  },
+  "status": "13_model_relocation_candidate_sealed_ERP_030_build_in_progress",
+  "first_candidate": {
+    "delivery": "F125_Shantou/assets/n-landmark-integration/relocated-city-r01/delivery.json",
+    "sha256": "4624523b646c543565bda4f4331cf353d76b16b1deef2877201878046d77eeb1",
+    "root_input_review": "maintenance/f125-full-loop-20261128/root-relocated-city-input-review.json",
+    "changed_instances": 4,
+    "unchanged_instances": 9,
+    "source_GLB_files_unchanged": 26,
+    "displacements_m": {
+      "oldtown_1069111041": 4.603194236755371,
+      "oldtown_1069111039": 2.4592037200927734,
+      "oldtown_1069111021": 1.4842758178710938,
+      "fuping_1069107772": 0.4057760238647461
+    },
+    "actual_deleted_instances": 0,
+    "background_reservation": "OSM_way_1069111040 is not in the active 13-model scene; future placement must resolve the 6.486 square metre footprint overlap. No invisibility or actual deletion is claimed.",
+    "runtime_accepted": false
+  }
+}

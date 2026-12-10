@@ -1,0 +1,126 @@
+{
+  "screening_only": true,
+  "source_map": "D:\\Codex\\RacingGame\\maintenance\\f125-route-expansion-20261128\\map-data.json",
+  "square_source": "Retained OSM polygons, 6 decimal coordinates; not surveyed legal boundaries or current facility clearance",
+  "world_transform": {
+    "scale": 1.0,
+    "input_axes": "x=east,z=-north,y=up",
+    "input_bbox_centre_xz_m": [
+      -228.45261899999997,
+      -599.483288
+    ],
+    "rotation_deg": 19.448999999999863,
+    "world_offset_xz_m": [
+      133.65035210996479,
+      -39.53796513946713
+    ],
+    "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+  },
+  "square_polygons": [
+    {
+      "osm_id": 527201447,
+      "world_xz_polygon_m": [
+        [
+          222.39278346281486,
+          360.43886486085074
+        ],
+        [
+          469.1338176938759,
+          427.49774847567403
+        ],
+        [
+          417.98225425792555,
+          630.6731572138463
+        ],
+        [
+          399.16049364928904,
+          647.7562296234073
+        ],
+        [
+          181.91562202464283,
+          597.842168030842
+        ],
+        [
+          170.46269328163433,
+          581.1658957265386
+        ],
+        [
+          189.63347136674906,
+          498.3305338233756
+        ],
+        [
+          204.8900160709836,
+          433.94648295918864
+        ],
+        [
+          222.39278346281486,
+          360.43886486085074
+        ]
+      ]
+    },
+    {
+      "osm_id": 1339229500,
+      "world_xz_polygon_m": [
+        [
+          76.40096871841304,
+          384.6789319606981
+        ],
+        [
+          176.15745189077631,
+          410.34207946705504
+        ],
+        [
+          140.95163067093875,
+          572.0436550553368
+        ],
+        [
+          135.5104411136066,
+          577.3237249262376
+        ],
+        [
+          128.60892067032168,
+          579.372827147886
+        ],
+        [
+          43.656131899101936,
+          560.5899091715992
+        ],
+        [
+          36.25068711536488,
+          545.3428728646256
+        ],
+        [
+          76.40096871841304,
+          384.6789319606981
+        ]
+      ]
+    }
+  ],
+  "overlap_by_square": [
+    {
+      "osm_id": 527201447,
+      "source_edited_at": "2018-03-31T11:39:26Z",
+      "surface_overlap_triangle_centroid_area_m2": {
+        "gras": 5714.9501953125,
+        "mauer": 198.56275939941406,
+        "boxengasse": 3989.93408203125,
+        "startbox": 17.356063842773438,
+        "gebaeude": 2075.51611328125
+      }
+    },
+    {
+      "osm_id": 1339229500,
+      "source_edited_at": "2024-12-01T13:57:19Z",
+      "surface_overlap_triangle_centroid_area_m2": {
+        "gras": 1644.8612060546875,
+        "mauer": 85.94691467285156,
+        "boxengasse": 2217.456787109375,
+        "gebaeude": 1931.67138671875
+      }
+    }
+  ],
+  "pit_boxes_inside_square_count": 9,
+  "grid_centres_inside_square_count": 0,
+  "pit_footprint_accepted": false,
+  "meaning": "Automatic pit/garage geometry is a concept only. An overlap is a screening conflict to redesign or verify, not permission to occupy the square. Main route stays outside the square."
+}

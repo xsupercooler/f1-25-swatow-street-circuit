@@ -1,0 +1,2266 @@
+{
+  "schema": "p8.city-material-batch-plan/1",
+  "track_id": "shantou.street.main",
+  "batch_id": "ordinary_pbr_100_r02",
+  "selected_owners": [
+    {
+      "id": "CITY_OSM_way_1069154798",
+      "profile_id": "cream_plaster",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 2.5,
+      "current_station_m": 1239.304,
+      "side": "right",
+      "route_distance_m": 11.068,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069154797",
+      "profile_id": "warm_old_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 1275.394,
+      "side": "right",
+      "route_distance_m": 11.452,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_582929206",
+      "profile_id": "cream_plaster",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 1282.988,
+      "side": "left",
+      "route_distance_m": 11.655,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069173653",
+      "profile_id": "terracotta",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1446.756,
+      "side": "right",
+      "route_distance_m": 11.991,
+      "segment_id": "S08",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V030/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572662053",
+      "profile_id": "warm_old_plaster",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 418.865,
+      "side": "left",
+      "route_distance_m": 11.991,
+      "segment_id": "S03",
+      "existing_geometry_family": "low_courtyard",
+      "segment_reference": "streetview/V009/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572662083",
+      "profile_id": "cream_plaster",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 601.714,
+      "side": "right",
+      "route_distance_m": 11.991,
+      "segment_id": "S03",
+      "existing_geometry_family": "low_courtyard",
+      "segment_reference": "streetview/V009/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069451086",
+      "profile_id": "terracotta",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 1421.303,
+      "side": "right",
+      "route_distance_m": 11.994,
+      "segment_id": "S06",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572662065",
+      "profile_id": "warm_old_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 3.0,
+      "current_station_m": 560.855,
+      "side": "left",
+      "route_distance_m": 11.994,
+      "segment_id": "S03",
+      "existing_geometry_family": "low_courtyard",
+      "segment_reference": "streetview/V009/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069120617",
+      "profile_id": "muted_brick",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1382.369,
+      "side": "right",
+      "route_distance_m": 11.995,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069120616",
+      "profile_id": "cream_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1374.559,
+      "side": "left",
+      "route_distance_m": 11.998,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572662056",
+      "profile_id": "muted_brick",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.0,
+      "current_station_m": 483.865,
+      "side": "left",
+      "route_distance_m": 11.999,
+      "segment_id": "S03",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V009/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069120615",
+      "profile_id": "warm_old_plaster",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1397.991,
+      "side": "left",
+      "route_distance_m": 12.0,
+      "segment_id": "S06",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069154785",
+      "profile_id": "terracotta",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1290.583,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S06",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V023/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069451081",
+      "profile_id": "warm_ceramic",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 2.5,
+      "current_station_m": 718.336,
+      "side": "left",
+      "route_distance_m": 12.0,
+      "segment_id": "S04",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V014/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069451082",
+      "profile_id": "grey_stone",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 656.137,
+      "side": "left",
+      "route_distance_m": 12.0,
+      "segment_id": "S04",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V014/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_582929164",
+      "profile_id": "warm_old_plaster",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2439.902,
+      "side": "right",
+      "route_distance_m": 8.991,
+      "segment_id": "S11",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V043/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069207042",
+      "profile_id": "S12_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2550.0057569480055,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_1069463037",
+      "profile_id": "chalk_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2485.208,
+      "side": "left",
+      "route_distance_m": 9.899,
+      "segment_id": "S11",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V043/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069109937",
+      "profile_id": "warm_old_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2315.503,
+      "side": "right",
+      "route_distance_m": 11.669,
+      "segment_id": "S09",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V035/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_582929189",
+      "profile_id": "terracotta",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2260.594,
+      "side": "right",
+      "route_distance_m": 11.893,
+      "segment_id": "S09",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V035/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069469010",
+      "profile_id": "S12_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2836.3981481321234,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_582929196",
+      "profile_id": "terracotta",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2285.192,
+      "side": "right",
+      "route_distance_m": 11.997,
+      "segment_id": "S09",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V035/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069118794",
+      "profile_id": "warm_old_plaster",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2072.68,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S09",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V035/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069207041",
+      "profile_id": "S12_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2575.210399567893,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_1069463039",
+      "profile_id": "chalk_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 3.0,
+      "current_station_m": 2659.369,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S12",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V047/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_573434658",
+      "profile_id": "muted_brick",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 4058.244,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S15",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V063/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_573010358",
+      "profile_id": "S15_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4107.4700462959345,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_573434655",
+      "profile_id": "S15_right_warm_aged_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4129.682404720581,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573434657",
+      "profile_id": "S15_right_warm_aged_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4139.817376382452,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573434653",
+      "profile_id": "S15_right_warm_aged_plaster",
+      "age": 0.8,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4169.031931176362,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573434656",
+      "profile_id": "S15_right_warm_aged_plaster",
+      "age": 0.8,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4118.338440829537,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573434654",
+      "profile_id": "S15_right_warm_aged_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4106.756649231244,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573010356",
+      "profile_id": "S15_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4156.551948371753,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_575883707",
+      "profile_id": "S14_right_offwhite_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3621.8680498012404,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_575883713",
+      "profile_id": "S14_right_offwhite_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3716.840158579018,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_572987505",
+      "profile_id": "S15_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3811.1935185909433,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_576320422",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 5639.71884361511,
+      "side": "right",
+      "source_owner": "OSM_way_576320422",
+      "production_piece_id": "OSM_way_576320422",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/1",
+        "whole_group_LOD0": "CITY_OSM_way_576320422_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576320422_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_572764856",
+      "profile_id": "S16_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 5011.605621166443,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_572662234",
+      "profile_id": "S16_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4671.336991132941,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_572662232",
+      "profile_id": "S16_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4633.028324391336,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573387789",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 5631.270674827846,
+      "side": "left",
+      "source_owner": "OSM_way_573387789",
+      "production_piece_id": "OSM_way_573387789",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/0",
+        "whole_group_LOD0": "CITY_OSM_way_573387789_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_573387789_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_572950076",
+      "profile_id": "S16_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4981.330345040273,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_571536074",
+      "profile_id": "cream_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 7329.478,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_571536075",
+      "profile_id": "warm_old_plaster",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 7306.083,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_577499394",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6269.707069657943,
+      "side": "right",
+      "source_owner": "OSM_way_577499394",
+      "production_piece_id": "OSM_way_577499394",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/18",
+        "whole_group_LOD0": "CITY_OSM_way_577499394_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499394_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536077",
+      "profile_id": "chalk_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 7267.093,
+      "side": "right",
+      "route_distance_m": 12.002,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_577499276",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 6242.208607217304,
+      "side": "left",
+      "source_owner": "OSM_way_577499276",
+      "production_piece_id": "OSM_way_577499276",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/17",
+        "whole_group_LOD0": "CITY_OSM_way_577499276_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499276_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_relation_8145148",
+      "profile_id": "chalk_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 8049.283,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_570881998",
+      "profile_id": "grey_stone",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 8688.338,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S23",
+      "existing_geometry_family": "glass_tower",
+      "segment_reference": "streetview/V126/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572764878",
+      "profile_id": "terracotta",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 2.5,
+      "current_station_m": 8480.159,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572764893",
+      "profile_id": "warm_ceramic",
+      "age": 0.67,
+      "colour_variant": 2,
+      "texture_scale_m": 3.0,
+      "current_station_m": 8424.581,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832825",
+      "profile_id": "muted_brick",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 7752.578,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832847",
+      "profile_id": "terracotta",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 2.5,
+      "current_station_m": 7839.4,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832848",
+      "profile_id": "chalk_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 7894.65,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832849",
+      "profile_id": "chalk_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 3.0,
+      "current_station_m": 7863.078,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832850",
+      "profile_id": "chalk_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 7926.221,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572832851",
+      "profile_id": "chalk_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 3.0,
+      "current_station_m": 7972.657,
+      "side": "right",
+      "route_distance_m": 12.0,
+      "segment_id": "S22",
+      "existing_geometry_family": "high_residential",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069173660",
+      "profile_id": "warm_old_plaster",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 1723.712,
+      "side": "right",
+      "route_distance_m": 11.802,
+      "segment_id": "S08",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V030/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_572792639",
+      "profile_id": "muted_brick",
+      "age": 0.33,
+      "colour_variant": 1,
+      "texture_scale_m": 2.5,
+      "current_station_m": 7705.058,
+      "side": "right",
+      "route_distance_m": 11.988,
+      "segment_id": "S22",
+      "existing_geometry_family": "old_commercial",
+      "segment_reference": "streetview/V120/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069119328",
+      "profile_id": "chalk_plaster",
+      "age": 1.0,
+      "colour_variant": 3,
+      "texture_scale_m": 3.0,
+      "current_station_m": 1508.074,
+      "side": "left",
+      "route_distance_m": 11.993,
+      "segment_id": "S08",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V030/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069173637",
+      "profile_id": "warm_old_plaster",
+      "age": 0.0,
+      "colour_variant": 0,
+      "texture_scale_m": 2.5,
+      "current_station_m": 1781.356,
+      "side": "left",
+      "route_distance_m": 11.993,
+      "segment_id": "S08",
+      "existing_geometry_family": "classical_arcade",
+      "segment_reference": "streetview/V030/forward|right|back|left.jpg",
+      "facade_evidence": "representative street type; approximate ordinary facade design, not exact building survey"
+    },
+    {
+      "id": "CITY_OSM_way_1069449547",
+      "profile_id": "S12_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2733.401232321957,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_1069451470",
+      "profile_id": "S14_left_warm_pale_ceramic",
+      "age": 0.65,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2904.047229977464,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_1069469014",
+      "profile_id": "S14_right_offwhite_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 2927.9250290839323,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_1069451472",
+      "profile_id": "S14_left_warm_pale_ceramic",
+      "age": 0.65,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3069.0407130940025,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_573786067",
+      "profile_id": "S14_left_warm_pale_ceramic",
+      "age": 0.65,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3310.4940730336743,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_573786069",
+      "profile_id": "S14_left_warm_pale_ceramic",
+      "age": 0.65,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3352.242113116472,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_573786111",
+      "profile_id": "S14_right_offwhite_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3419.036850896361,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_575883708",
+      "profile_id": "S14_right_offwhite_plaster",
+      "age": 0.8,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 3638.629571230418,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_572662131",
+      "profile_id": "S16_right_aged_dark_plaster",
+      "age": 0.8,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4339.794052454131,
+      "side": "right"
+    },
+    {
+      "id": "CITY_OSM_way_573010329",
+      "profile_id": "S16_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4435.595496263639,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_573010328",
+      "profile_id": "S16_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 2,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4463.03792082379,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_572950085",
+      "profile_id": "S16_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4819.05622321605,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_572950082",
+      "profile_id": "S16_left_aged_ceramic_light",
+      "age": 0.65,
+      "colour_variant": 3,
+      "texture_scale_m": 2.0,
+      "current_station_m": 4922.183877143771,
+      "side": "left"
+    },
+    {
+      "id": "CITY_OSM_way_576320534",
+      "profile_id": "ceramic_white_soft",
+      "age": 0.22,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 5741.202432464284,
+      "side": "right",
+      "source_owner": "OSM_way_576320534",
+      "production_piece_id": "OSM_way_576320534",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/2",
+        "whole_group_LOD0": "CITY_OSM_way_576320534_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576320534_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_left",
+        "V103_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576320536",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 5789.012500205516,
+      "side": "right",
+      "source_owner": "OSM_way_576320536",
+      "production_piece_id": "OSM_way_576320536",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/3",
+        "whole_group_LOD0": "CITY_OSM_way_576320536_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576320536_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576640343",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 5854.721549474528,
+      "side": "left",
+      "source_owner": "OSM_way_576640343",
+      "production_piece_id": "OSM_way_576640343",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/4",
+        "whole_group_LOD0": "CITY_OSM_way_576640343_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576640343_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576640344",
+      "profile_id": "ceramic_white_soft",
+      "age": 0.22,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 5882.671667875303,
+      "side": "left",
+      "source_owner": "OSM_way_576640344",
+      "production_piece_id": "OSM_way_576640344",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/5",
+        "whole_group_LOD0": "CITY_OSM_way_576640344_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576640344_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_left",
+        "V103_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499292",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 5934.9326820128335,
+      "side": "right",
+      "source_owner": "OSM_way_577499292",
+      "production_piece_id": "OSM_way_577499292",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/6",
+        "whole_group_LOD0": "CITY_OSM_way_577499292_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499292_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499291",
+      "profile_id": "ceramic_white_soft",
+      "age": 0.22,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 5967.575683425071,
+      "side": "right",
+      "source_owner": "OSM_way_577499291",
+      "production_piece_id": "OSM_way_577499291",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/7",
+        "whole_group_LOD0": "CITY_OSM_way_577499291_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499291_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_left",
+        "V103_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576640355",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 5967.756154043405,
+      "side": "left",
+      "source_owner": "OSM_way_576640355",
+      "production_piece_id": "OSM_way_576640355",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/8",
+        "whole_group_LOD0": "CITY_OSM_way_576640355_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576640355_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499293",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6024.657955907769,
+      "side": "right",
+      "source_owner": "OSM_way_577499293",
+      "production_piece_id": "OSM_way_577499293",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/9",
+        "whole_group_LOD0": "CITY_OSM_way_577499293_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499293_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576640382",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6042.669416082722,
+      "side": "left",
+      "source_owner": "OSM_way_576640382",
+      "production_piece_id": "OSM_way_576640382",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/10",
+        "whole_group_LOD0": "CITY_OSM_way_576640382_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576640382_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499307",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 6062.275173301803,
+      "side": "right",
+      "source_owner": "OSM_way_577499307",
+      "production_piece_id": "OSM_way_577499307",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/11",
+        "whole_group_LOD0": "CITY_OSM_way_577499307_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499307_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_576640383",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6083.950344408896,
+      "side": "left",
+      "source_owner": "OSM_way_576640383",
+      "production_piece_id": "OSM_way_576640383",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/12",
+        "whole_group_LOD0": "CITY_OSM_way_576640383_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_576640383_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499308",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6116.546089414879,
+      "side": "right",
+      "source_owner": "OSM_way_577499308",
+      "production_piece_id": "OSM_way_577499308",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/13",
+        "whole_group_LOD0": "CITY_OSM_way_577499308_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499308_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499286",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 6133.796579005066,
+      "side": "left",
+      "source_owner": "OSM_way_577499286",
+      "production_piece_id": "OSM_way_577499286",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/14",
+        "whole_group_LOD0": "CITY_OSM_way_577499286_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499286_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499309",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6189.824905314967,
+      "side": "right",
+      "source_owner": "OSM_way_577499309",
+      "production_piece_id": "OSM_way_577499309",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/15",
+        "whole_group_LOD0": "CITY_OSM_way_577499309_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499309_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499274",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6211.033647998352,
+      "side": "left",
+      "source_owner": "OSM_way_577499274",
+      "production_piece_id": "OSM_way_577499274",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/16",
+        "whole_group_LOD0": "CITY_OSM_way_577499274_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499274_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_577499277",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6275.261954186588,
+      "side": "left",
+      "source_owner": "OSM_way_577499277",
+      "production_piece_id": "OSM_way_577499277",
+      "region": "S18",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/19",
+        "whole_group_LOD0": "CITY_OSM_way_577499277_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_577499277_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_579202067",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6473.376641376463,
+      "side": "left",
+      "source_owner": "OSM_way_579202067",
+      "production_piece_id": "OSM_way_579202067",
+      "region": "S19",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/20",
+        "whole_group_LOD0": "CITY_OSM_way_579202067_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_579202067_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_579202069",
+      "profile_id": "brick_salmon_courses",
+      "age": 0.24,
+      "colour_variant": 0,
+      "texture_scale_m": 1.8,
+      "current_station_m": 6518.537084179465,
+      "side": "left",
+      "source_owner": "OSM_way_579202069",
+      "production_piece_id": "OSM_way_579202069",
+      "region": "S19",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/21",
+        "whole_group_LOD0": "CITY_OSM_way_579202069_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_579202069_LOD1"
+      },
+      "reference_type_keys": [
+        "V098_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_BRICK_MUTED",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_572812305",
+      "profile_id": "brick_salmon_courses",
+      "age": 0.24,
+      "colour_variant": 0,
+      "texture_scale_m": 1.8,
+      "current_station_m": 6598.16259765625,
+      "side": "right",
+      "source_owner": "OSM_way_572812305",
+      "production_piece_id": "OSM_way_572812305",
+      "region": "S19",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/22",
+        "whole_group_LOD0": "CITY_OSM_way_572812305_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_572812305_LOD1"
+      },
+      "reference_type_keys": [
+        "V098_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_BRICK_MUTED",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_572812289",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6615.921875,
+      "side": "right",
+      "source_owner": "OSM_way_572812289",
+      "production_piece_id": "OSM_way_572812289",
+      "region": "S19",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/23",
+        "whole_group_LOD0": "CITY_OSM_way_572812289_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_572812289_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536150",
+      "profile_id": "ceramic_grey_worn",
+      "age": 0.38,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6738.515634548918,
+      "side": "right",
+      "source_owner": "OSM_way_571536150",
+      "production_piece_id": "OSM_way_571536150",
+      "region": "S20",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/24",
+        "whole_group_LOD0": "CITY_OSM_way_571536150_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_571536150_LOD1"
+      },
+      "reference_type_keys": [
+        "V099_left",
+        "V099_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_GREY",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536152",
+      "profile_id": "ceramic_cream_clean",
+      "age": 0.12,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6798.395509918224,
+      "side": "right",
+      "source_owner": "OSM_way_571536152",
+      "production_piece_id": "OSM_way_571536152",
+      "region": "S20",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/25",
+        "whole_group_LOD0": "CITY_OSM_way_571536152_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_571536152_LOD1"
+      },
+      "reference_type_keys": [
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536102",
+      "profile_id": "ceramic_cream_clean",
+      "age": 0.12,
+      "colour_variant": 0,
+      "texture_scale_m": 1.6,
+      "current_station_m": 6859.93789106467,
+      "side": "right",
+      "source_owner": "OSM_way_571536102",
+      "production_piece_id": "OSM_way_571536102",
+      "region": "S20",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/26",
+        "whole_group_LOD0": "CITY_OSM_way_571536102_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_571536102_LOD1"
+      },
+      "reference_type_keys": [
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536103",
+      "profile_id": "plaster_warm_faded",
+      "age": 0.28,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 6904.023190458169,
+      "side": "right",
+      "source_owner": "OSM_way_571536103",
+      "production_piece_id": "OSM_way_571536103",
+      "region": "S20",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/27",
+        "whole_group_LOD0": "CITY_OSM_way_571536103_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_571536103_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_right",
+        "V103_left"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WARM",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_571536105",
+      "profile_id": "stone_taupe_panels",
+      "age": 0.14,
+      "colour_variant": 0,
+      "texture_scale_m": 2.4,
+      "current_station_m": 6941.91511897891,
+      "side": "right",
+      "source_owner": "OSM_way_571536105",
+      "production_piece_id": "OSM_way_571536105",
+      "region": "S20",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/28",
+        "whole_group_LOD0": "CITY_OSM_way_571536105_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_571536105_LOD1"
+      },
+      "reference_type_keys": [
+        "V093_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_STONE_LIGHT",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    },
+    {
+      "id": "CITY_OSM_way_532105076",
+      "profile_id": "plaster_neutral_clean",
+      "age": 0.1,
+      "colour_variant": 0,
+      "texture_scale_m": 2.0,
+      "current_station_m": 7140.572532365377,
+      "side": "left",
+      "source_owner": "OSM_way_532105076",
+      "production_piece_id": "OSM_way_532105076",
+      "region": "S21",
+      "geometry_ref": {
+        "selection_path": "D:\\Codex\\RacingGame\\development\\source_work\\projects\\Shantou_20261010\\reference\\parallel_s18_s21_material_batch30_r01\\selected_owners_r01.json",
+        "selection_SHA256": "31712e39e06d62578a102ffe805de7a60c367cb7243b833e17b12e098a5a86b0",
+        "owner_json_pointer": "/selected_owners/29",
+        "whole_group_LOD0": "CITY_OSM_way_532105076_LOD0",
+        "whole_group_LOD1": "CITY_OSM_way_532105076_LOD1"
+      },
+      "reference_type_keys": [
+        "V109_left",
+        "V109_right"
+      ],
+      "profile_selection_basis": {
+        "existing_candidate_main_role_by_triangle_count": "ST_PLASTER_WHITE",
+        "type_assignment_is_author_approximation": true,
+        "not_household_colour_measurement": true
+      },
+      "native_visibility_accepted": false,
+      "material_applied": false
+    }
+  ],
+  "material_profiles": {
+    "cream_plaster": {
+      "name": "cream plaster",
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.69,
+        0.65,
+        0.55
+      ],
+      "glass_colour": [
+        0.18,
+        0.23,
+        0.24
+      ],
+      "shop_colour": [
+        0.25,
+        0.22,
+        0.16
+      ],
+      "roughness": 0.83
+    },
+    "chalk_plaster": {
+      "name": "chalk plaster",
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.72,
+        0.72,
+        0.68
+      ],
+      "glass_colour": [
+        0.18,
+        0.23,
+        0.22
+      ],
+      "shop_colour": [
+        0.29,
+        0.32,
+        0.3
+      ],
+      "roughness": 0.84
+    },
+    "warm_old_plaster": {
+      "name": "weathered warm plaster",
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.63,
+        0.56,
+        0.47
+      ],
+      "glass_colour": [
+        0.2,
+        0.23,
+        0.2
+      ],
+      "shop_colour": [
+        0.32,
+        0.22,
+        0.14
+      ],
+      "roughness": 0.88
+    },
+    "grey_stone": {
+      "name": "grey stone",
+      "wall_family": "stone",
+      "wall_colour": [
+        0.57,
+        0.58,
+        0.56
+      ],
+      "glass_colour": [
+        0.17,
+        0.23,
+        0.26
+      ],
+      "shop_colour": [
+        0.27,
+        0.29,
+        0.29
+      ],
+      "roughness": 0.75
+    },
+    "muted_brick": {
+      "name": "muted brick",
+      "wall_family": "brick",
+      "wall_colour": [
+        0.44,
+        0.31,
+        0.24
+      ],
+      "glass_colour": [
+        0.19,
+        0.22,
+        0.21
+      ],
+      "shop_colour": [
+        0.25,
+        0.17,
+        0.13
+      ],
+      "roughness": 0.87
+    },
+    "warm_ceramic": {
+      "name": "warm ceramic",
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.66,
+        0.6,
+        0.5
+      ],
+      "glass_colour": [
+        0.16,
+        0.22,
+        0.25
+      ],
+      "shop_colour": [
+        0.32,
+        0.31,
+        0.27
+      ],
+      "roughness": 0.53
+    },
+    "grey_ceramic": {
+      "name": "grey ceramic",
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.58,
+        0.6,
+        0.58
+      ],
+      "glass_colour": [
+        0.16,
+        0.24,
+        0.28
+      ],
+      "shop_colour": [
+        0.23,
+        0.28,
+        0.29
+      ],
+      "roughness": 0.56
+    },
+    "terracotta": {
+      "name": "terracotta plaster",
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.58,
+        0.42,
+        0.33
+      ],
+      "glass_colour": [
+        0.18,
+        0.22,
+        0.23
+      ],
+      "shop_colour": [
+        0.28,
+        0.21,
+        0.16
+      ],
+      "roughness": 0.83
+    },
+    "S12_right_aged_dark_plaster": {
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.38,
+        0.36,
+        0.32
+      ],
+      "glass_colour": [
+        0.33,
+        0.36,
+        0.34
+      ],
+      "roughness": 0.86,
+      "shop_colour": [
+        0.43,
+        0.25,
+        0.21
+      ],
+      "name": "S12_right_aged_dark_plaster"
+    },
+    "S14_left_warm_pale_ceramic": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.78,
+        0.75,
+        0.69
+      ],
+      "glass_colour": [
+        0.33,
+        0.43,
+        0.45
+      ],
+      "roughness": 0.64,
+      "shop_colour": [
+        0.63,
+        0.58,
+        0.43
+      ],
+      "name": "S14_left_warm_pale_ceramic"
+    },
+    "S14_right_offwhite_plaster": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.64,
+        0.55,
+        0.51
+      ],
+      "glass_colour": [
+        0.33,
+        0.36,
+        0.34
+      ],
+      "roughness": 0.64,
+      "shop_colour": [
+        0.63,
+        0.58,
+        0.43
+      ],
+      "name": "S14_right_offwhite_plaster"
+    },
+    "S15_left_aged_ceramic_light": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.78,
+        0.79,
+        0.73
+      ],
+      "glass_colour": [
+        0.33,
+        0.43,
+        0.45
+      ],
+      "roughness": 0.64,
+      "shop_colour": [
+        0.58,
+        0.49,
+        0.31
+      ],
+      "name": "S15_left_aged_ceramic_light"
+    },
+    "S15_right_warm_aged_plaster": {
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.48,
+        0.42,
+        0.34
+      ],
+      "glass_colour": [
+        0.33,
+        0.36,
+        0.34
+      ],
+      "roughness": 0.86,
+      "shop_colour": [
+        0.58,
+        0.49,
+        0.31
+      ],
+      "name": "S15_right_warm_aged_plaster"
+    },
+    "S16_right_aged_dark_plaster": {
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.46,
+        0.46,
+        0.41
+      ],
+      "glass_colour": [
+        0.33,
+        0.36,
+        0.34
+      ],
+      "roughness": 0.86,
+      "shop_colour": [
+        0.25,
+        0.42,
+        0.32
+      ],
+      "name": "S16_right_aged_dark_plaster"
+    },
+    "S16_left_aged_ceramic_light": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.79,
+        0.8,
+        0.74
+      ],
+      "glass_colour": [
+        0.33,
+        0.43,
+        0.45
+      ],
+      "roughness": 0.64,
+      "shop_colour": [
+        0.25,
+        0.42,
+        0.32
+      ],
+      "name": "S16_left_aged_ceramic_light"
+    },
+    "ceramic_white_soft": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.68,
+        0.7,
+        0.66
+      ],
+      "glass_colour": [
+        0.1,
+        0.13,
+        0.12
+      ],
+      "roughness": 0.76,
+      "shop_colour": [
+        0.37,
+        0.31,
+        0.15
+      ],
+      "name": "ceramic_white_soft"
+    },
+    "ceramic_cream_clean": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.62,
+        0.62,
+        0.55
+      ],
+      "glass_colour": [
+        0.1,
+        0.16,
+        0.15
+      ],
+      "roughness": 0.72,
+      "shop_colour": [
+        0.33,
+        0.25,
+        0.13
+      ],
+      "name": "ceramic_cream_clean"
+    },
+    "ceramic_grey_worn": {
+      "wall_family": "ceramic",
+      "wall_colour": [
+        0.4,
+        0.43,
+        0.4
+      ],
+      "glass_colour": [
+        0.08,
+        0.13,
+        0.12
+      ],
+      "roughness": 0.79,
+      "shop_colour": [
+        0.23,
+        0.19,
+        0.11
+      ],
+      "name": "ceramic_grey_worn"
+    },
+    "plaster_warm_faded": {
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.6,
+        0.55,
+        0.45
+      ],
+      "glass_colour": [
+        0.08,
+        0.13,
+        0.1
+      ],
+      "roughness": 0.84,
+      "shop_colour": [
+        0.37,
+        0.27,
+        0.12
+      ],
+      "name": "plaster_warm_faded"
+    },
+    "plaster_neutral_clean": {
+      "wall_family": "plaster",
+      "wall_colour": [
+        0.66,
+        0.66,
+        0.62
+      ],
+      "glass_colour": [
+        0.11,
+        0.16,
+        0.15
+      ],
+      "roughness": 0.81,
+      "shop_colour": [
+        0.28,
+        0.29,
+        0.26
+      ],
+      "name": "plaster_neutral_clean"
+    },
+    "stone_taupe_panels": {
+      "wall_family": "stone",
+      "wall_colour": [
+        0.43,
+        0.41,
+        0.35
+      ],
+      "glass_colour": [
+        0.12,
+        0.19,
+        0.18
+      ],
+      "roughness": 0.73,
+      "shop_colour": [
+        0.29,
+        0.26,
+        0.19
+      ],
+      "name": "stone_taupe_panels"
+    },
+    "brick_salmon_courses": {
+      "wall_family": "brick",
+      "wall_colour": [
+        0.48,
+        0.22,
+        0.16
+      ],
+      "glass_colour": [
+        0.12,
+        0.17,
+        0.15
+      ],
+      "roughness": 0.81,
+      "shop_colour": [
+        0.26,
+        0.23,
+        0.16
+      ],
+      "name": "brick_salmon_courses"
+    }
+  },
+  "excluded_owner_ids": [
+    "CITY_OSM_way_1069154782",
+    "CITY_OSM_way_1069469008",
+    "CITY_OSM_way_532105055",
+    "CITY_OSM_way_570881988",
+    "CITY_OSM_way_570881995",
+    "CITY_OSM_way_570881997",
+    "CITY_OSM_way_571517898",
+    "CITY_OSM_way_571517951",
+    "CITY_OSM_way_571536082",
+    "CITY_OSM_way_571536096",
+    "CITY_OSM_way_571536097",
+    "CITY_OSM_way_571536098",
+    "CITY_OSM_way_571536099",
+    "CITY_OSM_way_571536100",
+    "CITY_OSM_way_571536101",
+    "CITY_OSM_way_571536104",
+    "CITY_OSM_way_571889725",
+    "CITY_OSM_way_571889726",
+    "CITY_OSM_way_571889733",
+    "CITY_OSM_way_571889764",
+    "CITY_OSM_way_572662142",
+    "CITY_OSM_way_572662144",
+    "CITY_OSM_way_572764951",
+    "CITY_OSM_way_572764953",
+    "CITY_OSM_way_572812306",
+    "CITY_OSM_way_572832858",
+    "CITY_OSM_way_572987501",
+    "CITY_OSM_way_573010352",
+    "CITY_OSM_way_573786065",
+    "CITY_OSM_way_573786070",
+    "CITY_OSM_way_573786074",
+    "CITY_OSM_way_573786087",
+    "CITY_OSM_way_573786118",
+    "CITY_OSM_way_575546355",
+    "CITY_OSM_way_575546359",
+    "CITY_OSM_way_575546363",
+    "CITY_OSM_way_575546375",
+    "CITY_OSM_way_575546384",
+    "CITY_OSM_way_575546386",
+    "CITY_OSM_way_576320383",
+    "CITY_OSM_way_576320533",
+    "CITY_OSM_way_576320537",
+    "CITY_OSM_way_577499390",
+    "CITY_OSM_way_577499391",
+    "CITY_OSM_way_577499392",
+    "CITY_OSM_way_577499405",
+    "CITY_OSM_way_579202065",
+    "CITY_OSM_way_579202066",
+    "CITY_OSM_way_579202072",
+    "CITY_OSM_way_579202073",
+    "CITY_OSM_way_579202074",
+    "CITY_OSM_way_579202075",
+    "CITY_OSM_way_579202076",
+    "CITY_OSM_way_579202086",
+    "CITY_OSM_way_579202160",
+    "CITY_OSM_way_579202163",
+    "CITY_OSM_way_579202166",
+    "CITY_OSM_way_579202168",
+    "CITY_OSM_way_579202171",
+    "CITY_OSM_way_579202174",
+    "CITY_OSM_way_579202177",
+    "CITY_OSM_way_579202179",
+    "CITY_OSM_way_579202182",
+    "CITY_OSM_way_579202183",
+    "CITY_OSM_way_579202185"
+  ],
+  "review_stations": [
+    1244.2,
+    2530.9,
+    4058.0,
+    5016.9,
+    6866.6,
+    8067.4
+  ],
+  "source_models_count_unchanged": true,
+  "final_art_accepted": false,
+  "inputs": {
+    "game/content/tracks/shantou/route.json": "3dde98a050aecf0c13fc590355f2b45ea7394d55eca54d6856b7e4da669e7563",
+    "game/content/tracks/shantou/city/source_manifest.json": "90b817c3004d3321a5cfbaa11e20c498393195a231881e5ea172c282ad725511",
+    "game/content/tracks/shantou/city/city_lod0.glb": "35927ac314df64ad3ebcbcb147c4470c499453e07730763772402b3676b7034c",
+    "game/content/tracks/shantou/city/city_lod1.glb": "f625fee4dfc2e22c05abddc9c87de02001b826b9eeec7225a22771407624ca22"
+  },
+  "producer_recipe_buildings": 60,
+  "pilot_recipe_buildings": 40,
+  "producer_receipts": [
+    {
+      "source_path": "source_work/projects/Shantou_20261010/interface/ROOT_city_material_bulk_r01/batch_plan.json",
+      "source_sha256": "33cdf7ce9948566be876979181f5ac1f8def620483a5b002d325edfa942413f1",
+      "snapshot": "source_work/projects/P8_CityArt_20261005/r229/producer_plan_1.json",
+      "owners": 30
+    },
+    {
+      "source_path": "source_work/projects/Shantou_20261010/reference/parallel_s18_s21_material_batch30_r01/common_material_batch_plan_r01.json",
+      "source_sha256": "bbff7776c8e7aef8ff793e3c765ad07555a25ce29a773acc16999be1577b9f79",
+      "snapshot": "source_work/projects/P8_CityArt_20261005/r229/producer_plan_2.json",
+      "owners": 30
+    }
+  ]
+}

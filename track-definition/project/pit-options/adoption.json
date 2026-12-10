@@ -1,0 +1,13 @@
+{
+  "schema": "shantou.pit-layout-adoption/1",
+  "selected": "B",
+  "status": "layout_adopted_cross_section_pending_true_road_edge_audit",
+  "date": "2026-11-28",
+  "authorization": "User explicitly approved sea-side west B and local greenbelt/walkway adaptation; relayed by root.",
+  "scope": "West-of-line sea-side layout adopted.12m greybox main width is a current workcopy premise, not a full dual-carriageway width or frozen cross-section.",
+  "main_start_longitudinal_alignment_preserved": true,
+  "workcopy": "B/approved-workcopy",
+  "single_entry": "maintenance/f125-full-loop-20261128/pit-b-prepare.py",
+  "service_runtime_accepted": false,
+  "formal_N_changed": false
+}

@@ -1,0 +1,1346 @@
+{
+  "name": "Shantou N Greybox",
+  "beschreibung": "Adopted N, rigid scale 1; flat-height technical greybox. Road widths and city-side pit facilities are planning concepts, not measured/current road clearance. No ERP or in-game validation yet.",
+  "mittellinie": {
+    "art": "kontrollpunkte",
+    "punkte": [
+      {
+        "x": 289.00543,
+        "z": 629.555817,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 0.0,
+        "source_osm_node_id": -1,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 289.427629,
+        "z": 629.655856,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 0.433888,
+        "source_osm_node_id": 5125842531,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 395.390539,
+        "z": 654.346743,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 109.235443,
+        "source_osm_node_id": 5565781299,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 411.409922,
+        "z": 657.937482,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 125.652326,
+        "source_osm_node_id": 5565781304,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 421.590123,
+        "z": 660.446171,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 136.137078,
+        "source_osm_node_id": 5048947385,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 428.297358,
+        "z": 662.200719,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 143.070001,
+        "source_osm_node_id": 5565781307,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 434.536835,
+        "z": 663.837318,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 149.520546,
+        "source_osm_node_id": 5564390208,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 445.94536,
+        "z": 666.82697,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 161.314293,
+        "source_osm_node_id": 5565781292,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 472.389565,
+        "z": 673.768336,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 188.654346,
+        "source_osm_node_id": 5558821805,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 609.700325,
+        "z": 708.702295,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 330.339301,
+        "source_osm_node_id": 5565781283,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 628.089623,
+        "z": 713.37781,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 349.313671,
+        "source_osm_node_id": 5048947368,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 629.220157,
+        "z": 707.260331,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 355.534736,
+        "source_osm_node_id": 5564389569,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 631.75995,
+        "z": 695.218241,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 367.841746,
+        "source_osm_node_id": 5564390157,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 633.072843,
+        "z": 688.952656,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 374.243406,
+        "source_osm_node_id": 5564390130,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 636.93146,
+        "z": 670.65888,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 392.939692,
+        "source_osm_node_id": 1603573767,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 681.070717,
+        "z": 483.566717,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 585.168077,
+        "source_osm_node_id": 1603408845,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 722.640455,
+        "z": 316.734648,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 757.101152,
+        "source_osm_node_id": 1603408867,
+        "source_road": "新兴路"
+      },
+      {
+        "x": 722.692423,
+        "z": 308.453663,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 765.382299,
+        "source_osm_node_id": 5048947676,
+        "source_road": "外马路"
+      },
+      {
+        "x": 638.645181,
+        "z": 285.787665,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 852.432206,
+        "source_osm_node_id": 5556861946,
+        "source_road": "外马路"
+      },
+      {
+        "x": 595.558175,
+        "z": 274.04375,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 897.09102,
+        "source_osm_node_id": 5507444797,
+        "source_road": "外马路"
+      },
+      {
+        "x": 543.882579,
+        "z": 254.48579,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 952.343902,
+        "source_osm_node_id": 5048947602,
+        "source_road": "外马路"
+      },
+      {
+        "x": 422.005787,
+        "z": 200.398965,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1085.683082,
+        "source_osm_node_id": 5352677780,
+        "source_road": "外马路"
+      },
+      {
+        "x": 403.919043,
+        "z": 184.308025,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1109.891524,
+        "source_osm_node_id": 5048947381,
+        "source_road": "公园路"
+      },
+      {
+        "x": 539.251516,
+        "z": 33.408041,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1312.587561,
+        "source_osm_node_id": 5507445805,
+        "source_road": "公园路"
+      },
+      {
+        "x": 561.656691,
+        "z": 8.417494,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1346.151221,
+        "source_osm_node_id": 1603408904,
+        "source_road": "公园路"
+      },
+      {
+        "x": 561.808748,
+        "z": -1.528153,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1356.09803,
+        "source_osm_node_id": 736886405,
+        "source_road": "公园路"
+      },
+      {
+        "x": 564.493833,
+        "z": -13.306437,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1368.178497,
+        "source_osm_node_id": 1603408915,
+        "source_road": "公园路"
+      },
+      {
+        "x": 582.444078,
+        "z": -66.81047,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1424.613351,
+        "source_osm_node_id": 5509807720,
+        "source_road": "公园路"
+      },
+      {
+        "x": 615.360785,
+        "z": -166.596436,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1529.688319,
+        "source_osm_node_id": 736886299,
+        "source_road": "公园路"
+      },
+      {
+        "x": 618.211905,
+        "z": -176.757752,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1540.242049,
+        "source_osm_node_id": 5048947566,
+        "source_road": "公园路"
+      },
+      {
+        "x": 647.27448,
+        "z": -262.344901,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1630.628958,
+        "source_osm_node_id": 1603408921,
+        "source_road": "月眉路主路"
+      },
+      {
+        "x": 489.890685,
+        "z": -355.013005,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1813.268046,
+        "source_osm_node_id": 1603408927,
+        "source_road": "月眉路主路"
+      },
+      {
+        "x": 462.379948,
+        "z": -382.813693,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1852.379667,
+        "source_osm_node_id": 5509806663,
+        "source_road": "月眉路主路"
+      },
+      {
+        "x": 447.975334,
+        "z": -410.897512,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1883.942205,
+        "source_osm_node_id": 5509807181,
+        "source_road": "月眉路主路"
+      },
+      {
+        "x": 411.647272,
+        "z": -481.714667,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 1963.533647,
+        "source_osm_node_id": 1603408941,
+        "source_road": "月眉路主路"
+      },
+      {
+        "x": 412.742493,
+        "z": -677.725841,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2159.54788,
+        "source_osm_node_id": 1603408949,
+        "source_road": "韩堤路"
+      },
+      {
+        "x": 402.508337,
+        "z": -697.60781,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2181.909244,
+        "source_osm_node_id": 5134481868,
+        "source_road": "韩堤路"
+      },
+      {
+        "x": 382.724613,
+        "z": -697.014589,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2201.701861,
+        "source_osm_node_id": 5134481867,
+        "source_road": "韩堤路"
+      },
+      {
+        "x": 210.066703,
+        "z": -661.436884,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2377.987217,
+        "source_osm_node_id": 1603408948,
+        "source_road": "民权路"
+      },
+      {
+        "x": 139.616061,
+        "z": -495.075345,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2558.651144,
+        "source_osm_node_id": 1603408932,
+        "source_road": "瑞平路"
+      },
+      {
+        "x": 148.014918,
+        "z": -491.696369,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2567.704226,
+        "source_osm_node_id": 1603408930,
+        "source_road": "瑞平路"
+      },
+      {
+        "x": 208.874167,
+        "z": -443.112078,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2645.577723,
+        "source_osm_node_id": 1603408925,
+        "source_road": "瑞平路"
+      },
+      {
+        "x": 263.032776,
+        "z": -387.768173,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2723.012229,
+        "source_osm_node_id": 1603408920,
+        "source_road": "中山一横路"
+      },
+      {
+        "x": 250.568308,
+        "z": -354.250012,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2758.772962,
+        "source_osm_node_id": 9816139913,
+        "source_road": "中山一横路"
+      },
+      {
+        "x": 221.164796,
+        "z": -275.217304,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2843.09814,
+        "source_osm_node_id": 5048947344,
+        "source_road": "中山中路"
+      },
+      {
+        "x": 71.979221,
+        "z": -311.605564,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 2996.657384,
+        "source_osm_node_id": 5048947608,
+        "source_road": "中山中路"
+      },
+      {
+        "x": 32.506024,
+        "z": -322.226855,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3037.534579,
+        "source_osm_node_id": 5547092132,
+        "source_road": "中山中路"
+      },
+      {
+        "x": -41.665691,
+        "z": -342.196609,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3114.347562,
+        "source_osm_node_id": 5171342907,
+        "source_road": "中山中路"
+      },
+      {
+        "x": -50.213544,
+        "z": -346.135839,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3123.759433,
+        "source_osm_node_id": 5620005645,
+        "source_road": "中山中路"
+      },
+      {
+        "x": -75.095054,
+        "z": -357.625409,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3151.165632,
+        "source_osm_node_id": 5048947671,
+        "source_road": "金凤坛机动车环"
+      },
+      {
+        "x": -75.599068,
+        "z": -364.945771,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3158.503325,
+        "source_osm_node_id": 1316036842,
+        "source_road": "金凤坛机动车环"
+      },
+      {
+        "x": -77.898505,
+        "z": -371.908458,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3165.835884,
+        "source_osm_node_id": 1316037165,
+        "source_road": "金凤坛机动车环"
+      },
+      {
+        "x": -81.838438,
+        "z": -378.092789,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3173.16862,
+        "source_osm_node_id": 1316036850,
+        "source_road": "金凤坛机动车环"
+      },
+      {
+        "x": -89.401085,
+        "z": -384.576497,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3183.130151,
+        "source_osm_node_id": 5048947596,
+        "source_road": "民族路"
+      },
+      {
+        "x": -70.746155,
+        "z": -406.712139,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3212.07826,
+        "source_osm_node_id": 5620005646,
+        "source_road": "民族路"
+      },
+      {
+        "x": -40.797451,
+        "z": -442.261206,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3258.561172,
+        "source_osm_node_id": 5171343037,
+        "source_road": "民族路"
+      },
+      {
+        "x": -18.203971,
+        "z": -469.074155,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3293.623967,
+        "source_osm_node_id": 5048947571,
+        "source_road": "民族路"
+      },
+      {
+        "x": 32.670307,
+        "z": -532.391112,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3374.847296,
+        "source_osm_node_id": 5048947674,
+        "source_road": "民族路"
+      },
+      {
+        "x": 33.652546,
+        "z": -534.712331,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3377.367782,
+        "source_osm_node_id": 5048947707,
+        "source_road": "民族路"
+      },
+      {
+        "x": 35.070677,
+        "z": -538.083802,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3381.025364,
+        "source_osm_node_id": 5048947637,
+        "source_road": "民族路"
+      },
+      {
+        "x": 60.622984,
+        "z": -598.690255,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3446.798175,
+        "source_osm_node_id": 5048947560,
+        "source_road": "民族路"
+      },
+      {
+        "x": 80.60447,
+        "z": -661.783309,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3512.979692,
+        "source_osm_node_id": 5048947376,
+        "source_road": "民族路"
+      },
+      {
+        "x": 85.635138,
+        "z": -686.711154,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3538.410089,
+        "source_osm_node_id": 5048947398,
+        "source_road": "韩堤路"
+      },
+      {
+        "x": 59.210895,
+        "z": -687.907951,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3564.86142,
+        "source_osm_node_id": 5048947529,
+        "source_road": "韩堤路"
+      },
+      {
+        "x": -220.385888,
+        "z": -631.807963,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3850.03079,
+        "source_osm_node_id": 736886419,
+        "source_road": "福平路"
+      },
+      {
+        "x": -221.857553,
+        "z": -610.91228,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3870.978233,
+        "source_osm_node_id": 736886896,
+        "source_road": "福平路"
+      },
+      {
+        "x": -229.960171,
+        "z": -584.129599,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3898.959734,
+        "source_osm_node_id": 736886466,
+        "source_road": "福平路"
+      },
+      {
+        "x": -241.995436,
+        "z": -549.739738,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3935.394747,
+        "source_osm_node_id": 1603573850,
+        "source_road": "福平路"
+      },
+      {
+        "x": -259.385226,
+        "z": -500.063508,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 3988.026797,
+        "source_osm_node_id": 5171343032,
+        "source_road": "福平路"
+      },
+      {
+        "x": -284.289737,
+        "z": -428.922019,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4063.401501,
+        "source_osm_node_id": 736886607,
+        "source_road": "福平路"
+      },
+      {
+        "x": -288.659084,
+        "z": -413.110683,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4079.805451,
+        "source_osm_node_id": 5171342911,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -313.569566,
+        "z": -418.011153,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4105.193374,
+        "source_osm_node_id": 5171342910,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -333.820241,
+        "z": -424.536318,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4126.469362,
+        "source_osm_node_id": 1603573845,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -371.237068,
+        "z": -436.591892,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4165.780376,
+        "source_osm_node_id": 1603573844,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -376.753039,
+        "z": -438.374398,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4171.577208,
+        "source_osm_node_id": 5171343055,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -407.899258,
+        "z": -448.451826,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4204.313144,
+        "source_osm_node_id": 9813544938,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -436.983937,
+        "z": -457.860317,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4234.881727,
+        "source_osm_node_id": 9813544935,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -454.239043,
+        "z": -463.44575,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4253.018313,
+        "source_osm_node_id": 5048947548,
+        "source_road": "镇平路"
+      },
+      {
+        "x": -464.10857,
+        "z": -473.648233,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4267.21332,
+        "source_osm_node_id": 1316037178,
+        "source_road": "同平路"
+      },
+      {
+        "x": -479.938598,
+        "z": -432.133755,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4311.643509,
+        "source_osm_node_id": 5171343065,
+        "source_road": "同平路"
+      },
+      {
+        "x": -505.491704,
+        "z": -365.140755,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4383.344439,
+        "source_osm_node_id": 1603408901,
+        "source_road": "同平路"
+      },
+      {
+        "x": -527.127144,
+        "z": -288.98447,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4462.514331,
+        "source_osm_node_id": 1603573822,
+        "source_road": "同平路"
+      },
+      {
+        "x": -534.249642,
+        "z": -275.75088,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4477.5429,
+        "source_osm_node_id": 1603573820,
+        "source_road": "同平路"
+      },
+      {
+        "x": -546.364263,
+        "z": -237.268888,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4517.88677,
+        "source_osm_node_id": 9813582766,
+        "source_road": "同平路"
+      },
+      {
+        "x": -560.283995,
+        "z": -193.061094,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4564.23424,
+        "source_osm_node_id": 1603408879,
+        "source_road": "升平路"
+      },
+      {
+        "x": -473.098919,
+        "z": -162.368993,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4656.663901,
+        "source_osm_node_id": 5171342825,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -478.423688,
+        "z": -158.523546,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4663.232053,
+        "source_osm_node_id": 5171342822,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -482.007164,
+        "z": -153.225021,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4669.628589,
+        "source_osm_node_id": 5171342821,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -483.620282,
+        "z": -147.030033,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4676.030153,
+        "source_osm_node_id": 5171342817,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -483.062886,
+        "z": -140.65888,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4682.425643,
+        "source_osm_node_id": 5171342816,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -480.415029,
+        "z": -134.836359,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4688.821962,
+        "source_osm_node_id": 5171342815,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -475.961362,
+        "z": -130.229654,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4695.229525,
+        "source_osm_node_id": 5171342814,
+        "source_road": "小公园亭外围OSM道路"
+      },
+      {
+        "x": -470.236356,
+        "z": -127.381665,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4701.6238,
+        "source_osm_node_id": 1603408873,
+        "source_road": "安平路"
+      },
+      {
+        "x": -481.811103,
+        "z": -111.729948,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 4721.090464,
+        "source_osm_node_id": 5171342824,
+        "source_road": "安平路"
+      },
+      {
+        "x": -495.104159,
+        "z": -97.841944,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4740.314979,
+        "source_osm_node_id": 1603408866,
+        "source_road": "安平路"
+      },
+      {
+        "x": -520.880652,
+        "z": -83.439121,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4769.842405,
+        "source_osm_node_id": 5171342789,
+        "source_road": "安平路"
+      },
+      {
+        "x": -565.246651,
+        "z": -67.466516,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4816.996047,
+        "source_osm_node_id": 1603408861,
+        "source_road": "安平路"
+      },
+      {
+        "x": -618.822423,
+        "z": -61.723147,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4870.878786,
+        "source_osm_node_id": 1603408859,
+        "source_road": "居平路"
+      },
+      {
+        "x": -610.238461,
+        "z": -34.466918,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4899.454763,
+        "source_osm_node_id": 5501763355,
+        "source_road": "居平路"
+      },
+      {
+        "x": -597.607013,
+        "z": -8.083543,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4928.706018,
+        "source_osm_node_id": 5573741587,
+        "source_road": "居平路"
+      },
+      {
+        "x": -596.131851,
+        "z": -6.122355,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4931.160068,
+        "source_osm_node_id": 9814277644,
+        "source_road": "居平路"
+      },
+      {
+        "x": -581.710105,
+        "z": 13.042482,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4955.145017,
+        "source_osm_node_id": 1603408851,
+        "source_road": "居平路"
+      },
+      {
+        "x": -568.252728,
+        "z": 25.975792,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4973.809728,
+        "source_osm_node_id": 5573741586,
+        "source_road": "居平路"
+      },
+      {
+        "x": -551.92801,
+        "z": 38.186186,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 4994.195756,
+        "source_osm_node_id": 5573741605,
+        "source_road": "居平路"
+      },
+      {
+        "x": -525.262937,
+        "z": 49.136808,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5023.021826,
+        "source_osm_node_id": 1603408849,
+        "source_road": "居平路"
+      },
+      {
+        "x": -498.804659,
+        "z": 57.204675,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 5050.682827,
+        "source_osm_node_id": 1603408848,
+        "source_road": "居平路"
+      },
+      {
+        "x": -480.483586,
+        "z": 64.713052,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 5070.482762,
+        "source_osm_node_id": 1603408844,
+        "source_road": "外马路"
+      },
+      {
+        "x": -494.82182,
+        "z": 73.120163,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 5087.103967,
+        "source_osm_node_id": 5171342732,
+        "source_road": "外马路"
+      },
+      {
+        "x": -502.879081,
+        "z": 85.102836,
+        "y": 0.0,
+        "breite": 8.0,
+        "source_station_m": 5101.543631,
+        "source_osm_node_id": 5556829114,
+        "source_road": "外马路"
+      },
+      {
+        "x": -512.387148,
+        "z": 106.596156,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5125.046103,
+        "source_osm_node_id": 5556829115,
+        "source_road": "外马路"
+      },
+      {
+        "x": -515.369434,
+        "z": 112.095167,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5131.301752,
+        "source_osm_node_id": 5556829113,
+        "source_road": "外马路"
+      },
+      {
+        "x": -519.515562,
+        "z": 118.281125,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5138.748661,
+        "source_osm_node_id": 1603408839,
+        "source_road": "外马路"
+      },
+      {
+        "x": -548.852685,
+        "z": 152.558646,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5183.866454,
+        "source_osm_node_id": 5594550263,
+        "source_road": "外马路"
+      },
+      {
+        "x": -554.791275,
+        "z": 159.49291,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5192.996124,
+        "source_osm_node_id": 1603408833,
+        "source_road": "外马路"
+      },
+      {
+        "x": -558.02565,
+        "z": 170.156393,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5204.139331,
+        "source_osm_node_id": 5594550264,
+        "source_road": "外马路"
+      },
+      {
+        "x": -570.543562,
+        "z": 211.376543,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5247.218315,
+        "source_osm_node_id": 5171342750,
+        "source_road": "外马路"
+      },
+      {
+        "x": -590.239666,
+        "z": 276.270375,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5315.035318,
+        "source_osm_node_id": 5594550265,
+        "source_road": "外马路"
+      },
+      {
+        "x": -593.184926,
+        "z": 285.961641,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5325.164247,
+        "source_osm_node_id": 5472455868,
+        "source_road": "招商横路"
+      },
+      {
+        "x": -575.306387,
+        "z": 291.224162,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5343.801207,
+        "source_osm_node_id": 5594550266,
+        "source_road": "招商横路"
+      },
+      {
+        "x": -522.275665,
+        "z": 306.821736,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5399.078162,
+        "source_osm_node_id": 5556829109,
+        "source_road": "招商横路"
+      },
+      {
+        "x": -503.179921,
+        "z": 312.443239,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5418.984161,
+        "source_osm_node_id": 5556829108,
+        "source_road": "招商横路"
+      },
+      {
+        "x": -415.876933,
+        "z": 338.135986,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5509.989264,
+        "source_osm_node_id": 5594550267,
+        "source_road": "招商横路"
+      },
+      {
+        "x": -394.49133,
+        "z": 344.424411,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5532.280256,
+        "source_osm_node_id": 5472455867,
+        "source_road": "招商路"
+      },
+      {
+        "x": -414.744223,
+        "z": 417.586244,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5608.193585,
+        "source_osm_node_id": 5553579140,
+        "source_road": "招商路"
+      },
+      {
+        "x": -439.354604,
+        "z": 506.433741,
+        "y": 0.0,
+        "breite": 10.0,
+        "source_station_m": 5700.386581,
+        "source_osm_node_id": 5564389576,
+        "source_road": "招商路"
+      },
+      {
+        "x": -440.540717,
+        "z": 510.713531,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 5704.827693,
+        "source_osm_node_id": 5048947595,
+        "source_road": "海滨路"
+      },
+      {
+        "x": -262.544509,
+        "z": 531.350229,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 5884.016205,
+        "source_osm_node_id": 5048947369,
+        "source_road": "海滨路"
+      },
+      {
+        "x": -11.779066,
+        "z": 565.983646,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6137.161977,
+        "source_osm_node_id": 5565781356,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 3.795551,
+        "z": 568.378438,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6152.919632,
+        "source_osm_node_id": 5565781363,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 10.029101,
+        "z": 569.694192,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6159.290531,
+        "source_osm_node_id": 5048947670,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 20.634069,
+        "z": 571.798009,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6170.102163,
+        "source_osm_node_id": 736886822,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 25.729733,
+        "z": 572.652928,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6175.269046,
+        "source_osm_node_id": 5565781367,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 32.01221,
+        "z": 573.738041,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6181.644545,
+        "source_osm_node_id": 5565781371,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 49.564591,
+        "z": 577.775663,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6199.655332,
+        "source_osm_node_id": 5565781347,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 130.559246,
+        "z": 592.481077,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6281.974124,
+        "source_osm_node_id": 5565781324,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 150.506012,
+        "z": 596.644057,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6302.350677,
+        "source_osm_node_id": 5048947824,
+        "source_road": "海滨路"
+      },
+      {
+        "x": 177.539552,
+        "z": 603.144219,
+        "y": 0.0,
+        "breite": 12.0,
+        "source_station_m": 6330.154711,
+        "source_osm_node_id": 5565781321,
+        "source_road": "海滨路"
+      }
+    ],
+    "abtastung_m": 1.0,
+    "approximation_m": 6.0,
+    "glaettung_m": 0.0,
+    "hoehen_glaettung_m": 0.0,
+    "umkehren": false
+  },
+  "fahrbahn": {
+    "breite": 10.0,
+    "uebergang_m": 20.0,
+    "randlinie_breite": 0.2
+  },
+  "randstein": {
+    "breite": 0.5,
+    "profil_hoehe_m": 0.025
+  },
+  "gruenstreifen": {
+    "breite": 0.5
+  },
+  "kiesbett": {
+    "aktiv": false
+  },
+  "barriere": {
+    "abstand": 2.0,
+    "mindestabstand": 2.0,
+    "hoehe": 1.2,
+    "dicke": 0.4,
+    "luecke_m": 2.0
+  },
+  "start_ziel": {
+    "punkt": [
+      289.00543,
+      629.555817
+    ],
+    "s": 0.0
+  },
+  "startaufstellung": {
+    "anzahl": 20,
+    "abstand_m": 8.0,
+    "abstand_pole_m": 6.0,
+    "pole_seite": "rechts"
+  },
+  "boxengasse": {
+    "aktiv": true,
+    "seite": "links",
+    "einfahrt_vor_start_m": 520.0,
+    "ausfahrt_nach_start_m": 230.0,
+    "breite": 12.0,
+    "abstand_fahrbahn": 20.0,
+    "boxen": 11,
+    "ausfahrt_spur_m": 100.0,
+    "gebaeude": true,
+    "gebaeude_modell": "generiert"
+  },
+  "drs": {
+    "anzahl": 1
+  },
+  "geometrie": {
+    "schritt_m": 2.0
+  },
+  "ausgabe": {
+    "achsen": "y_oben_rechtshaendig",
+    "netz_json_voll": false
+  },
+  "shantou_provenance": {
+    "canonical_source": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+    "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+    "candidate": "N",
+    "reference_polyline_length_m": 6444.706947304261,
+    "source_transform": {
+      "scale": 1.0,
+      "input_axes": "x=east,z=-north,y=up",
+      "input_bbox_centre_xz_m": [
+        -228.45261899999997,
+        -599.483288
+      ],
+      "rotation_deg": 19.448999999999863,
+      "world_offset_xz_m": [
+        133.65035210996479,
+        -39.53796513946713
+      ],
+      "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+    },
+    "coordinates_already_in_world_space": true,
+    "extra_world_offset": [
+      0,
+      0,
+      0
+    ],
+    "automatic_fit_or_rescale": false,
+    "flat_elevation_not_surveyed": true,
+    "local_width_adjustments": [
+      {
+        "station_start_m": 4620.0,
+        "station_end_m": 4730.0,
+        "width_m": 8.0,
+        "basis": "Explicit short Xiaogongyuan entry/perimeter/exit greybox adjustment to preserve landmark alignment, not a surveyed road width"
+      },
+      {
+        "station_start_m": 5030.0,
+        "station_end_m": 5115.0,
+        "width_m": 8.0,
+        "basis": "Explicit constrained Juping-Waima corner greybox adjustment, not a surveyed road width"
+      }
+    ]
+  }
+}

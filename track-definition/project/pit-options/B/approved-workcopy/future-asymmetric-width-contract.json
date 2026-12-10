@@ -1,0 +1,56 @@
+{
+  "status": "ready_contract_waiting_asset_road_edge_audit_no_new_width_applied",
+  "official_sources": {
+    "definition.py": [
+      17,
+      885,
+      888
+    ],
+    "mittellinie.py": [
+      482,
+      501,
+      519
+    ],
+    "querprofil.py": [
+      259,
+      305
+    ]
+  },
+  "supported_width_inputs": [
+    "CSV x,y,z,breite_links,breite_rechts",
+    "fahrbahn.abschnitte[*].breite_links",
+    "fahrbahn.abschnitte[*].breite_rechts"
+  ],
+  "precedence": "CSV finite width attributes override global fahrbahn basis; later fahrbahn.abschnitte writes override CSV, then uebergang_m smoothing. Section stations use input-curve station s_e=output_station+s_start modulo length.",
+  "preserve": [
+    "canonical longitudinal curve",
+    "start longitudinal station",
+    "city-side audited left edge"
+  ],
+  "pending_input": "Audited real city/sea outer road edges, usable green/path width, tree/kerb constraints and shore margin requirement; B remains selected layout.",
+  "baseline_12m": {
+    "city_left_halfwidth_m": 6,
+    "sea_right_halfwidth_m": 6,
+    "pit_pavement_inner_right_offset_m": 8,
+    "pit_pavement_outer_right_offset_m": 16,
+    "parking_anchor_right_offset_m": 14,
+    "garage_outer_right_offset_about_m": 24.3,
+    "rear_barrier_outer_right_offset_m": 26.4,
+    "city_edge_to_rear_outer_total_about_m": 32.4,
+    "full_solids_mapped_shore_clearance_m": 13.130000775624247
+  },
+  "parameter_contract": "For an audited sea-side halfwidth increase delta(s)>=0, retain city halfwidth. QP pit geometry shifts sea-side by delta(s), as must parking/garage/service/safety-car frames. Do not just stretch asphalt independently.",
+  "budget_relation": "Current rear barrier right offset26.4+delta(s). If all old pit-solid vertices move at most max_delta metres,13.130-max_delta is a conservative lower bound to the SAME historical shoreline; exact new geometry must be remeasured. It is not usable-land approval or measured safety clearance.",
+  "required_regeneration": [
+    "neutral mesh and collision",
+    "continuous pit path and main/pit TrackSpace",
+    "AI waypoints and routes",
+    "TM zone progress and pairing",
+    "all24grid/12pit/service/garage/safety-car frames",
+    "dense main TS and pit AP21/R2",
+    "full-solid map overlap and shore screen",
+    "independent side-plane coverage",
+    "chosen current main AI refinements reapplied"
+  ],
+  "keep_current_package_untouched": true
+}

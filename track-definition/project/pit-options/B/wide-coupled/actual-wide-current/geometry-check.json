@@ -1,0 +1,503 @@
+{
+  "schema": "shantou.pit-B-wide-geometry/1",
+  "label": "actual-wide-current",
+  "basis": "actual-wide-road-definition_compact-B",
+  "status": "geometry_only_candidate_not_runtime_or_safety_accepted",
+  "lap_length_m": 6294.173958271659,
+  "relative_station_contract": {
+    "lap_length_m": 6294.173958271659,
+    "finish_input_station_m": 0.0,
+    "pit_entry_design_station_m": 5614.173958271659,
+    "pit_exit_design_station_m": 6014.173958271659,
+    "city_barrier_section_input_von_s": 6154.173958271659,
+    "city_barrier_section_input_bis_s": 140.0
+  },
+  "main_start_point_unchanged": true,
+  "road_reference_CSV": "F125_Shantou/n-test/wide-v1/mapeditor/derived_centerline.csv",
+  "road_reference_CSV_sha256": "42091cc74840eeddfb4ab9939b9732e3cdd30702a0cde3b1d023151db9ff1789",
+  "pit_profile": {
+    "aktiv": true,
+    "seite": "rechts",
+    "einfahrt_vor_start_m": 680.0,
+    "ausfahrt_nach_start_m": -280.0,
+    "breite": 6.5,
+    "abstand_fahrbahn": 1.2,
+    "anlauf_m": 30.0,
+    "uebergang_m": 70.0,
+    "ausfahrt_spur_m": 100.0,
+    "hinter_box_m": 0.6,
+    "boxen": 11,
+    "box_abstand_m": 13.2,
+    "tempolimit_kmh": 60.0,
+    "mauer_hoehe": 1.0,
+    "mauer_dicke": 0.4,
+    "mauer_abstand_m": 0.6,
+    "spur_versatz_m": 3.0,
+    "spur_halbbreite_m": 2.5,
+    "linien": true,
+    "linie_breite_m": 0.3,
+    "gebaeude": true,
+    "gebaeude_tiefe_m": 7.5,
+    "gebaeude_hoehe_m": 6.0,
+    "gebaeude_wand_m": 0.3,
+    "gebaeude_modell": "generiert"
+  },
+  "main_halfwidths_at_B_interval_m": {
+    "left": [
+      5.5,
+      5.5
+    ],
+    "right": [
+      16.84296773336157,
+      18.63368600633929
+    ]
+  },
+  "complete_pit_solids_vs_mapped_shore_m": 5.971200879910585,
+  "shore_side_vertex_sample_count": 3622,
+  "shore_side_vertex_samples_outside_landward_side": 0,
+  "shore_side_min_signed_distance_m": 0.48262712725558016,
+  "full_pit_solids_square_overlap_m2": 0.0,
+  "all_context_walls_square_overlap_m2": 90.00363325465919,
+  "main_asphalt_square_overlap_m2": 0.0,
+  "component_stats": {
+    "boxengasse": {
+      "projected_area_m2": 3577.052857426296,
+      "mapped_shore_clearance_m": 6.971202339814467,
+      "square_overlap_m2": 0.0
+    },
+    "gebaeude": {
+      "projected_area_m2": 1235.5199382149256,
+      "mapped_shore_clearance_m": 6.6711810854657925,
+      "square_overlap_m2": 0.0
+    },
+    "mauer": {
+      "projected_area_m2": 215.6313583680135,
+      "mapped_shore_clearance_m": 5.971200879910585,
+      "square_overlap_m2": 0.0
+    }
+  },
+  "mapped_park_building_conflicts": [],
+  "pit_box_anchors": [
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox1",
+      "world_xyz_m": [
+        -251.2253688036174,
+        0.0,
+        556.4305055302742
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox2",
+      "world_xyz_m": [
+        -238.15496599033116,
+        0.0,
+        558.2758653132996
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox3",
+      "world_xyz_m": [
+        -225.08466290684652,
+        0.0,
+        560.1219421239741
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox4",
+      "world_xyz_m": [
+        -212.01435510200852,
+        0.0,
+        561.9679854142776
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox5",
+      "world_xyz_m": [
+        -198.9440474744027,
+        0.0,
+        563.8140295427654
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox6",
+      "world_xyz_m": [
+        -185.8737439499807,
+        0.0,
+        565.6601036021264
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox7",
+      "world_xyz_m": [
+        -172.80343405437543,
+        0.0,
+        567.5061313962474
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox8",
+      "world_xyz_m": [
+        -159.7331289662927,
+        0.0,
+        569.352194178991
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox9",
+      "world_xyz_m": [
+        -146.66282230648596,
+        0.0,
+        571.1982452224271
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitBox10",
+      "world_xyz_m": [
+        -133.59251355824867,
+        0.0,
+        573.0442816966747
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_myteam",
+      "name": "vehicleplacement_myteam$PitBox11",
+      "world_xyz_m": [
+        -120.52220591795556,
+        0.0,
+        574.8903257960541
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_current_myteam",
+      "name": "vehicles_current_myteam$PitBox12",
+      "world_xyz_m": [
+        -107.45189827766245,
+        0.0,
+        576.7363698954334
+      ],
+      "car_rectangle_on_pit_asphalt": true,
+      "outside_projection_m2": 0.0
+    }
+  ],
+  "pit_car_rectangles_all_on_asphalt": true,
+  "pit_garage_anchors": [
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage1",
+      "world_xyz_m": [
+        -255.8160526311939,
+        0.0030701175389831904,
+        561.7673066108591
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage2",
+      "world_xyz_m": [
+        -248.2846320449536,
+        0.0020291815788371207,
+        562.8282766312691
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage3",
+      "world_xyz_m": [
+        -242.74019449228032,
+        -0.0005199866387076572,
+        563.6120497444002
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 1.561359478879428e-14
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage4",
+      "world_xyz_m": [
+        -235.23036649101215,
+        -0.003196952210579401,
+        564.6727462490358
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage5",
+      "world_xyz_m": [
+        -229.67607665811232,
+        0.004508022779794866,
+        565.4572491996462
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage6",
+      "world_xyz_m": [
+        -222.15136979404352,
+        0.008887055052117905,
+        566.5200546984466
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage7",
+      "world_xyz_m": [
+        -216.6093140871436,
+        -0.0013298974394665081,
+        567.3027967463801
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage8",
+      "world_xyz_m": [
+        -209.07780091234463,
+        0.00031900478887906625,
+        568.3665535988978
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage9",
+      "world_xyz_m": [
+        -203.53436370977857,
+        0.00046170542708970683,
+        569.1494916340622
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage10",
+      "world_xyz_m": [
+        -196.0114493827873,
+        0.0011393624098369841,
+        570.2120439508155
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage11",
+      "world_xyz_m": [
+        -190.46890190913174,
+        0.0013598278414194685,
+        570.9948930540234
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage12",
+      "world_xyz_m": [
+        -182.93623181646794,
+        -0.0031967559645665286,
+        572.0588008651109
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage13",
+      "world_xyz_m": [
+        -177.3990359782635,
+        8.494788579549838e-10,
+        572.8408694574559
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage14",
+      "world_xyz_m": [
+        -169.86490891848715,
+        8.497797638962433e-10,
+        573.9049604198791
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage15",
+      "world_xyz_m": [
+        -164.3213240173292,
+        0.0017950548748393478,
+        574.6879558741709
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage16",
+      "world_xyz_m": [
+        -156.79674928161162,
+        0.0017950542119820644,
+        575.7507427039075
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage17",
+      "world_xyz_m": [
+        -151.24110794515855,
+        -0.0006439660313572644,
+        576.5354231516127
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage18",
+      "world_xyz_m": [
+        -143.72493724645815,
+        -0.0006439660327576065,
+        577.5969896874619
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage19",
+      "world_xyz_m": [
+        -138.17987085991322,
+        0.004110102166479106,
+        578.3801648097664
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles",
+      "name": "VehiclePlacement$PitGarage20",
+      "world_xyz_m": [
+        -130.65531990644084,
+        0.003605129848030863,
+        579.442942089764
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_myteam",
+      "name": "vehicleplacement_myteam$PitGarage21",
+      "world_xyz_m": [
+        -125.11358883385535,
+        -0.002563000601303518,
+        580.2256372268865
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_myteam",
+      "name": "vehicleplacement_myteam$PitGarage22",
+      "world_xyz_m": [
+        -117.58860287719733,
+        0.0009899143915020532,
+        581.2884821454978
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_current_myteam",
+      "name": "vehicles_current_myteam$PitGarage23",
+      "world_xyz_m": [
+        -112.04730844385503,
+        -0.009235859793940863,
+        582.071112508924
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    },
+    {
+      "layer": "vehicles_current_myteam",
+      "name": "vehicles_current_myteam$PitGarage24",
+      "world_xyz_m": [
+        -104.52188520876854,
+        -0.001624822166125657,
+        583.1340191896646
+      ],
+      "assumed_5p6x2_car_rectangle_in_garage_projection": true,
+      "outside_projection_m2": 0.0
+    }
+  ],
+  "garage_rectangles_all_inside_projection": true,
+  "carrier_pit_count": 12,
+  "generated_boxes": 11,
+  "generated_garage_modules": 12,
+  "garage_row_length_m": 158.39999999999998,
+  "outer_rear_barrier_max_right_m": 34.83368600633929,
+  "city_barrier_adapter": {
+    "applied": false,
+    "source_mesh": "D:\\Codex\\RacingGame\\F125_Shantou\\n-test\\wide-v1\\mapeditor\\generated\\strecke.npz",
+    "source_mesh_sha256": "9b205014fcb725c331f541ff492921f3aaba156be590de1dd97b62385605a693"
+  },
+  "generator_warnings": [
+    "links: less than 2.0 m of space to the next part of the track at 15 stations (barrier set to minimum distance)",
+    "rechts: less than 2.0 m of space to the next part of the track at 24 stations (barrier set to minimum distance)",
+    "Pit lane: not enough space beside the track at 7 stations (may overlap another part of the track)"
+  ],
+  "limits": [
+    "Historic mapped coast/parks/buildings are screening evidence,not surveyed kerbs or usable land.",
+    "Global new-city road rounding and AI/grid/TS/TM are owned by wide-v1 builder; these geometry comparisons retain old centreline.",
+    "Garage/car rectangles are author envelope assumptions; real crew/service and20car driving are untested.",
+    "Width policy values20/22/24 and adaptive outer margins are Mod design values,not user-fixed or surveyed."
+  ]
+}

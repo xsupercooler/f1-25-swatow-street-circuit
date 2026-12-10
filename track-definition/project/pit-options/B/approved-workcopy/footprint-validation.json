@@ -1,0 +1,27 @@
+{
+  "old_walls_vs_square_m2": 90.33801373832712,
+  "new_walls_vs_square_m2": 0.0,
+  "main_asphalt_vs_square_m2": 0.0,
+  "pit_asphalt_vs_square_m2": 0.0,
+  "garage_vs_square_m2": 0.0,
+  "pit_vs_main_asphalt_clearance_m": 0.19996827694975972,
+  "garage_vs_main_asphalt_clearance_m": 10.199860446282722,
+  "full_pit_solids_including_rear_barrier_vs_mapped_shore_m": 13.130000775624247,
+  "pit_asphalt_and_garage_only_vs_mapped_shore_m": 15.229974191313556,
+  "component_mapped_shore_screen": {
+    "boxengasse": {
+      "projected_area_m2": 4211.491852910005,
+      "mapped_shore_clearance_m": 15.5300087540514
+    },
+    "gebaeude": {
+      "projected_area_m2": 1314.639897114951,
+      "mapped_shore_clearance_m": 15.229974191313556
+    },
+    "mauer": {
+      "projected_area_m2": 300.1072040496439,
+      "mapped_shore_clearance_m": 13.130000775624247
+    }
+  },
+  "shore_screen_scope": "Full B sea-side pit pavement,garage,wall projection in main-design-station -740..-220m,right-edge to50m outside. Includes rear wall; mapped shore is historical,not measured usable land.",
+  "rear_barrier_max_right_offset_from_main_m": 26.4
+}

@@ -1,0 +1,784 @@
+{
+  "not_an_in_game_test": true,
+  "race_line_model": "Official neutral generator point-mass estimate; not F1 25 AI or measured lap speed",
+  "racingline_min_radius": {
+    "radius_m": 11.106702145231116,
+    "sample_index": 4950,
+    "point_mass_speed_kmh_at_point": 50.61591989144918,
+    "world_xyz_m": [
+      -490.7813269520178,
+      0.0,
+      64.54567951706059
+    ],
+    "nearest_source_node": 5171342732,
+    "source_station_m": 5087.103967,
+    "source_wgs84": [
+      116.6698826,
+      23.3559105
+    ],
+    "road_before": "外马路",
+    "road_after": "外马路",
+    "source_deflection_deg": 25.697852637023736,
+    "source_neighbour_lengths_m": [
+      16.62120541973647,
+      14.43966436753464
+    ],
+    "nearest_major_source_corner": {
+      "osm_node_id": 1603408844,
+      "station_m": 5070.482762,
+      "deflection_deg": 127.33021379176967,
+      "distance_from_reported_world_point_m": 10.299101041494357
+    }
+  },
+  "racingline_min_speed": {
+    "point_mass_speed_kmh": 50.61591987822657,
+    "sample_index": 4949,
+    "radius_m_at_point": 14.046398760133469,
+    "world_xyz_m": [
+      -491.0314678157435,
+      0.0,
+      63.57784625415764
+    ],
+    "nearest_source_node": 1603408848,
+    "source_station_m": 5050.682827,
+    "source_wgs84": [
+      116.669794,
+      23.3560334
+    ],
+    "road_before": "居平路",
+    "road_after": "居平路",
+    "source_deflection_deg": 5.326966804518637,
+    "source_neighbour_lengths_m": [
+      27.66100057219497,
+      19.799935379830373
+    ],
+    "nearest_major_source_corner": {
+      "osm_node_id": 1603408844,
+      "station_m": 5070.482762,
+      "deflection_deg": 127.33021379176967,
+      "distance_from_reported_world_point_m": 10.608793658295264
+    }
+  },
+  "centerline_min_raw_radius": {
+    "radius_m": 4.339317051258292,
+    "generated_station_m": 4988.079556493373,
+    "world_xyz_m": [
+      -488.1415553473568,
+      0.0,
+      65.90185491316589
+    ],
+    "nearest_source_node": 1603408844,
+    "source_station_m": 5070.482762,
+    "source_wgs84": [
+      116.6699875,
+      23.3560246
+    ],
+    "road_before": "居平路",
+    "road_after": "外马路",
+    "source_deflection_deg": 127.33021379176967,
+    "source_neighbour_lengths_m": [
+      19.799935379830373,
+      16.62120541973647
+    ],
+    "nearest_major_source_corner": {
+      "osm_node_id": 1603408844,
+      "station_m": 5070.482762,
+      "deflection_deg": 127.33021379176967,
+      "distance_from_reported_world_point_m": 7.749693341765738
+    }
+  },
+  "tight_corner_groups_under8m_radius": [
+    {
+      "world_xyz_m": [
+        -488.1415553473568,
+        0.0,
+        65.90185491316589
+      ],
+      "nearest_source_node": 1603408844,
+      "source_station_m": 5070.482762,
+      "source_wgs84": [
+        116.6699875,
+        23.3560246
+      ],
+      "road_before": "居平路",
+      "road_after": "外马路",
+      "source_deflection_deg": 127.33021379176967,
+      "source_neighbour_lengths_m": [
+        19.799935379830373,
+        16.62120541973647
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408844,
+        "station_m": 5070.482762,
+        "deflection_deg": 127.33021379176967,
+        "distance_from_reported_world_point_m": 7.749693341765738
+      },
+      "generated_station_m": 4988.079556493373,
+      "tight_segment_length_m": 7.000111647043627,
+      "min_centerline_raw_radius_m": 4.339317051258292,
+      "heading_change_within30m_deg": 107.21031974488031,
+      "classification": "major street turn",
+      "road_width_m": 8.0,
+      "nearby_generated_racingline_radius_m": 11.768218220917593,
+      "nearby_point_mass_speed_kmh": 50.99644617079448
+    },
+    {
+      "world_xyz_m": [
+        -478.7948301063217,
+        0.0,
+        -161.01992665236014
+      ],
+      "nearest_source_node": 5171342822,
+      "source_station_m": 4663.232053,
+      "source_wgs84": [
+        116.6692792,
+        23.3579217
+      ],
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "小公园亭外围OSM道路",
+      "source_deflection_deg": 20.092790160369688,
+      "source_neighbour_lengths_m": [
+        6.56815252054715,
+        6.396535579374264
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5171342825,
+        "station_m": 4656.663901,
+        "deflection_deg": 124.77010338685605,
+        "distance_from_reported_world_point_m": 5.853493259708492
+      },
+      "generated_station_m": 4598.073336158085,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 4.525016410209705,
+      "heading_change_within30m_deg": 74.67520244356432,
+      "classification": "major compound turn represented by several short OSM segments",
+      "road_width_m": 8.0,
+      "nearby_generated_racingline_radius_m": 15.587508506251934,
+      "nearby_point_mass_speed_kmh": 65.51966324230877
+    },
+    {
+      "world_xyz_m": [
+        -86.29885791375997,
+        0.0,
+        -385.08894926201333
+      ],
+      "nearest_source_node": 5048947596,
+      "source_station_m": 3183.130151,
+      "source_wgs84": [
+        116.672132,
+        23.3610001
+      ],
+      "road_before": "金凤坛机动车环",
+      "road_after": "民族路",
+      "source_deflection_deg": 89.51511301698561,
+      "source_neighbour_lengths_m": [
+        9.96153096044345,
+        28.9481097838367
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947596,
+        "station_m": 3183.130151,
+        "deflection_deg": 89.51511301698561,
+        "distance_from_reported_world_point_m": 3.144267834559233
+      },
+      "generated_station_m": 3155.050320917521,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.313054918492849,
+      "heading_change_within30m_deg": 68.24955298072192,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 69.89263970188583,
+      "nearby_point_mass_speed_kmh": 91.14580123828382
+    },
+    {
+      "world_xyz_m": [
+        82.22957012472905,
+        0.0,
+        -683.6044808363105
+      ],
+      "nearest_source_node": 5048947398,
+      "source_station_m": 3538.410089,
+      "source_wgs84": [
+        116.6727626,
+        23.3640829
+      ],
+      "road_before": "民族路",
+      "road_after": "韩堤路",
+      "source_deflection_deg": 98.81632238520737,
+      "source_neighbour_lengths_m": [
+        25.43039671083103,
+        26.45133155783009
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947398,
+        "station_m": 3538.410089,
+        "deflection_deg": 98.81632238520737,
+        "distance_from_reported_world_point_m": 4.609697462856532
+      },
+      "generated_station_m": 3505.055903269702,
+      "tight_segment_length_m": 6.000095697465966,
+      "min_centerline_raw_radius_m": 5.315810922681825,
+      "heading_change_within30m_deg": 99.79592343735685,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 47.114598207190156,
+      "nearby_point_mass_speed_kmh": 69.97835762532291
+    },
+    {
+      "world_xyz_m": [
+        -590.1605606805249,
+        0.0,
+        284.4044688670484
+      ],
+      "nearest_source_node": 5472455868,
+      "source_station_m": 5325.164247,
+      "source_wgs84": [
+        116.6696685,
+        23.3538134
+      ],
+      "road_before": "外马路",
+      "road_after": "招商横路",
+      "source_deflection_deg": 90.50276987423666,
+      "source_neighbour_lengths_m": [
+        10.128928529235235,
+        18.63696016119484
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5472455868,
+        "station_m": 5325.164247,
+        "deflection_deg": 90.50276987423666,
+        "distance_from_reported_world_point_m": 3.401701138737027
+      },
+      "generated_station_m": 5234.083480089478,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.334861170452928,
+      "heading_change_within30m_deg": 90.17342766300519,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 20.441129016604386,
+      "nearby_point_mass_speed_kmh": 71.57485427725192
+    },
+    {
+      "world_xyz_m": [
+        645.1263669436696,
+        0.0,
+        -261.7446083829724
+      ],
+      "nearest_source_node": 1603408921,
+      "source_station_m": 1630.628958,
+      "source_wgs84": [
+        116.6793271,
+        23.3621682
+      ],
+      "road_before": "公园路",
+      "road_after": "月眉路主路",
+      "source_deflection_deg": 78.26607534964036,
+      "source_neighbour_lengths_m": [
+        90.3869091161924,
+        182.63908789620268
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408921,
+        "station_m": 1630.628958,
+        "deflection_deg": 78.26607534964036,
+        "distance_from_reported_world_point_m": 2.230412726119342
+      },
+      "generated_station_m": 1618.0258064166555,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.405625741535979,
+      "heading_change_within30m_deg": 78.12767062065424,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 22.409504861362016,
+      "nearby_point_mass_speed_kmh": 80.27407827716833
+    },
+    {
+      "world_xyz_m": [
+        720.6385382700158,
+        0.0,
+        309.3523166323137
+      ],
+      "nearest_source_node": 5048947676,
+      "source_station_m": 765.382299,
+      "source_wgs84": [
+        116.6818826,
+        23.3575588
+      ],
+      "road_before": "新兴路",
+      "road_after": "外马路",
+      "source_deflection_deg": 75.26698720745473,
+      "source_neighbour_lengths_m": [
+        8.281148063115934,
+        87.04990725522093
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947676,
+        "station_m": 765.382299,
+        "deflection_deg": 75.26698720745473,
+        "distance_from_reported_world_point_m": 2.2418788626802795
+      },
+      "generated_station_m": 760.0121216790224,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 5.411373761046731,
+      "heading_change_within30m_deg": 88.10805219012632,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 22.672123433823195,
+      "nearby_point_mass_speed_kmh": 73.73974115597863
+    },
+    {
+      "world_xyz_m": [
+        -473.8796992912552,
+        0.0,
+        -126.44608203811966
+      ],
+      "nearest_source_node": 1603408873,
+      "source_station_m": 4701.6238,
+      "source_wgs84": [
+        116.6694562,
+        23.3576824
+      ],
+      "road_before": "小公园亭外围OSM道路",
+      "road_after": "安平路",
+      "source_deflection_deg": 100.03491221255577,
+      "source_neighbour_lengths_m": [
+        6.394273613488647,
+        19.466664150852818
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408873,
+        "station_m": 4701.6238,
+        "deflection_deg": 100.03491221255577,
+        "distance_from_reported_world_point_m": 3.7615509854971934
+      },
+      "generated_station_m": 4635.073926292459,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 5.434977445236133,
+      "heading_change_within30m_deg": 57.37913975318928,
+      "classification": "major street turn",
+      "road_width_m": 8.0,
+      "nearby_generated_racingline_radius_m": 30.692497770759626,
+      "nearby_point_mass_speed_kmh": 84.4200683508333
+    },
+    {
+      "world_xyz_m": [
+        -397.5772451389813,
+        0.0,
+        345.8034407708975
+      ],
+      "nearest_source_node": 5472455867,
+      "source_station_m": 5532.280256,
+      "source_wgs84": [
+        116.6716922,
+        23.3539125
+      ],
+      "road_before": "招商横路",
+      "road_after": "招商路",
+      "source_deflection_deg": 89.08737882762311,
+      "source_neighbour_lengths_m": [
+        22.29099155834559,
+        75.91332875582086
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5472455867,
+        "station_m": 5532.280256,
+        "deflection_deg": 89.08737882762311,
+        "distance_from_reported_world_point_m": 3.380028898399479
+      },
+      "generated_station_m": 5437.086717853743,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.438220626416521,
+      "heading_change_within30m_deg": 88.7820240860123,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 22.426806747313677,
+      "nearby_point_mass_speed_kmh": 73.59149261400802
+    },
+    {
+      "world_xyz_m": [
+        -218.72545824995962,
+        0.0,
+        -630.4758069198153
+      ],
+      "nearest_source_node": 736886419,
+      "source_station_m": 3850.03079,
+      "source_wgs84": [
+        116.670118,
+        23.3627025
+      ],
+      "road_before": "韩堤路",
+      "road_after": "福平路",
+      "source_deflection_deg": 74.62583984696079,
+      "source_neighbour_lengths_m": [
+        285.16937023030584,
+        20.947442944395682
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 736886419,
+        "station_m": 3850.03079,
+        "deflection_deg": 74.62583984696079,
+        "distance_from_reported_world_point_m": 2.128771189393552
+      },
+      "generated_station_m": 3813.0608157396214,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.461513542340225,
+      "heading_change_within30m_deg": 73.4293279031863,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 32.45239383743507,
+      "nearby_point_mass_speed_kmh": 89.30010573523637
+    },
+    {
+      "world_xyz_m": [
+        219.46137811996968,
+        0.0,
+        -277.455336521828
+      ],
+      "nearest_source_node": 5048947344,
+      "source_station_m": 2843.09814,
+      "source_wgs84": [
+        116.6753537,
+        23.3610027
+      ],
+      "road_before": "中山一横路",
+      "road_after": "中山中路",
+      "source_deflection_deg": 83.30018622289388,
+      "source_neighbour_lengths_m": [
+        84.3251768557138,
+        153.55924346618872
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947344,
+        "station_m": 2843.09814,
+        "deflection_deg": 83.30018622289388,
+        "distance_from_reported_world_point_m": 2.812547251650467
+      },
+      "generated_station_m": 2820.044977809004,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 5.496767933278602,
+      "heading_change_within30m_deg": 83.16842350339992,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 34.189518096454016,
+      "nearby_point_mass_speed_kmh": 78.38786330405911
+    },
+    {
+      "world_xyz_m": [
+        -290.06690769550335,
+        0.0,
+        -415.8025707416998
+      ],
+      "nearest_source_node": 5171342911,
+      "source_station_m": 4079.805451,
+      "source_wgs84": [
+        116.6702006,
+        23.3606458
+      ],
+      "road_before": "福平路",
+      "road_after": "镇平路",
+      "source_deflection_deg": 85.68154615402139,
+      "source_neighbour_lengths_m": [
+        16.4039488938275,
+        25.387924682675894
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5171342911,
+        "station_m": 4079.805451,
+        "deflection_deg": 85.68154615402139,
+        "distance_from_reported_world_point_m": 3.0377997253825693
+      },
+      "generated_station_m": 4040.0644362937505,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.514627756802116,
+      "heading_change_within30m_deg": 83.80012728956211,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 16.157483815850057,
+      "nearby_point_mass_speed_kmh": 74.24641238166501
+    },
+    {
+      "world_xyz_m": [
+        -462.42096979317216,
+        0.0,
+        -467.09984177452327
+      ],
+      "nearest_source_node": 1316037178,
+      "source_station_m": 4267.21332,
+      "source_wgs84": [
+        116.6683846,
+        23.3606338
+      ],
+      "road_before": "镇平路",
+      "road_after": "同平路",
+      "source_deflection_deg": 115.07781871825355,
+      "source_neighbour_lengths_m": [
+        14.195006959104273,
+        44.43018872448404
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1316037178,
+        "station_m": 4267.21332,
+        "deflection_deg": 115.07781871825355,
+        "distance_from_reported_world_point_m": 6.7623532960047275
+      },
+      "generated_station_m": 4221.067323167307,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.56490840554896,
+      "heading_change_within30m_deg": 92.38669530586878,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 21.23978450068132,
+      "nearby_point_mass_speed_kmh": 70.17299025901569
+    },
+    {
+      "world_xyz_m": [
+        407.5111768237691,
+        0.0,
+        183.8987481077617
+      ],
+      "nearest_source_node": 5048947381,
+      "source_station_m": 1109.891524,
+      "source_wgs84": [
+        116.678537,
+        23.3576569
+      ],
+      "road_before": "外马路",
+      "road_after": "公园路",
+      "source_deflection_deg": 90.22887295310454,
+      "source_neighbour_lengths_m": [
+        24.208441887183426,
+        202.69603700984388
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947381,
+        "station_m": 1109.891524,
+        "deflection_deg": 90.22887295310454,
+        "distance_from_reported_world_point_m": 3.61537452864658
+      },
+      "generated_station_m": 1101.0175604850049,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.59727394735854,
+      "heading_change_within30m_deg": 91.31338462318853,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 21.28056165482615,
+      "nearby_point_mass_speed_kmh": 70.70946663142495
+    },
+    {
+      "world_xyz_m": [
+        -436.6012397063968,
+        0.0,
+        507.95747220884755
+      ],
+      "nearest_source_node": 5564389576,
+      "source_station_m": 5700.386581,
+      "source_wgs84": [
+        116.6718061,
+        23.352406
+      ],
+      "road_before": "招商路",
+      "road_after": "招商路",
+      "source_deflection_deg": 0.007823706482987242,
+      "source_neighbour_lengths_m": [
+        92.19299635075414,
+        4.441110952551048
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947595,
+        "station_m": 5704.827693,
+        "deflection_deg": 98.87704239758877,
+        "distance_from_reported_world_point_m": 4.807841657865141
+      },
+      "generated_station_m": 5605.089397382791,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.74439803482993,
+      "heading_change_within30m_deg": 97.4844512962075,
+      "classification": "major compound turn represented by several short OSM segments",
+      "road_width_m": 10.948244922281082,
+      "nearby_generated_racingline_radius_m": 43.78844195927989,
+      "nearby_point_mass_speed_kmh": 73.01331914766212
+    },
+    {
+      "world_xyz_m": [
+        142.51453122128186,
+        0.0,
+        -497.0751150963083
+      ],
+      "nearest_source_node": 1603408932,
+      "source_station_m": 2558.651144,
+      "source_wgs84": [
+        116.673885,
+        23.3626211
+      ],
+      "road_before": "民权路",
+      "road_after": "瑞平路",
+      "source_deflection_deg": 91.03604127313038,
+      "source_neighbour_lengths_m": [
+        180.66392727011296,
+        9.053081117223297
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408932,
+        "station_m": 2558.651144,
+        "deflection_deg": 91.03604127313038,
+        "distance_from_reported_world_point_m": 3.521393198969198
+      },
+      "generated_station_m": 2539.0404959776815,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 5.793419480845896,
+      "heading_change_within30m_deg": 76.13370574991437,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 49.16755806801203,
+      "nearby_point_mass_speed_kmh": 87.93138390324086
+    },
+    {
+      "world_xyz_m": [
+        -557.4796844491905,
+        0.0,
+        -195.06164600889846
+      ],
+      "nearest_source_node": 1603408879,
+      "source_station_m": 4564.23424,
+      "source_wgs84": [
+        116.6684114,
+        23.3579694
+      ],
+      "road_before": "同平路",
+      "road_after": "升平路",
+      "source_deflection_deg": 88.08388324932605,
+      "source_neighbour_lengths_m": [
+        46.34747014992576,
+        92.42966266799839
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408879,
+        "station_m": 4564.23424,
+        "deflection_deg": 88.08388324932605,
+        "distance_from_reported_world_point_m": 3.4447592086660213
+      },
+      "generated_station_m": 4511.071948544829,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 5.8077886358198905,
+      "heading_change_within30m_deg": 87.69134556284293,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 30.583776782893434,
+      "nearby_point_mass_speed_kmh": 76.57010841871555
+    },
+    {
+      "world_xyz_m": [
+        625.9260681234701,
+        0.0,
+        709.8354325469787
+      ],
+      "nearest_source_node": 5048947368,
+      "source_station_m": 349.313671,
+      "source_wgs84": [
+        116.682329,
+        23.3538459
+      ],
+      "road_before": "海滨路",
+      "road_after": "新兴路",
+      "source_deflection_deg": 93.79494763776918,
+      "source_neighbour_lengths_m": [
+        18.97437011992825,
+        6.22106553900512
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5048947368,
+        "station_m": 349.313671,
+        "deflection_deg": 93.79494763776918,
+        "distance_from_reported_world_point_m": 4.150832172399786
+      },
+      "generated_station_m": 347.00553450344836,
+      "tight_segment_length_m": 5.0000797478883054,
+      "min_centerline_raw_radius_m": 5.979851143916992,
+      "heading_change_within30m_deg": 91.66609880982419,
+      "classification": "major street turn",
+      "road_width_m": 11.028319250563527,
+      "nearby_generated_racingline_radius_m": 15.96186299806276,
+      "nearby_point_mass_speed_kmh": 72.45086946363561
+    },
+    {
+      "world_xyz_m": [
+        401.3300206266604,
+        0.0,
+        -696.3234834799795
+      ],
+      "nearest_source_node": 5134481868,
+      "source_station_m": 2181.909244,
+      "source_wgs84": [
+        116.6756507,
+        23.365123
+      ],
+      "road_before": "韩堤路",
+      "road_after": "韩堤路",
+      "source_deflection_deg": 64.48057122704873,
+      "source_neighbour_lengths_m": [
+        22.361364903540636,
+        19.792615958054085
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 5134481868,
+        "station_m": 2181.909244,
+        "deflection_deg": 64.48057122704873,
+        "distance_from_reported_world_point_m": 1.742964166501437
+      },
+      "generated_station_m": 2167.0345627347915,
+      "tight_segment_length_m": 3.000047848732983,
+      "min_centerline_raw_radius_m": 6.733071499887191,
+      "heading_change_within30m_deg": 66.54353997995531,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 29.267058052596955,
+      "nearby_point_mass_speed_kmh": 82.2672042334518
+    },
+    {
+      "world_xyz_m": [
+        261.43993085041336,
+        0.0,
+        -386.98151572237515
+      ],
+      "nearest_source_node": 1603408920,
+      "source_station_m": 2723.012229,
+      "source_wgs84": [
+        116.6753733,
+        23.3620813
+      ],
+      "road_before": "瑞平路",
+      "road_after": "中山一横路",
+      "source_deflection_deg": 64.77859544288036,
+      "source_neighbour_lengths_m": [
+        77.43450619371126,
+        35.76073376407345
+      ],
+      "nearest_major_source_corner": {
+        "osm_node_id": 1603408920,
+        "station_m": 2723.012229,
+        "deflection_deg": 64.77859544288036,
+        "distance_from_reported_world_point_m": 1.776509314076863
+      },
+      "generated_station_m": 2702.04309575884,
+      "tight_segment_length_m": 4.000063798310644,
+      "min_centerline_raw_radius_m": 6.785812771408567,
+      "heading_change_within30m_deg": 64.54274658312818,
+      "classification": "major street turn",
+      "road_width_m": 10.0,
+      "nearby_generated_racingline_radius_m": 39.48323874886555,
+      "nearby_point_mass_speed_kmh": 101.25677869997774
+    }
+  ],
+  "carrier_braking_capacity": {
+    "generated_corners": 30,
+    "carrier_brake_groups": 15,
+    "merge_required": 15,
+    "game_validated": false
+  },
+  "game_tests_needed": [
+    "Juping-Waima acute corner: low-speed drive, collision, road limits, steering clearance, AI gates",
+    "Xiaogongyuan entry/perimeter/exit: landmark clearance and AI bunching",
+    "Zhenping-Tongping junction and remaining major 90-degree turns",
+    "Pit entry/exit, 20-car standing start and all 15 merged brake groups"
+  ]
+}

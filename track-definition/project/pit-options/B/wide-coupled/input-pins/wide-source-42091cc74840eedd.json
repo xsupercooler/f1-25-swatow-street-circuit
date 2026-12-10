@@ -1,0 +1,8 @@
+{
+  "original_definition": "D:\\Codex\\RacingGame\\F125_Shantou\\n-test\\wide-v1\\mapeditor\\definition.json",
+  "original_definition_sha256": "93dd2d1597455883c5364552f140c42516021af89de3b5178e8847f835c73ad9",
+  "original_CSV": "D:\\Codex\\RacingGame\\F125_Shantou\\n-test\\wide-v1\\mapeditor\\derived_centerline.csv",
+  "CSV_sha256": "42091cc74840eeddfb4ab9939b9732e3cdd30702a0cde3b1d023151db9ff1789",
+  "snapshot": "F125_Shantou/project/pit-options/B/wide-coupled/input-pins/wide-centreline-42091cc74840eedd.csv",
+  "note": "Small shared source snapshot for review reproducibility; does not copy an ERP or edit wide-v1."
+}

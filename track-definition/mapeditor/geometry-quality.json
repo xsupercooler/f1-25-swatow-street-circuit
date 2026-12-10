@@ -1,0 +1,156 @@
+{
+  "source_sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+  "source_length_m": 6444.706947304261,
+  "generated_length_m": 6342.101152221527,
+  "length_delta_m": -102.6057950827344,
+  "scale": 1,
+  "source_transformed_again": false,
+  "source_controls_preserved": 137,
+  "curve_points": 6342,
+  "deviation_curve_to_source": {
+    "max_m": 3.945009217668627,
+    "p95_m": 0.3783647704436146,
+    "mean_m": 0.0711131670771476
+  },
+  "deviation_source_to_curve_dense1m": {
+    "max_m": 7.446370052178211,
+    "p95_m": 0.5972421736514413,
+    "mean_m": 0.12316109674298333
+  },
+  "deviation_noncorner_curve_to_source": {
+    "max_m": 0.38867985341683325,
+    "p95_m": 0.02805579933651774,
+    "mean_m": 0.005811289555780344
+  },
+  "deviation_noncorner_source_to_curve": {
+    "max_m": 0.3685285668229626,
+    "p95_m": 0.027576492450267814,
+    "mean_m": 0.005895599134302768
+  },
+  "noncorner_definition": "More than 35 m along source station from every >=15 degree source deflection",
+  "landmarks": [
+    {
+      "label": "金凤坛机动车环",
+      "source_range_m": [
+        3151.1656318451087,
+        3183.130150515677
+      ],
+      "curve_to_source": {
+        "max_m": 1.723500780812704,
+        "p95_m": 1.319867268892888,
+        "mean_m": 0.5285526017442909
+      },
+      "source_to_curve": {
+        "max_m": 2.950664234937325,
+        "p95_m": 1.956117441914825,
+        "mean_m": 0.6807885083753362
+      },
+      "middle_excluding_15m_entry_exit": {
+        "curve_to_source": {
+          "max_m": 0.5539285924554525,
+          "p95_m": 0.5502549653332117,
+          "mean_m": 0.5171923212330454
+        },
+        "source_to_curve": {
+          "max_m": 0.5369765504164374,
+          "p95_m": 0.5336948152408848,
+          "mean_m": 0.5041591986609115
+        }
+      },
+      "interpretation": "Entry/exit corner rounding is listed separately; landmark geometry itself is not moved or modelled here"
+    },
+    {
+      "label": "小公园亭外围OSM道路",
+      "source_range_m": [
+        4656.663901361668,
+        4701.623799615529
+      ],
+      "curve_to_source": {
+        "max_m": 2.241095584057643,
+        "p95_m": 1.7289171201744016,
+        "mean_m": 1.1608884431922593
+      },
+      "source_to_curve": {
+        "max_m": 5.738819297976552,
+        "p95_m": 3.781217414996833,
+        "mean_m": 1.5423351899117412
+      },
+      "middle_excluding_15m_entry_exit": {
+        "curve_to_source": {
+          "max_m": 1.748758490789918,
+          "p95_m": 1.732637377164811,
+          "mean_m": 1.5425970834023095
+        },
+        "source_to_curve": {
+          "max_m": 1.8077911662794617,
+          "p95_m": 1.753509529224357,
+          "mean_m": 1.5648651049788591
+        }
+      },
+      "interpretation": "Entry/exit corner rounding is listed separately; landmark geometry itself is not moved or modelled here"
+    }
+  ],
+  "main_straight": {
+    "reference_combined_m": 1089.1929253,
+    "rounding_excluded_at_ends_m": 35,
+    "deviation_to_source": {
+      "max_m": 0.08649370283231454,
+      "p95_m": 0.016561056958853747,
+      "mean_m": 0.002636021660548604
+    },
+    "scale_changed": false
+  },
+  "road_edge_check": {
+    "name": "fahrbahnraender",
+    "ok": true,
+    "faltungen_links": 0,
+    "faltungen_rechts": 0,
+    "faltung_s": [],
+    "schnitte": [],
+    "anzahl_schnitte": 0,
+    "min_radius_m": 4.339317051258292
+  },
+  "neutral_assets": {
+    "start_grid": 20,
+    "pit_boxes": 11,
+    "drs": 1,
+    "corners": 30,
+    "mesh_vertices": 100618,
+    "mesh_triangles": 99942,
+    "vertices_bbox_xz_m": {
+      "min": [
+        -622.3187255859375,
+        -704.7368774414062
+      ],
+      "max": [
+        729.6768798828125,
+        719.0970458984375
+      ]
+    },
+    "npz_fields": [
+      "vertices",
+      "normalen",
+      "uv",
+      "dreiecke",
+      "oberflaeche",
+      "oberflaechen_namen",
+      "oberflaechen_codes"
+    ]
+  },
+  "acceptance": {
+    "source_unchanged": true,
+    "edge_ok": true,
+    "noncorner_bidirectional_under2m": true,
+    "max_rounding_bidirectional_under8m": true,
+    "in_game_accepted": false,
+    "pit_footprint_accepted": false,
+    "surveyed_width_or_elevation": false,
+    "erp_created": false,
+    "landmark_middle_under2m": true
+  },
+  "deviation_source_anchors_to_curve": {
+    "max_m": 7.699234625268333,
+    "p95_m": 3.8394072228777074,
+    "mean_m": 0.8267880040455425
+  }
+}

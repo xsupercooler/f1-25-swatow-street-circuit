@@ -1,0 +1,6342 @@
+{
+  "type": "FeatureCollection",
+  "name": "N planned reference requests, not panorama cameras",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67892737870395,
+          23.3535416845493
+        ]
+      },
+      "properties": {
+        "id": "N-R001",
+        "station_m": 0.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67907325609221,
+          23.353556532026026
+        ]
+      },
+      "properties": {
+        "id": "N-R002",
+        "station_m": 15.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6791705065405,
+          23.353566439972656
+        ]
+      },
+      "properties": {
+        "id": "N-R003",
+        "station_m": 25.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67941363266127,
+          23.353591209839227
+        ]
+      },
+      "properties": {
+        "id": "N-R004",
+        "station_m": 50.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67984382432753,
+          23.353635038080057
+        ]
+      },
+      "properties": {
+        "id": "N-R005",
+        "station_m": 94.235443,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6798998849028,
+          23.353640749572367
+        ]
+      },
+      "properties": {
+        "id": "N-R006",
+        "station_m": 100.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6799897,
+          23.3536499
+        ]
+      },
+      "properties": {
+        "id": "N-R007",
+        "station_m": 109.235443,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68013543412017,
+          23.35366588963701
+        ]
+      },
+      "properties": {
+        "id": "N-R008",
+        "station_m": 124.235443,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68035053546132,
+          23.35368421415285
+        ]
+      },
+      "properties": {
+        "id": "N-R009",
+        "station_m": 146.314293,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68038647512233,
+          23.35368695774849
+        ]
+      },
+      "properties": {
+        "id": "N-R010",
+        "station_m": 150.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6804968,
+          23.3536954
+        ]
+      },
+      "properties": {
+        "id": "N-R011",
+        "station_m": 161.314293,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68064306891908,
+          23.35370653750584
+        ]
+      },
+      "properties": {
+        "id": "N-R012",
+        "station_m": 176.314293,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68087396180579,
+          23.353724892797352
+        ]
+      },
+      "properties": {
+        "id": "N-R013",
+        "station_m": 200.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68136120478795,
+          23.353765405214496
+        ]
+      },
+      "properties": {
+        "id": "N-R014",
+        "station_m": 250.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6818484477701,
+          23.35380591763164
+        ]
+      },
+      "properties": {
+        "id": "N-R015",
+        "station_m": 300.0,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.682182829139,
+          23.35383372568275
+        ]
+      },
+      "properties": {
+        "id": "N-R016",
+        "station_m": 334.313671,
+        "leg_id": "N-L01",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.682329,
+          23.3538459
+        ]
+      },
+      "properties": {
+        "id": "N-R017",
+        "station_m": 349.313671,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68232795192776,
+          23.353851989851304
+        ]
+      },
+      "properties": {
+        "id": "N-R018",
+        "station_m": 350.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68230822941739,
+          23.35397928075032
+        ]
+      },
+      "properties": {
+        "id": "N-R019",
+        "station_m": 364.313671,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68229065516115,
+          23.354100617319464
+        ]
+      },
+      "properties": {
+        "id": "N-R020",
+        "station_m": 377.939692,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6822714,
+          23.3542342
+        ]
+      },
+      "properties": {
+        "id": "N-R021",
+        "station_m": 392.939692,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6822639697742,
+          23.354297255915363
+        ]
+      },
+      "properties": {
+        "id": "N-R022",
+        "station_m": 400.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68225561408993,
+          23.354368165647166
+        ]
+      },
+      "properties": {
+        "id": "N-R023",
+        "station_m": 407.939692,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68221135007393,
+          23.354743808072577
+        ]
+      },
+      "properties": {
+        "id": "N-R024",
+        "station_m": 450.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68215873037367,
+          23.355190360229795
+        ]
+      },
+      "properties": {
+        "id": "N-R025",
+        "station_m": 500.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68210611067342,
+          23.35563691238701
+        ]
+      },
+      "properties": {
+        "id": "N-R026",
+        "station_m": 550.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68208488591009,
+          23.355817034352835
+        ]
+      },
+      "properties": {
+        "id": "N-R027",
+        "station_m": 570.168077,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6820691,
+          23.355951
+        ]
+      },
+      "properties": {
+        "id": "N-R028",
+        "station_m": 585.168077,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68205529749179,
+          23.356083633477372
+        ]
+      },
+      "properties": {
+        "id": "N-R029",
+        "station_m": 600.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68205514108024,
+          23.35608513649468
+        ]
+      },
+      "properties": {
+        "id": "N-R030",
+        "station_m": 600.168077,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68200876775921,
+          23.356530755126304
+        ]
+      },
+      "properties": {
+        "id": "N-R031",
+        "station_m": 650.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68196223802664,
+          23.356977876775236
+        ]
+      },
+      "properties": {
+        "id": "N-R032",
+        "station_m": 700.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68192305891976,
+          23.35735436350532
+        ]
+      },
+      "properties": {
+        "id": "N-R033",
+        "station_m": 742.101152,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68191570829407,
+          23.357424998424168
+        ]
+      },
+      "properties": {
+        "id": "N-R034",
+        "station_m": 750.0,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68191535252866,
+          23.357428417107354
+        ]
+      },
+      "properties": {
+        "id": "N-R035",
+        "station_m": 750.382299,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6819091,
+          23.3574885
+        ]
+      },
+      "properties": {
+        "id": "N-R036",
+        "station_m": 757.101152,
+        "leg_id": "N-L02",
+        "road": "新兴路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6818826,
+          23.3575588
+        ]
+      },
+      "properties": {
+        "id": "N-R037",
+        "station_m": 765.382299,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68181704769731,
+          23.35755421527519
+        ]
+      },
+      "properties": {
+        "id": "N-R038",
+        "station_m": 772.101152,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6817362529166,
+          23.357548564492223
+        ]
+      },
+      "properties": {
+        "id": "N-R039",
+        "station_m": 780.382299,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68154485336163,
+          23.357535178016814
+        ]
+      },
+      "properties": {
+        "id": "N-R040",
+        "station_m": 800.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68105702975028,
+          23.35750105965756
+        ]
+      },
+      "properties": {
+        "id": "N-R041",
+        "station_m": 850.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68056904349903,
+          23.357470584398076
+        ]
+      },
+      "properties": {
+        "id": "N-R042",
+        "station_m": 900.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.68020373442737,
+          23.357478086582528
+        ]
+      },
+      "properties": {
+        "id": "N-R043",
+        "station_m": 937.343902,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6800799287412,
+          23.357480629122986
+        ]
+      },
+      "properties": {
+        "id": "N-R044",
+        "station_m": 950.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.680057,
+          23.3574811
+        ]
+      },
+      "properties": {
+        "id": "N-R045",
+        "station_m": 952.343902,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67991067766624,
+          23.35749162953828
+        ]
+      },
+      "properties": {
+        "id": "N-R046",
+        "station_m": 967.343902,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67959212323484,
+          23.357514553113877
+        ]
+      },
+      "properties": {
+        "id": "N-R047",
+        "station_m": 1000.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67910438212229,
+          23.35754965157481
+        ]
+      },
+      "properties": {
+        "id": "N-R048",
+        "station_m": 1050.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67867288235047,
+          23.35760596735427
+        ]
+      },
+      "properties": {
+        "id": "N-R049",
+        "station_m": 1094.891524,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67862660556872,
+          23.35762331323416
+        ]
+      },
+      "properties": {
+        "id": "N-R050",
+        "station_m": 1100.0,
+        "leg_id": "N-L03",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.678537,
+          23.3576569
+        ]
+      },
+      "properties": {
+        "id": "N-R051",
+        "station_m": 1109.891524,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67859301984217,
+          23.35778144609559
+        ]
+      },
+      "properties": {
+        "id": "N-R052",
+        "station_m": 1124.891524,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67868679136633,
+          23.357989923605725
+        ]
+      },
+      "properties": {
+        "id": "N-R053",
+        "station_m": 1150.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67887352417354,
+          23.358405077257693
+        ]
+      },
+      "properties": {
+        "id": "N-R054",
+        "station_m": 1200.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67906025698076,
+          23.35882023090966
+        ]
+      },
+      "properties": {
+        "id": "N-R055",
+        "station_m": 1250.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67923798015784,
+          23.359215353904407
+        ]
+      },
+      "properties": {
+        "id": "N-R056",
+        "station_m": 1297.587561,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67924698978797,
+          23.35923538456163
+        ]
+      },
+      "properties": {
+        "id": "N-R057",
+        "station_m": 1300.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.679294,
+          23.3593399
+        ]
+      },
+      "properties": {
+        "id": "N-R058",
+        "station_m": 1312.587561,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67934999806458,
+          23.35946445435432
+        ]
+      },
+      "properties": {
+        "id": "N-R059",
+        "station_m": 1327.587561,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67936330193542,
+          23.35949404564568
+        ]
+      },
+      "properties": {
+        "id": "N-R060",
+        "station_m": 1331.151221,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6794193,
+          23.3596186
+        ]
+      },
+      "properties": {
+        "id": "N-R061",
+        "station_m": 1346.151221,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6794073049824,
+          23.359651373483565
+        ]
+      },
+      "properties": {
+        "id": "N-R062",
+        "station_m": 1350.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67939739895053,
+          23.35967843931904
+        ]
+      },
+      "properties": {
+        "id": "N-R063",
+        "station_m": 1353.178497,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67938261119694,
+          23.359748392130115
+        ]
+      },
+      "properties": {
+        "id": "N-R064",
+        "station_m": 1361.151221,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6793747,
+          23.3598111
+        ]
+      },
+      "properties": {
+        "id": "N-R065",
+        "station_m": 1368.178497,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67937238759923,
+          23.359945830569163
+        ]
+      },
+      "properties": {
+        "id": "N-R066",
+        "station_m": 1383.178497,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67936979439546,
+          23.360096921947385
+        ]
+      },
+      "properties": {
+        "id": "N-R067",
+        "station_m": 1400.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67936831240077,
+          23.360183269430838
+        ]
+      },
+      "properties": {
+        "id": "N-R068",
+        "station_m": 1409.613351,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.679366,
+          23.360318
+        ]
+      },
+      "properties": {
+        "id": "N-R069",
+        "station_m": 1424.613351,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67936294503832,
+          23.360452718099555
+        ]
+      },
+      "properties": {
+        "id": "N-R070",
+        "station_m": 1439.613351,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67936082965069,
+          23.36054600274049
+        ]
+      },
+      "properties": {
+        "id": "N-R071",
+        "station_m": 1450.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6793506464451,
+          23.36099506307235
+        ]
+      },
+      "properties": {
+        "id": "N-R072",
+        "station_m": 1500.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67934765496167,
+          23.361126981900444
+        ]
+      },
+      "properties": {
+        "id": "N-R073",
+        "station_m": 1514.688319,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67934550554563,
+          23.361221767130367
+        ]
+      },
+      "properties": {
+        "id": "N-R074",
+        "station_m": 1525.242049,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6793446,
+          23.3612617
+        ]
+      },
+      "properties": {
+        "id": "N-R075",
+        "station_m": 1529.688319,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6793378,
+          23.3613563
+        ]
+      },
+      "properties": {
+        "id": "N-R076",
+        "station_m": 1540.242049,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67933727365067,
+          23.361396238600104
+        ]
+      },
+      "properties": {
+        "id": "N-R077",
+        "station_m": 1544.688319,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.679336644854,
+          23.361443950750587
+        ]
+      },
+      "properties": {
+        "id": "N-R078",
+        "station_m": 1550.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67933602430038,
+          23.361491037431943
+        ]
+      },
+      "properties": {
+        "id": "N-R079",
+        "station_m": 1555.242049,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67933072585527,
+          23.36189307552373
+        ]
+      },
+      "properties": {
+        "id": "N-R080",
+        "station_m": 1600.0,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67932887569961,
+          23.362033462568057
+        ]
+      },
+      "properties": {
+        "id": "N-R081",
+        "station_m": 1615.628958,
+        "leg_id": "N-L04",
+        "road": "公园路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6793271,
+          23.3621682
+        ]
+      },
+      "properties": {
+        "id": "N-R082",
+        "station_m": 1630.628958,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67918304540419,
+          23.36219400499088
+        ]
+      },
+      "properties": {
+        "id": "N-R083",
+        "station_m": 1645.628958,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67914106749161,
+          23.362201524637474
+        ]
+      },
+      "properties": {
+        "id": "N-R084",
+        "station_m": 1650.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67866088550561,
+          23.362287541273737
+        ]
+      },
+      "properties": {
+        "id": "N-R085",
+        "station_m": 1700.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67818070351959,
+          23.362373557910004
+        ]
+      },
+      "properties": {
+        "id": "N-R086",
+        "station_m": 1750.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67771715459581,
+          23.36245659500912
+        ]
+      },
+      "properties": {
+        "id": "N-R087",
+        "station_m": 1798.268046,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67770052153358,
+          23.362459574546268
+        ]
+      },
+      "properties": {
+        "id": "N-R088",
+        "station_m": 1800.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6775731,
+          23.3624824
+        ]
+      },
+      "properties": {
+        "id": "N-R089",
+        "station_m": 1813.268046,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6774410164947,
+          23.362541154915835
+        ]
+      },
+      "properties": {
+        "id": "N-R090",
+        "station_m": 1828.268046,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67724965431725,
+          23.362626278857714
+        ]
+      },
+      "properties": {
+        "id": "N-R091",
+        "station_m": 1850.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67711094541616,
+          23.36273782189364
+        ]
+      },
+      "properties": {
+        "id": "N-R092",
+        "station_m": 1868.942205,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6770043,
+          23.3628304
+        ]
+      },
+      "properties": {
+        "id": "N-R093",
+        "station_m": 1883.942205,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67689764908644,
+          23.362922972766807
+        ]
+      },
+      "properties": {
+        "id": "N-R094",
+        "station_m": 1898.942205,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67689012809957,
+          23.362929500967464
+        ]
+      },
+      "properties": {
+        "id": "N-R095",
+        "station_m": 1900.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67654505091355,
+          23.363229027233192
+        ]
+      },
+      "properties": {
+        "id": "N-R096",
+        "station_m": 1948.533647,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6765346250544,
+          23.363238076856813
+        ]
+      },
+      "properties": {
+        "id": "N-R097",
+        "station_m": 1950.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6764384,
+          23.3633216
+        ]
+      },
+      "properties": {
+        "id": "N-R098",
+        "station_m": 1963.533647,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67639030400281,
+          23.36344890708183
+        ]
+      },
+      "properties": {
+        "id": "N-R099",
+        "station_m": 1978.533647,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67632147429256,
+          23.363631094999022
+        ]
+      },
+      "properties": {
+        "id": "N-R100",
+        "station_m": 2000.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67616115430192,
+          23.364055451938448
+        ]
+      },
+      "properties": {
+        "id": "N-R101",
+        "station_m": 2050.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67600083431128,
+          23.364479808877878
+        ]
+      },
+      "properties": {
+        "id": "N-R102",
+        "station_m": 2100.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67585799599719,
+          23.36485789291817
+        ]
+      },
+      "properties": {
+        "id": "N-R103",
+        "station_m": 2144.54788,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67584051432065,
+          23.364904165817304
+        ]
+      },
+      "properties": {
+        "id": "N-R104",
+        "station_m": 2150.0,
+        "leg_id": "N-L05",
+        "road": "月眉路主路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6758099,
+          23.3649852
+        ]
+      },
+      "properties": {
+        "id": "N-R105",
+        "station_m": 2159.54788,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67570310866115,
+          23.36507763622169
+        ]
+      },
+      "properties": {
+        "id": "N-R106",
+        "station_m": 2174.54788,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67560696921745,
+          23.36510745450587
+        ]
+      },
+      "properties": {
+        "id": "N-R107",
+        "station_m": 2186.701861,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67548562882556,
+          23.365064320213733
+        ]
+      },
+      "properties": {
+        "id": "N-R108",
+        "station_m": 2200.0,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6754701,
+          23.3650588
+        ]
+      },
+      "properties": {
+        "id": "N-R109",
+        "station_m": 2201.701861,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67534441457437,
+          23.36498921395906
+        ]
+      },
+      "properties": {
+        "id": "N-R110",
+        "station_m": 2216.701861,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67506540852287,
+          23.364834741581475
+        ]
+      },
+      "properties": {
+        "id": "N-R111",
+        "station_m": 2250.0,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67464645710412,
+          23.36460278811167
+        ]
+      },
+      "properties": {
+        "id": "N-R112",
+        "station_m": 2300.0,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67422750568538,
+          23.364370834641868
+        ]
+      },
+      "properties": {
+        "id": "N-R113",
+        "station_m": 2350.0,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67411868542563,
+          23.36431058604094
+        ]
+      },
+      "properties": {
+        "id": "N-R114",
+        "station_m": 2362.987217,
+        "leg_id": "N-L06",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.673993,
+          23.364241
+        ]
+      },
+      "properties": {
+        "id": "N-R115",
+        "station_m": 2377.987217,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67398403307435,
+          23.364106504418046
+        ]
+      },
+      "properties": {
+        "id": "N-R116",
+        "station_m": 2392.987217,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67397984086743,
+          23.364043625195997
+        ]
+      },
+      "properties": {
+        "id": "N-R117",
+        "station_m": 2400.0,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67394995111529,
+          23.363595306589485
+        ]
+      },
+      "properties": {
+        "id": "N-R118",
+        "station_m": 2450.0,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67392006136315,
+          23.36314698798297
+        ]
+      },
+      "properties": {
+        "id": "N-R119",
+        "station_m": 2500.0,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67389396692565,
+          23.36275559558195
+        ]
+      },
+      "properties": {
+        "id": "N-R120",
+        "station_m": 2543.651144,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67389017161099,
+          23.362698669376456
+        ]
+      },
+      "properties": {
+        "id": "N-R121",
+        "station_m": 2550.0,
+        "leg_id": "N-L07",
+        "road": "民权路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.673885,
+          23.3626211
+        ]
+      },
+      "properties": {
+        "id": "N-R122",
+        "station_m": 2558.651144,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67402846852897,
+          23.362600073913033
+        ]
+      },
+      "properties": {
+        "id": "N-R123",
+        "station_m": 2573.651144,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67427201617072,
+          23.36252242153212
+        ]
+      },
+      "properties": {
+        "id": "N-R124",
+        "station_m": 2600.0,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67473213473293,
+          23.36237057868226
+        ]
+      },
+      "properties": {
+        "id": "N-R125",
+        "station_m": 2650.0,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6751712154704,
+          23.362172475784828
+        ]
+      },
+      "properties": {
+        "id": "N-R126",
+        "station_m": 2700.0,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67524157577876,
+          23.362140730869232
+        ]
+      },
+      "properties": {
+        "id": "N-R127",
+        "station_m": 2708.012229,
+        "leg_id": "N-L08",
+        "road": "瑞平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6753733,
+          23.3620813
+        ]
+      },
+      "properties": {
+        "id": "N-R128",
+        "station_m": 2723.012229,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67537086716396,
+          23.361946571218017
+        ]
+      },
+      "properties": {
+        "id": "N-R129",
+        "station_m": 2738.012229,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67536993283603,
+          23.361894828781985
+        ]
+      },
+      "properties": {
+        "id": "N-R130",
+        "station_m": 2743.772962,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67536892287853,
+          23.36183889803231
+        ]
+      },
+      "properties": {
+        "id": "N-R131",
+        "station_m": 2750.0,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6753675,
+          23.3617601
+        ]
+      },
+      "properties": {
+        "id": "N-R132",
+        "station_m": 2758.772962,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67536504521715,
+          23.36162537155626
+        ]
+      },
+      "properties": {
+        "id": "N-R133",
+        "station_m": 2773.772962,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67536075310497,
+          23.361389803022018
+        ]
+      },
+      "properties": {
+        "id": "N-R134",
+        "station_m": 2800.0,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67535615478285,
+          23.36113742844374
+        ]
+      },
+      "properties": {
+        "id": "N-R135",
+        "station_m": 2828.09814,
+        "leg_id": "N-L09",
+        "road": "中山一横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6753537,
+          23.3610027
+        ]
+      },
+      "properties": {
+        "id": "N-R136",
+        "station_m": 2843.09814,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67528650586416,
+          23.360996497464384
+        ]
+      },
+      "properties": {
+        "id": "N-R137",
+        "station_m": 2850.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67520766515759,
+          23.3609892198607
+        ]
+      },
+      "properties": {
+        "id": "N-R138",
+        "station_m": 2858.09814,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6747997230561,
+          23.360951563666717
+        ]
+      },
+      "properties": {
+        "id": "N-R139",
+        "station_m": 2900.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67431294024802,
+          23.36090662986905
+        ]
+      },
+      "properties": {
+        "id": "N-R140",
+        "station_m": 2950.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67400473484241,
+          23.360878180139302
+        ]
+      },
+      "properties": {
+        "id": "N-R141",
+        "station_m": 2981.657384,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6738587,
+          23.3608647
+        ]
+      },
+      "properties": {
+        "id": "N-R142",
+        "station_m": 2996.657384,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67382608926776,
+          23.36086240220267
+        ]
+      },
+      "properties": {
+        "id": "N-R143",
+        "station_m": 3000.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67371235923468,
+          23.360854388627118
+        ]
+      },
+      "properties": {
+        "id": "N-R144",
+        "station_m": 3011.657384,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67333828531804,
+          23.36082804769984
+        ]
+      },
+      "properties": {
+        "id": "N-R145",
+        "station_m": 3050.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67285047715676,
+          23.3607937436031
+        ]
+      },
+      "properties": {
+        "id": "N-R146",
+        "station_m": 3100.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67257147437444,
+          23.360795759014326
+        ]
+      },
+      "properties": {
+        "id": "N-R147",
+        "station_m": 3128.617169,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67249793482154,
+          23.360802066339275
+        ]
+      },
+      "properties": {
+        "id": "N-R148",
+        "station_m": 3136.165632,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67236315596162,
+          23.360813626024267
+        ]
+      },
+      "properties": {
+        "id": "N-R149",
+        "station_m": 3150.0,
+        "leg_id": "N-L10",
+        "road": "中山中路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6723518,
+          23.3608146
+        ]
+      },
+      "properties": {
+        "id": "N-R150",
+        "station_m": 3151.165632,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67234227809652,
+          23.360834813163525
+        ]
+      },
+      "properties": {
+        "id": "N-R151",
+        "station_m": 3153.617169,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67232460001249,
+          23.360872340324377
+        ]
+      },
+      "properties": {
+        "id": "N-R152",
+        "station_m": 3158.16862,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67227685923459,
+          23.360929025753553
+        ]
+      },
+      "properties": {
+        "id": "N-R153",
+        "station_m": 3166.165632,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67226172227568,
+          23.3609399029311
+        ]
+      },
+      "properties": {
+        "id": "N-R154",
+        "station_m": 3168.130151,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6722229,
+          23.3609678
+        ]
+      },
+      "properties": {
+        "id": "N-R155",
+        "station_m": 3173.16862,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67217318142721,
+          23.36098546677559
+        ]
+      },
+      "properties": {
+        "id": "N-R156",
+        "station_m": 3178.617169,
+        "leg_id": "N-L11",
+        "road": "金凤坛机动车环",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.672132,
+          23.3610001
+        ]
+      },
+      "properties": {
+        "id": "N-R157",
+        "station_m": 3183.130151,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67214940517489,
+          23.361042446790517
+        ]
+      },
+      "properties": {
+        "id": "N-R158",
+        "station_m": 3188.16862,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67218381685615,
+          23.361126170411023
+        ]
+      },
+      "properties": {
+        "id": "N-R159",
+        "station_m": 3198.130151,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67219027616926,
+          23.36114188591982
+        ]
+      },
+      "properties": {
+        "id": "N-R160",
+        "station_m": 3200.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67234070677327,
+          23.36150802141009
+        ]
+      },
+      "properties": {
+        "id": "N-R161",
+        "station_m": 3243.561172,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67236293928516,
+          23.361562141300414
+        ]
+      },
+      "properties": {
+        "id": "N-R162",
+        "station_m": 3250.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6723925,
+          23.3616341
+        ]
+      },
+      "properties": {
+        "id": "N-R163",
+        "station_m": 3258.561172,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67244430705075,
+          23.361760173805582
+        ]
+      },
+      "properties": {
+        "id": "N-R164",
+        "station_m": 3273.561172,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67253425335542,
+          23.361982847264187
+        ]
+      },
+      "properties": {
+        "id": "N-R165",
+        "station_m": 3300.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67269621421275,
+          23.362406678698132
+        ]
+      },
+      "properties": {
+        "id": "N-R166",
+        "station_m": 3350.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67273627614426,
+          23.362511515793727
+        ]
+      },
+      "properties": {
+        "id": "N-R167",
+        "station_m": 3362.367782,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6727782,
+          23.3626399
+        ]
+      },
+      "properties": {
+        "id": "N-R168",
+        "station_m": 3377.367782,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67278690477487,
+          23.36277441008407
+        ]
+      },
+      "properties": {
+        "id": "N-R169",
+        "station_m": 3392.367782,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67279134907253,
+          23.36284284994711
+        ]
+      },
+      "properties": {
+        "id": "N-R170",
+        "station_m": 3400.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67281757435579,
+          23.363291247065664
+        ]
+      },
+      "properties": {
+        "id": "N-R171",
+        "station_m": 3450.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67280155779937,
+          23.36374016394377
+        ]
+      },
+      "properties": {
+        "id": "N-R172",
+        "station_m": 3500.0,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67278312661624,
+          23.363949476994453
+        ]
+      },
+      "properties": {
+        "id": "N-R173",
+        "station_m": 3523.410089,
+        "leg_id": "N-L12",
+        "road": "民族路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6727626,
+          23.3640829
+        ]
+      },
+      "properties": {
+        "id": "N-R174",
+        "station_m": 3538.410089,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67265406780724,
+          23.36405271078692
+        ]
+      },
+      "properties": {
+        "id": "N-R175",
+        "station_m": 3550.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67262213447862,
+          23.36404382824214
+        ]
+      },
+      "properties": {
+        "id": "N-R176",
+        "station_m": 3553.410089,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67221955389603,
+          23.363852396922958
+        ]
+      },
+      "properties": {
+        "id": "N-R177",
+        "station_m": 3600.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67179929487592,
+          23.36362244585914
+        ]
+      },
+      "properties": {
+        "id": "N-R178",
+        "station_m": 3650.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67137903585582,
+          23.36339249479532
+        ]
+      },
+      "properties": {
+        "id": "N-R179",
+        "station_m": 3700.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67095877683572,
+          23.363162543731505
+        ]
+      },
+      "properties": {
+        "id": "N-R180",
+        "station_m": 3750.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67053851781561,
+          23.362932592667686
+        ]
+      },
+      "properties": {
+        "id": "N-R181",
+        "station_m": 3800.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67024407770603,
+          23.362771485319147
+        ]
+      },
+      "properties": {
+        "id": "N-R182",
+        "station_m": 3835.03079,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67011825879551,
+          23.362702641603867
+        ]
+      },
+      "properties": {
+        "id": "N-R183",
+        "station_m": 3850.0,
+        "leg_id": "N-L13",
+        "road": "韩堤路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.670118,
+          23.3627025
+        ]
+      },
+      "properties": {
+        "id": "N-R184",
+        "station_m": 3850.03079,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67013347375703,
+          23.362650996522454
+        ]
+      },
+      "properties": {
+        "id": "N-R185",
+        "station_m": 3855.978233,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67015702624298,
+          23.362572603477545
+        ]
+      },
+      "properties": {
+        "id": "N-R186",
+        "station_m": 3865.03079,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6701725,
+          23.3625211
+        ]
+      },
+      "properties": {
+        "id": "N-R187",
+        "station_m": 3870.978233,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67017920085569,
+          23.362386493211034
+        ]
+      },
+      "properties": {
+        "id": "N-R188",
+        "station_m": 3885.978233,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018502855127,
+          23.362260655168374
+        ]
+      },
+      "properties": {
+        "id": "N-R189",
+        "station_m": 3900.0,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6701855883081,
+          23.362077446761308
+        ]
+      },
+      "properties": {
+        "id": "N-R190",
+        "station_m": 3920.394747,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.670186,
+          23.3619427
+        ]
+      },
+      "properties": {
+        "id": "N-R191",
+        "station_m": 3935.394747,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018638849625,
+          23.361811499265496
+        ]
+      },
+      "properties": {
+        "id": "N-R192",
+        "station_m": 3950.0,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018639899644,
+          23.361807953205982
+        ]
+      },
+      "properties": {
+        "id": "N-R193",
+        "station_m": 3950.394747,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018700100357,
+          23.361604646794017
+        ]
+      },
+      "properties": {
+        "id": "N-R194",
+        "station_m": 3973.026797,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6701874,
+          23.3614699
+        ]
+      },
+      "properties": {
+        "id": "N-R195",
+        "station_m": 3988.026797,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018771769818,
+          23.361362343282412
+        ]
+      },
+      "properties": {
+        "id": "N-R196",
+        "station_m": 4000.0,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018779801151,
+          23.361335153202187
+        ]
+      },
+      "properties": {
+        "id": "N-R197",
+        "station_m": 4003.026797,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67018904440322,
+          23.360913187289707
+        ]
+      },
+      "properties": {
+        "id": "N-R198",
+        "station_m": 4050.0,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67019035856424,
+          23.36078021884424
+        ]
+      },
+      "properties": {
+        "id": "N-R199",
+        "station_m": 4064.805451,
+        "leg_id": "N-L14",
+        "road": "福平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6702006,
+          23.3606458
+        ]
+      },
+      "properties": {
+        "id": "N-R200",
+        "station_m": 4079.805451,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67010002653153,
+          23.360632297459482
+        ]
+      },
+      "properties": {
+        "id": "N-R201",
+        "station_m": 4090.193374,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67005537346847,
+          23.360626302540517
+        ]
+      },
+      "properties": {
+        "id": "N-R202",
+        "station_m": 4094.805451,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6700050810462,
+          23.36061955050661
+        ]
+      },
+      "properties": {
+        "id": "N-R203",
+        "station_m": 4100.0,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6699548,
+          23.3606128
+        ]
+      },
+      "properties": {
+        "id": "N-R204",
+        "station_m": 4105.193374,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66989341469076,
+          23.360611236606733
+        ]
+      },
+      "properties": {
+        "id": "N-R205",
+        "station_m": 4111.469362,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66980808530924,
+          23.360609063393266
+        ]
+      },
+      "properties": {
+        "id": "N-R206",
+        "station_m": 4120.193374,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6697467,
+          23.3606075
+        ]
+      },
+      "properties": {
+        "id": "N-R207",
+        "station_m": 4126.469362,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66959998539224,
+          23.36060376058997
+        ]
+      },
+      "properties": {
+        "id": "N-R208",
+        "station_m": 4141.469362,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66951654744501,
+          23.360601633953085
+        ]
+      },
+      "properties": {
+        "id": "N-R209",
+        "station_m": 4150.0,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66950891460776,
+          23.36060143941003
+        ]
+      },
+      "properties": {
+        "id": "N-R210",
+        "station_m": 4150.780376,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66945221594555,
+          23.36059999429458
+        ]
+      },
+      "properties": {
+        "id": "N-R211",
+        "station_m": 4156.577208,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6693622,
+          23.3605977
+        ]
+      },
+      "properties": {
+        "id": "N-R212",
+        "station_m": 4165.780376,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6693055,
+          23.3605963
+        ]
+      },
+      "properties": {
+        "id": "N-R213",
+        "station_m": 4171.577208,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66921548105587,
+          23.360594107158764
+        ]
+      },
+      "properties": {
+        "id": "N-R214",
+        "station_m": 4180.780376,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66915878050494,
+          23.36059272594609
+        ]
+      },
+      "properties": {
+        "id": "N-R215",
+        "station_m": 4186.577208,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66913201949505,
+          23.36059207405391
+        ]
+      },
+      "properties": {
+        "id": "N-R216",
+        "station_m": 4189.313144,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66902748815399,
+          23.360589527693943
+        ]
+      },
+      "properties": {
+        "id": "N-R217",
+        "station_m": 4200.0,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6689853,
+          23.3605885
+        ]
+      },
+      "properties": {
+        "id": "N-R218",
+        "station_m": 4204.313144,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66883858073598,
+          23.360584917890876
+        ]
+      },
+      "properties": {
+        "id": "N-R219",
+        "station_m": 4219.313144,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66883301926403,
+          23.36058478210912
+        ]
+      },
+      "properties": {
+        "id": "N-R220",
+        "station_m": 4219.881727,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6686863,
+          23.3605812
+        ]
+      },
+      "properties": {
+        "id": "N-R221",
+        "station_m": 4234.881727,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66853957999437,
+          23.360577643652626
+        ]
+      },
+      "properties": {
+        "id": "N-R222",
+        "station_m": 4249.881727,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66853842312669,
+          23.3605776156113
+        ]
+      },
+      "properties": {
+        "id": "N-R223",
+        "station_m": 4250.0,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66851677390517,
+          23.36057709085565
+        ]
+      },
+      "properties": {
+        "id": "N-R224",
+        "station_m": 4252.21332,
+        "leg_id": "N-L15",
+        "road": "镇平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683846,
+          23.3606338
+        ]
+      },
+      "properties": {
+        "id": "N-R225",
+        "station_m": 4267.21332,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66838095383049,
+          23.36049909429348
+        ]
+      },
+      "properties": {
+        "id": "N-R226",
+        "station_m": 4282.21332,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683774461695,
+          23.36036950570652
+        ]
+      },
+      "properties": {
+        "id": "N-R227",
+        "station_m": 4296.643509,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66837663028049,
+          23.360339363140415
+        ]
+      },
+      "properties": {
+        "id": "N-R228",
+        "station_m": 4300.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683738,
+          23.3602348
+        ]
+      },
+      "properties": {
+        "id": "N-R229",
+        "station_m": 4311.643509,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66837013895962,
+          23.360100094634255
+        ]
+      },
+      "properties": {
+        "id": "N-R230",
+        "station_m": 4326.643509,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66836443835584,
+          23.359890344990074
+        ]
+      },
+      "properties": {
+        "id": "N-R231",
+        "station_m": 4350.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66835996104038,
+          23.359725605365746
+        ]
+      },
+      "properties": {
+        "id": "N-R232",
+        "station_m": 4368.344439,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683563,
+          23.3595909
+        ]
+      },
+      "properties": {
+        "id": "N-R233",
+        "station_m": 4383.344439,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66836548909932,
+          23.359456417057924
+        ]
+      },
+      "properties": {
+        "id": "N-R234",
+        "station_m": 4398.344439,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66836650330694,
+          23.359441574076985
+        ]
+      },
+      "properties": {
+        "id": "N-R235",
+        "station_m": 4400.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66839561090069,
+          23.359015582942078
+        ]
+      },
+      "properties": {
+        "id": "N-R236",
+        "station_m": 4447.514331,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66839713363798,
+          23.3589932976034
+        ]
+      },
+      "properties": {
+        "id": "N-R237",
+        "station_m": 4450.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6684048,
+          23.3588811
+        ]
+      },
+      "properties": {
+        "id": "N-R238",
+        "station_m": 4462.514331,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66840475703788,
+          23.35888084640935
+        ]
+      },
+      "properties": {
+        "id": "N-R239",
+        "station_m": 4462.5429,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66838224296212,
+          23.35874795359065
+        ]
+      },
+      "properties": {
+        "id": "N-R240",
+        "station_m": 4477.514331,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683822,
+          23.3587477
+        ]
+      },
+      "properties": {
+        "id": "N-R241",
+        "station_m": 4477.5429,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66838725653027,
+          23.3586130327011
+        ]
+      },
+      "properties": {
+        "id": "N-R242",
+        "station_m": 4492.5429,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66838977033373,
+          23.35854608420013
+        ]
+      },
+      "properties": {
+        "id": "N-R243",
+        "station_m": 4500.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66839074346973,
+          23.3585201672989
+        ]
+      },
+      "properties": {
+        "id": "N-R244",
+        "station_m": 4502.88677,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6683958,
+          23.3583855
+        ]
+      },
+      "properties": {
+        "id": "N-R245",
+        "station_m": 4517.88677,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66840084881927,
+          23.35825083245504
+        ]
+      },
+      "properties": {
+        "id": "N-R246",
+        "station_m": 4532.88677,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66840635118072,
+          23.35810406754496
+        ]
+      },
+      "properties": {
+        "id": "N-R247",
+        "station_m": 4549.23424,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6684066089263,
+          23.35809719267701
+        ]
+      },
+      "properties": {
+        "id": "N-R248",
+        "station_m": 4550.0,
+        "leg_id": "N-L16",
+        "road": "同平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6684114,
+          23.3579694
+        ]
+      },
+      "properties": {
+        "id": "N-R249",
+        "station_m": 4564.23424,
+        "leg_id": "N-L17",
+        "road": "升平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66855817106735,
+          23.357969529828456
+        ]
+      },
+      "properties": {
+        "id": "N-R250",
+        "station_m": 4579.23424,
+        "leg_id": "N-L17",
+        "road": "升平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66876135858466,
+          23.35796970956089
+        ]
+      },
+      "properties": {
+        "id": "N-R251",
+        "station_m": 4600.0,
+        "leg_id": "N-L17",
+        "road": "升平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66916902893266,
+          23.357970070171547
+        ]
+      },
+      "properties": {
+        "id": "N-R252",
+        "station_m": 4641.663901,
+        "leg_id": "N-L17",
+        "road": "升平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66925059547584,
+          23.357970142322404
+        ]
+      },
+      "properties": {
+        "id": "N-R253",
+        "station_m": 4650.0,
+        "leg_id": "N-L17",
+        "road": "升平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6693158,
+          23.3579702
+        ]
+      },
+      "properties": {
+        "id": "N-R254",
+        "station_m": 4656.663901,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66926508508097,
+          23.35784788204926
+        ]
+      },
+      "properties": {
+        "id": "N-R255",
+        "station_m": 4671.663901,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66926695502713,
+          23.357827665461567
+        ]
+      },
+      "properties": {
+        "id": "N-R256",
+        "station_m": 4673.922501,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66932308513556,
+          23.3577293275435
+        ]
+      },
+      "properties": {
+        "id": "N-R257",
+        "station_m": 4686.6238,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66942996549055,
+          23.357685357191084
+        ]
+      },
+      "properties": {
+        "id": "N-R258",
+        "station_m": 4698.922501,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66943631972553,
+          23.35768464093271
+        ]
+      },
+      "properties": {
+        "id": "N-R259",
+        "station_m": 4699.57678,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66944042995883,
+          23.35768417762139
+        ]
+      },
+      "properties": {
+        "id": "N-R260",
+        "station_m": 4700.0,
+        "leg_id": "N-L18",
+        "road": "小公园亭外围OSM道路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6694562,
+          23.3576824
+        ]
+      },
+      "properties": {
+        "id": "N-R261",
+        "station_m": 4701.6238,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66941320341877,
+          23.357553564365915
+        ]
+      },
+      "properties": {
+        "id": "N-R262",
+        "station_m": 4716.6238,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6693889979093,
+          23.357492012802624
+        ]
+      },
+      "properties": {
+        "id": "N-R263",
+        "station_m": 4723.922501,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66938636371049,
+          23.357486655917697
+        ]
+      },
+      "properties": {
+        "id": "N-R264",
+        "station_m": 4724.57678,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66926312082832,
+          23.35729534875284
+        ]
+      },
+      "properties": {
+        "id": "N-R265",
+        "station_m": 4749.57678,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66926038463662,
+          23.357292495029593
+        ]
+      },
+      "properties": {
+        "id": "N-R266",
+        "station_m": 4750.0,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66890358512318,
+          23.356987297853376
+        ]
+      },
+      "properties": {
+        "id": "N-R267",
+        "station_m": 4800.0,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66888846036159,
+          23.35697595322392
+        ]
+      },
+      "properties": {
+        "id": "N-R268",
+        "station_m": 4801.996047,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6687748,
+          23.3568907
+        ]
+      },
+      "properties": {
+        "id": "N-R269",
+        "station_m": 4816.996047,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6686424013853,
+          23.356832545940684
+        ]
+      },
+      "properties": {
+        "id": "N-R270",
+        "station_m": 4831.996047,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66848348815621,
+          23.356762745743968
+        ]
+      },
+      "properties": {
+        "id": "N-R271",
+        "station_m": 4850.0,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6684315986147,
+          23.356739954059318
+        ]
+      },
+      "properties": {
+        "id": "N-R272",
+        "station_m": 4855.878786,
+        "leg_id": "N-L19",
+        "road": "安平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6682992,
+          23.3566818
+        ]
+      },
+      "properties": {
+        "id": "N-R273",
+        "station_m": 4870.878786,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66837901403876,
+          23.356584312852654
+        ]
+      },
+      "properties": {
+        "id": "N-R274",
+        "station_m": 4884.454763,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66838738596124,
+          23.356574087147347
+        ]
+      },
+      "properties": {
+        "id": "N-R275",
+        "station_m": 4885.878786,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6684672,
+          23.3564766
+        ]
+      },
+      "properties": {
+        "id": "N-R276",
+        "station_m": 4899.454763,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66847097455573,
+          23.356473138592587
+        ]
+      },
+      "properties": {
+        "id": "N-R277",
+        "station_m": 4900.0,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66857104169841,
+          23.356381373316566
+        ]
+      },
+      "properties": {
+        "id": "N-R278",
+        "station_m": 4914.454763,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66858284714958,
+          23.356370547280605
+        ]
+      },
+      "properties": {
+        "id": "N-R279",
+        "station_m": 4916.160068,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6686897,
+          23.3562787
+        ]
+      },
+      "properties": {
+        "id": "N-R280",
+        "station_m": 4931.160068,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66876293582509,
+          23.35623404675013
+        ]
+      },
+      "properties": {
+        "id": "N-R281",
+        "station_m": 4940.145017,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66881196417492,
+          23.35620415324987
+        ]
+      },
+      "properties": {
+        "id": "N-R282",
+        "station_m": 4946.160068,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66884326324944,
+          23.35618506961978
+        ]
+      },
+      "properties": {
+        "id": "N-R283",
+        "station_m": 4950.0,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6688852,
+          23.3561595
+        ]
+      },
+      "properties": {
+        "id": "N-R284",
+        "station_m": 4955.145017,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66901884793057,
+          23.35610380666513
+        ]
+      },
+      "properties": {
+        "id": "N-R285",
+        "station_m": 4970.145017,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66910180404801,
+          23.356075774574467
+        ]
+      },
+      "properties": {
+        "id": "N-R286",
+        "station_m": 4979.195756,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6692419,
+          23.3560356
+        ]
+      },
+      "properties": {
+        "id": "N-R287",
+        "station_m": 4994.195756,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66929862141693,
+          23.356032982398222
+        ]
+      },
+      "properties": {
+        "id": "N-R288",
+        "station_m": 5000.0,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66938848605908,
+          23.356028835290136
+        ]
+      },
+      "properties": {
+        "id": "N-R289",
+        "station_m": 5009.195756,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6697873250275,
+          23.35603313339607
+        ]
+      },
+      "properties": {
+        "id": "N-R290",
+        "station_m": 5050.0,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66984090860967,
+          23.356031266688554
+        ]
+      },
+      "properties": {
+        "id": "N-R291",
+        "station_m": 5055.482762,
+        "leg_id": "N-L20",
+        "road": "居平路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6699875,
+          23.3560246
+        ]
+      },
+      "properties": {
+        "id": "N-R292",
+        "station_m": 5070.482762,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66989283177347,
+          23.35592162912635
+        ]
+      },
+      "properties": {
+        "id": "N-R293",
+        "station_m": 5085.482762,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66985107364559,
+          23.355798326908936
+        ]
+      },
+      "properties": {
+        "id": "N-R294",
+        "station_m": 5100.0,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66976224906004,
+          23.35535981056355
+        ]
+      },
+      "properties": {
+        "id": "N-R295",
+        "station_m": 5150.0,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66966358768013,
+          23.35512519504314
+        ]
+      },
+      "properties": {
+        "id": "N-R296",
+        "station_m": 5177.996124,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6696107,
+          23.3549995
+        ]
+      },
+      "properties": {
+        "id": "N-R297",
+        "station_m": 5192.996124,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66961377981288,
+          23.354936646676
+        ]
+      },
+      "properties": {
+        "id": "N-R298",
+        "station_m": 5200.0,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66961728313413,
+          23.354864888316172
+        ]
+      },
+      "properties": {
+        "id": "N-R299",
+        "station_m": 5207.996124,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66962785388462,
+          23.354647513202575
+        ]
+      },
+      "properties": {
+        "id": "N-R300",
+        "station_m": 5232.218315,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6696344,
+          23.3545129
+        ]
+      },
+      "properties": {
+        "id": "N-R301",
+        "station_m": 5247.218315,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66963561822023,
+          23.35448793673981
+        ]
+      },
+      "properties": {
+        "id": "N-R302",
+        "station_m": 5250.0,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66964096914904,
+          23.354378287740595
+        ]
+      },
+      "properties": {
+        "id": "N-R303",
+        "station_m": 5262.218315,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66965751538369,
+          23.354039229208457
+        ]
+      },
+      "properties": {
+        "id": "N-R304",
+        "station_m": 5300.0,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66966196674724,
+          23.35394801372487
+        ]
+      },
+      "properties": {
+        "id": "N-R305",
+        "station_m": 5310.164247,
+        "leg_id": "N-L21",
+        "road": "外马路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6696685,
+          23.3538134
+        ]
+      },
+      "properties": {
+        "id": "N-R306",
+        "station_m": 5325.164247,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66981506360266,
+          23.353820563185412
+        ]
+      },
+      "properties": {
+        "id": "N-R307",
+        "station_m": 5340.164247,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.66991116715859,
+          23.353825271726908
+        ]
+      },
+      "properties": {
+        "id": "N-R308",
+        "station_m": 5350.0,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67039970720889,
+          23.353849239940796
+        ]
+      },
+      "properties": {
+        "id": "N-R309",
+        "station_m": 5400.0,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67088825206115,
+          23.353873125421345
+        ]
+      },
+      "properties": {
+        "id": "N-R310",
+        "station_m": 5450.0,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67137679609367,
+          23.35389702518002
+        ]
+      },
+      "properties": {
+        "id": "N-R311",
+        "station_m": 5500.0,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6715456385549,
+          23.35390529978208
+        ]
+      },
+      "properties": {
+        "id": "N-R312",
+        "station_m": 5517.280256,
+        "leg_id": "N-L22",
+        "road": "招商横路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6716922,
+          23.3539125
+        ]
+      },
+      "properties": {
+        "id": "N-R313",
+        "station_m": 5532.280256,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67170237607856,
+          23.35377807696607
+        ]
+      },
+      "properties": {
+        "id": "N-R314",
+        "station_m": 5547.280256,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67170422116713,
+          23.353753703883402
+        ]
+      },
+      "properties": {
+        "id": "N-R315",
+        "station_m": 5550.0,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67173814142902,
+          23.353305627103634
+        ]
+      },
+      "properties": {
+        "id": "N-R316",
+        "station_m": 5600.0,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6717719962959,
+          23.35285754615891
+        ]
+      },
+      "properties": {
+        "id": "N-R317",
+        "station_m": 5650.0,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67179895331164,
+          23.352500624902586
+        ]
+      },
+      "properties": {
+        "id": "N-R318",
+        "station_m": 5689.827693,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67180583834613,
+          23.352409464397905
+        ]
+      },
+      "properties": {
+        "id": "N-R319",
+        "station_m": 5700.0,
+        "leg_id": "N-L23",
+        "road": "招商路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6718091,
+          23.3523662
+        ]
+      },
+      "properties": {
+        "id": "N-R320",
+        "station_m": 5704.827693,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.671952203482,
+          23.35239613495476
+        ]
+      },
+      "properties": {
+        "id": "N-R321",
+        "station_m": 5719.827693,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67224005429475,
+          23.352456348731092
+        ]
+      },
+      "properties": {
+        "id": "N-R322",
+        "station_m": 5750.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67271706590138,
+          23.35255613191362
+        ]
+      },
+      "properties": {
+        "id": "N-R323",
+        "station_m": 5800.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67319407750801,
+          23.35265591509615
+        ]
+      },
+      "properties": {
+        "id": "N-R324",
+        "station_m": 5850.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67367181084867,
+          23.35275263634642
+        ]
+      },
+      "properties": {
+        "id": "N-R325",
+        "station_m": 5900.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67415108016074,
+          23.352842841289682
+        ]
+      },
+      "properties": {
+        "id": "N-R326",
+        "station_m": 5950.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67463034947282,
+          23.352933046232945
+        ]
+      },
+      "properties": {
+        "id": "N-R327",
+        "station_m": 6000.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67510961878489,
+          23.353023251176204
+        ]
+      },
+      "properties": {
+        "id": "N-R328",
+        "station_m": 6050.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67558888809697,
+          23.353113456119466
+        ]
+      },
+      "properties": {
+        "id": "N-R329",
+        "station_m": 6100.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67580131920639,
+          23.353153438517023
+        ]
+      },
+      "properties": {
+        "id": "N-R330",
+        "station_m": 6122.161977,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6759451,
+          23.3531805
+        ]
+      },
+      "properties": {
+        "id": "N-R331",
+        "station_m": 6137.161977,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67601363658942,
+          23.353192397770968
+        ]
+      },
+      "properties": {
+        "id": "N-R332",
+        "station_m": 6144.290531,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67606852956388,
+          23.353201927046403
+        ]
+      },
+      "properties": {
+        "id": "N-R333",
+        "station_m": 6150.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67608931562091,
+          23.35320553545102
+        ]
+      },
+      "properties": {
+        "id": "N-R334",
+        "station_m": 6152.161977,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67611777133168,
+          23.35320936933637
+        ]
+      },
+      "properties": {
+        "id": "N-R335",
+        "station_m": 6155.102163,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6761584,
+          23.3532143
+        ]
+      },
+      "properties": {
+        "id": "N-R336",
+        "station_m": 6159.290531,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6762631,
+          23.3532282
+        ]
+      },
+      "properties": {
+        "id": "N-R337",
+        "station_m": 6170.102163,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6763034687729,
+          23.353234684943438
+        ]
+      },
+      "properties": {
+        "id": "N-R338",
+        "station_m": 6174.290531,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67640367072558,
+          23.35324885913351
+        ]
+      },
+      "properties": {
+        "id": "N-R339",
+        "station_m": 6184.655332,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67640801479494,
+          23.35324931313962
+        ]
+      },
+      "properties": {
+        "id": "N-R340",
+        "station_m": 6185.102163,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6765495,
+          23.3532641
+        ]
+      },
+      "properties": {
+        "id": "N-R341",
+        "station_m": 6199.655332,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67655282949484,
+          23.35326459280878
+        ]
+      },
+      "properties": {
+        "id": "N-R342",
+        "station_m": 6200.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67669440008551,
+          23.353285547107728
+        ]
+      },
+      "properties": {
+        "id": "N-R343",
+        "station_m": 6214.655332,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67703582977988,
+          23.353336083167875
+        ]
+      },
+      "properties": {
+        "id": "N-R344",
+        "station_m": 6250.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67739683869455,
+          23.353388238178884
+        ]
+      },
+      "properties": {
+        "id": "N-R345",
+        "station_m": 6287.350677,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.677519504497,
+          23.35340338517068
+        ]
+      },
+      "properties": {
+        "id": "N-R346",
+        "station_m": 6300.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6775423,
+          23.3534062
+        ]
+      },
+      "properties": {
+        "id": "N-R347",
+        "station_m": 6302.350677,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67768828601052,
+          23.353420118843577
+        ]
+      },
+      "properties": {
+        "id": "N-R348",
+        "station_m": 6317.350677,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67800597481667,
+          23.353451001999925
+        ]
+      },
+      "properties": {
+        "id": "N-R349",
+        "station_m": 6350.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67849242481662,
+          23.35349887734183
+        ]
+      },
+      "properties": {
+        "id": "N-R350",
+        "station_m": 6400.0,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67868415370397,
+          23.353517746878346
+        ]
+      },
+      "properties": {
+        "id": "N-R351",
+        "station_m": 6419.706947,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.67878144370395,
+          23.353527321946725
+        ]
+      },
+      "properties": {
+        "id": "N-R352",
+        "station_m": 6429.706947,
+        "leg_id": "N-L24",
+        "road": "海滨路",
+        "position_kind": "route_reference_sample_not_camera",
+        "capture_status": "pending_authorized_reference_review"
+      }
+    }
+  ]
+}

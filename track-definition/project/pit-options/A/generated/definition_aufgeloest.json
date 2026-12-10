@@ -1,0 +1,339 @@
+{
+  "name": "Shantou Pit Option A",
+  "beschreibung": "Main straight body uses the actual mapped southern3-lane centreline;140m lateral blends at the two ends preserve existing canonical corner geometry.8m pit lane uses the northern side,8m generated garages extend farther cityward. Gate-front longitudinal station retained; start centre shifts laterally and needs explicit review. Unadopted footprint analysis only.",
+  "mittellinie": {
+    "art": "csv",
+    "abtastung_m": 1.0,
+    "glaettung_m": 0.0,
+    "approximation_m": 0.0,
+    "hoehen_glaettung_m": 0.0,
+    "schliessen": "verteilen",
+    "max_schliessfehler_m": 50.0,
+    "uebergaenge": {
+      "aktiv": false,
+      "laenge_m": null,
+      "a_faktor": 0.5,
+      "min_laenge_m": 20.0,
+      "max_laenge_m": 150.0,
+      "max_anteil": 0.4
+    },
+    "umkehren": false,
+    "csv_achsen": "y_oben_rechtshaendig",
+    "datei": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\A\\candidate_centerline.csv"
+  },
+  "fahrbahn": {
+    "breite": 10.0,
+    "breite_links": null,
+    "breite_rechts": null,
+    "abschnitte": [],
+    "uebergang_m": 20.0,
+    "querneigung_grad": 0.0,
+    "randlinie_breite": 0.2
+  },
+  "randstein": {
+    "breite": 0.5,
+    "kruemmung_schwelle": 0.0025,
+    "vorlauf_m": 10.0,
+    "nachlauf_m": 10.0,
+    "aussen_nachlauf_m": 40.0,
+    "rampe_m": 4.0,
+    "profil_hoehe_m": 0.025,
+    "enden": true,
+    "tief_breite_m": 0.0,
+    "tief_m": 0.05
+  },
+  "gruenstreifen": {
+    "breite": 0.5
+  },
+  "wulst": {
+    "breite_m": 0.6,
+    "abstand_m": 0.1,
+    "stueck_m": 4.0,
+    "luecke_m": 0.0,
+    "rampe_m": 0.4
+  },
+  "seitenraum": {
+    "abschnitte": [],
+    "rand_breite_m": 12.0
+  },
+  "kunstrasen": {
+    "vorlage": "melbourne"
+  },
+  "kiesbett": {
+    "aktiv": false,
+    "kruemmung_schwelle": 0.005,
+    "vorlauf_m": 20.0,
+    "nachlauf_m": 80.0
+  },
+  "barriere": {
+    "abstand": 2.0,
+    "hoehe": 1.2,
+    "dicke": 0.4,
+    "mindestabstand": 2.0,
+    "luecke_m": 2.0
+  },
+  "start_ziel": {
+    "s": 0.0,
+    "punkt": [
+      286.3993510712121,
+      640.3348676019539
+    ],
+    "linienbreite": 0.6
+  },
+  "bremsmarker": {
+    "aktiv": true,
+    "min_abbau_kmh": 50.0,
+    "abstaende_m": [
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "rand_m": 6.0
+  },
+  "startaufstellung": {
+    "anzahl": 20,
+    "abstand_m": 8.0,
+    "abstand_pole_m": 6.0,
+    "pole_seite": "rechts",
+    "seitenversatz_m": null,
+    "fahrzeuglaenge_m": 5.6,
+    "startboxen": true
+  },
+  "boxengasse": {
+    "aktiv": true,
+    "seite": "links",
+    "einfahrt_vor_start_m": 250,
+    "ausfahrt_nach_start_m": 150,
+    "breite": 8.0,
+    "abstand_fahrbahn": 2.0,
+    "anlauf_m": 30.0,
+    "uebergang_m": 70.0,
+    "ausfahrt_spur_m": 100.0,
+    "hinter_box_m": 2.0,
+    "boxen": 11,
+    "box_abstand_m": 13.2,
+    "tempolimit_kmh": 60.0,
+    "mauer_hoehe": 1.0,
+    "mauer_dicke": 0.4,
+    "mauer_abstand_m": 0.6,
+    "spur_versatz_m": 3.0,
+    "spur_halbbreite_m": 2.5,
+    "linien": true,
+    "linie_breite_m": 0.3,
+    "gebaeude": true,
+    "gebaeude_tiefe_m": 8.0,
+    "gebaeude_hoehe_m": 6.0,
+    "gebaeude_wand_m": 0.3,
+    "gebaeude_modell": "generiert"
+  },
+  "sektoren": {
+    "anzahl": 3,
+    "suchbereich_anteil": 0.08
+  },
+  "drs": {
+    "anzahl": 1,
+    "kruemmung_gerade": 0.0014285714285714286,
+    "mindestlaenge_m": 400.0,
+    "erkennung_vor_m": 150.0,
+    "aktivierung_nach_m": 60.0,
+    "ende_vor_m": 0.0,
+    "zonen": []
+  },
+  "x_mode": {
+    "zonen": []
+  },
+  "kameras": {
+    "mitfuehren": true,
+    "gruppen": {}
+  },
+  "kurven": {
+    "kruemmung_schwelle": 0.002,
+    "mindestwinkel_grad": 15.0,
+    "zusammenfassen_m": 25.0,
+    "teilen_ab_grad": null,
+    "glaettung_m": 20.0
+  },
+  "ideallinie": {
+    "schritt_m": 3.0,
+    "sicherheitsabstand_m": 1.5,
+    "kruemmung_glaettung_m": 4.0,
+    "iterationen": 15,
+    "iterationen_toleranz_m": 0.01,
+    "feine_rueckprojektion": true,
+    "kruemmung_max": null,
+    "mindestzeit": true,
+    "mindestzeit_fahrzeug": "f1_25_ki_portimao"
+  },
+  "fahrzeug": {
+    "masse_kg": 800.0,
+    "leistung_kw": 600.0,
+    "cw_a_m2": 1.5,
+    "ca_a_m2": 4.0,
+    "luftdichte": 1.2,
+    "reibwert": 1.5,
+    "traktion_anteil": 0.6,
+    "rollwiderstand": 0.015,
+    "v_max_kmh": 345.0,
+    "modell": "punktmasse",
+    "parametersatz": null,
+    "ggv": {
+      "reibwert_quer": null,
+      "reibwert_bremsen": null,
+      "reibwert_antrieb": null,
+      "ellipse_exponent": 2.0,
+      "verzoegerung_max_ms2": null,
+      "hoeheneinfluss": true,
+      "hoehe_glaettung_m": 10.0
+    }
+  },
+  "geometrie": {
+    "schritt_m": 2.0,
+    "textur_laenge_m": 10.0,
+    "randstein_textur_m": 4.0
+  },
+  "logik": {
+    "trackspace_schritt_m": 9.0,
+    "gate_schritt_m": 15.0,
+    "volume_schritt_m": 30.0
+  },
+  "ausgabe": {
+    "achsen": "y_oben_rechtshaendig",
+    "netz_json_voll": false
+  },
+  "oberflaechen_codes": {
+    "asphalt": {
+      "code": "SDT+",
+      "status": "sehr plausibel",
+      "hinweis": "Hauptfahrbahn im Export; Bahrain 42694, Portimão 60550 Dreiecke"
+    },
+    "randstein": {
+      "code": "RMBL",
+      "status": "sehr plausibel",
+      "hinweis": "Lage am Fahrbahnrand; Bahrain 44400, Portimão 18351 Dreiecke"
+    },
+    "gras": {
+      "code": "GRS+",
+      "status": "sehr plausibel",
+      "hinweis": "Grünflächen im Export; Bahrain 8190, Portimão 27597 Dreiecke"
+    },
+    "kies": {
+      "code": "HDG+",
+      "status": "sehr plausibel",
+      "hinweis": "Auslauf im Export; Bahrain 19071, Portimão 14648 Dreiecke"
+    },
+    "mauer": {
+      "code": "SCON",
+      "status": "vermutet",
+      "hinweis": "Betonbarriere vermutet; Bahrain 2760, Portimão 630 Dreiecke"
+    },
+    "boxengasse": {
+      "code": "SDT+",
+      "status": "sehr plausibel",
+      "hinweis": "Wie Hauptfahrbahn, Lage an Boxenanlage im Portimão-Materialtest"
+    },
+    "linie": {
+      "code": "MKNG",
+      "status": "sehr plausibel",
+      "hinweis": "Schmale Markierungen; Bahrain 33226 Dreiecke auf nur 2358 m²"
+    },
+    "auslauf": {
+      "code": "SDT+",
+      "status": "sehr plausibel",
+      "hinweis": "Asphalt-Auslaufzone (Seitenraum-Abschnitt, 27.10.2026); Code wie Fahrbahn"
+    },
+    "startbox": {
+      "code": "MKNG",
+      "status": "sehr plausibel",
+      "hinweis": "Bodenmarkierungen über dem Asphalt (Startboxen, Boxengassen-Linien; 27.10.2026); nur sichtbar, nicht in der Fahrphysik"
+    },
+    "gebaeude": {
+      "code": "SCON",
+      "status": "vermutet",
+      "hinweis": "Garagengebäude der Boxengasse (27.10.2026); Beton wie die Mauern"
+    },
+    "randstein_anfang": {
+      "code": "RMBL",
+      "status": "sehr plausibel",
+      "hinweis": "Anfangsstück des Randsteins (weiß, abgerundet; Portimão por_rumble_triangle_b_01)"
+    },
+    "randstein_ende": {
+      "code": "RMBL",
+      "status": "sehr plausibel",
+      "hinweis": "Endstück des Randsteins (weiß, abgerundet; Portimão por_rumble_triangle_b_03)"
+    },
+    "randstein_tief": {
+      "code": "RMBO",
+      "status": "sehr plausibel",
+      "hinweis": "Abgesenkter Randstein (off-track rumble): Portimão 1,4–7,3 cm unter dem Asphalt, 20 Spielstrecken (docs/kerbtypen.md)"
+    },
+    "kunstrasen": {
+      "code": "ASTR",
+      "status": "sehr plausibel",
+      "hinweis": "Kunstrasen als Auslauf; 11 Spielstrecken (Melbourne, Texas, Shanghai …), Textur aus dem Spielordner (docs/kerbtypen.md)"
+    },
+    "wulst": {
+      "code": "BUMP",
+      "status": "sehr plausibel",
+      "hinweis": "Wulstrandsteine (Sausage Kerbs, 25.11.2026): erhöhte BUMP-Flächen hinter Randsteinen; Portimão 2360 Dreiecke in 9 Stücken, 0,1–0,3 m hoch (docs/wurstrandsteine.md)"
+    }
+  },
+  "shantou_provenance": {
+    "canonical_source": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+    "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+    "candidate": "N",
+    "reference_polyline_length_m": 6444.706947304261,
+    "source_transform": {
+      "scale": 1.0,
+      "input_axes": "x=east,z=-north,y=up",
+      "input_bbox_centre_xz_m": [
+        -228.45261899999997,
+        -599.483288
+      ],
+      "rotation_deg": 19.448999999999863,
+      "world_offset_xz_m": [
+        133.65035210996479,
+        -39.53796513946713
+      ],
+      "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+    },
+    "coordinates_already_in_world_space": true,
+    "extra_world_offset": [
+      0,
+      0,
+      0
+    ],
+    "automatic_fit_or_rescale": false,
+    "flat_elevation_not_surveyed": true,
+    "local_width_adjustments": [
+      {
+        "station_start_m": 4620.0,
+        "station_end_m": 4730.0,
+        "width_m": 8.0,
+        "basis": "Explicit short Xiaogongyuan entry/perimeter/exit greybox adjustment to preserve landmark alignment, not a surveyed road width"
+      },
+      {
+        "station_start_m": 5030.0,
+        "station_end_m": 5115.0,
+        "width_m": 8.0,
+        "basis": "Explicit constrained Juping-Waima corner greybox adjustment, not a surveyed road width"
+      }
+    ],
+    "rounding_design": "rounding-design.json",
+    "explicit_corner_radii": [
+      {
+        "osm_node_id": 1603408844,
+        "source_station_m": 5070.482762,
+        "requested_radius_m": 5.0,
+        "reason": "Explicit derived corner design; street reference and game verification remain required"
+      },
+      {
+        "osm_node_id": 1603408859,
+        "source_station_m": 4870.878786,
+        "requested_radius_m": 10.0,
+        "reason": "Explicit derived corner design; street reference and game verification remain required"
+      }
+    ]
+  }
+}

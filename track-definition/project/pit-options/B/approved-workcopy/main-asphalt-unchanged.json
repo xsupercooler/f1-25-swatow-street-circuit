@@ -1,0 +1,12 @@
+{
+  "before": {
+    "triangle_count": 6342,
+    "sha256_xyz_triangles": "8902b4e60099e6b6dd5eedbc7ca10f84741bea6bd6bf50ec141cbdd520e4cea0"
+  },
+  "after": {
+    "triangle_count": 6342,
+    "sha256_xyz_triangles": "8902b4e60099e6b6dd5eedbc7ca10f84741bea6bd6bf50ec141cbdd520e4cea0"
+  },
+  "identical": true,
+  "scope": "All asphalt-class main-road triangles; pit asphalt has its own class. Boundary grass and local barrier can change."
+}

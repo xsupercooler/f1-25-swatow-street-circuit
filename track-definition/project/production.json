@@ -1,0 +1,214 @@
+{
+  "schema": "shantou.f125.production/1",
+  "as_of_china": "2026-11-29",
+  "adopted_route": "track.json",
+  "quality": {
+    "intent": "Recognisably Shantou; realistic building shape, facade colour and material character without reproducing every detail",
+    "landmarks": [
+      "People's Square south gate, eastern plaza and western open space",
+      "Shantou Municipal Government building, Yuejin Road 28",
+      "Chaoshan Gymnasium at the Haibin and Boai Road blocks",
+      "People's Square ferry landing and Chaoren Pier, with the user-referenced fisherman's wharf identity under local verification",
+      "Haibin seafront promenade, Shantou Inner Bay, and the Queshi south shore",
+      "Jinfeng roundabout",
+      "Zhongshan Park south approach, Zhongshan Bridge and the main entrance gate on the park side",
+      "Small Park Zhongshan pavilion, renovated adjoining arcades and the former Nansheng Department Store"
+    ],
+    "street_adaptation": "User explicitly authorizes full two-way carriageway combination throughout N, separator removal and local old-town corner-radius/width improvements; preserve start, route identity, blocks and landmarks.",
+    "road_width_defaults_m": {
+      "main_straight": 12,
+      "ordinary": 10,
+      "restricted_short_minimum": 8
+    },
+    "road_width_note": "All two-way carriageways to be combined, central guardrails/flower beds removed and paved continuously. Rebuild physical collision, AI and pit geometry together. New numeric widths are authored design values, not surveyed measurements.",
+    "material_policy": "Reuse original or explicitly reusable PBR materials across buildings. Match the photographed silhouette, floor proportions, openings and arcade rhythm of recognizable buildings. Street-facing masonry, render, tile cladding and paving must have visible real-scale surface detail. Aged elevations should show localized runoff below sills and eaves, dust, damp bases, and small mineral repairs with variation in tone and roughness. Keep the underlying palette for restored arcades and leave clean materials where photographs show a recent or sheltered finish. Exact ornaments and individual tiles may be simplified.",
+    "facade_weathering_palette": "../assets/n-landmark-integration/facade-weathering-r01/manifest.json",
+    "material_review": [
+      "Check main walls in daylight from the nearest driving and replay views. Brick joints, render grain, tile seams and stone finish should remain visible where appropriate. Treat flat-colour walls and uniform dark window grids as placeholders. Fine detail can fade with distance while material changes at building scale remain visible.",
+      "On close road-facing facades, model the larger features that cast real shadows, such as arcade openings, window setbacks, sills and cornices. Make glazing and painted frames respond differently to light through their material roughness.",
+      "Check each authored LOD for the same material character, facade rhythm and major shadows. Revisit the section in the game near its LOD transition to catch a switch to a flat wall or a visible change in material scale.",
+      "Compare visible weathering at wall feet, beneath window sills and at plaster repairs against the relevant photo. Review close-up and driving distances so large runoff marks do not repeat by UV tile or darken every building alike.",
+      "Read back the native albedo, normal and roughness bindings used by finished street-facing wall materials. Compare a driver-view screenshot against recent local references for representative facades. Street-view photographs guide modelling and material selection."
+    ],
+    "landmark_photo_ledger": "../reference/landmark-photos-20261128/index.json",
+    "landmark_visual_requirements": "../reference/landmark-photos-20261128/README.md",
+    "texture_budget_initial_mib": 256,
+    "texture_longest_side_ordinary": 1024,
+    "texture_longest_side_landmark_max": 2048,
+    "road_width_defaults_status": "12/10/8m are historical narrow-greybox values, superseded as the new design target; wide-v1 cross-sections under construction.",
+    "road_geometry_decision": "full-width-adaptation.json",
+    "urban_adaptation_policy": "F125_Shantou/project/urban-adaptation.json",
+    "building_placement": "Local outward relocation and selective hidden back-row reduction permitted; preserve visible Shantou character"
+  },
+  "roadside_massing": {
+    "priority": "User direction of 2026-11-29 requires the completed building pass across the entire lap before the next in-game inspection, followed by consolidated corrections and a whole-lap recheck. Texture production and inspection follow the same whole-lap cadence.",
+    "scope": "Build the visible outlines on both sides of the entire route, including front-row continuity, recognizable landmarks and visible back-row skyline. Include roof edges, parapets, setbacks, rooftop rooms, authored storey proportions and curved corners wherever the evidence supports them. Preserve actual alleys, civic openings, parks, water and shoreline access. Simplify screened back-row volumes.",
+    "inputs": "Use georeferenced footprints, current street imagery and official plans. Look up at roofs and upper floors in Baidu Street View. Cross-check important buildings with separately identified street, aerial and multi-angle photographs. Record capture date where known, visual features observed, and measured, inferred or unresolved roof and storey dimensions. Keep unverified identities unnamed.",
+    "build_order": "Complete the building register and all district batches with shared provisional materials. Check combined authored geometry and build one whole-route candidate. Launch F1 25 for one consolidated full-route geometry review, log findings together, apply a consolidated correction and repeat the full-route review. Produce the whole-route texture pass with authentic PBR, then perform the same review and consolidated correction cycle.",
+    "acceptance": "Each route segment must have an explicit decision for both sides. The pre-game release gate requires accounted for and built visible plots, including initially blocked supports, and combined road, barrier, foot contact, adjacency and opening checks. The in-game geometry review uses actual driver and elevated views; the later texture review tests wall surfaces, landform, lighting, texture scale and LODs under a common settings set.",
+    "building_reference_brief": "../reference/landmark-photos-20261128/user-smallpark-20261129/README.md",
+    "zhongshan_park_main_gate": "../reference/official-sources/zhongshan-park-main-gate-20261129.json"
+  },
+  "haibin_raised_promenade": {
+    "status": "35.43 m native pilot visible in the 0.4.5-runoff.1 elevated replay; examine rail and access geometry and build the remaining sourced corridor",
+    "scope": "Model the road-side and shore-side edges, raised walking deck, masonry or retaining edge, level changes, documented access stairs and ramps, and rail alignment along the race-visible Haibin Road seafront.",
+    "acceptance": "Check deck and access geometry from road and elevated replay views, protect the approved race road and pit opening, retain shoreline access, and confirm elevations and structure by source segment. Mark approximate heights where photos or maps lack surveyed measurements."
+  },
+  "haibin_inner_bay_and_turn_one": {
+    "status": "0.4.5-runoff.1 verified in a five-lap GP with all 20 cars finishing. T1 entry, no-contact braking, terminal barrier, assisted reset and following valid lap confirmed. Elevated replay shows the bay and raised promenade pilot. Manual return, limits regression and sea-surface banding remain open.",
+    "shore_and_water": "Build the visible Shantou Inner Bay from mapped north/south shorelines, with uninterrupted open water between Haibin Road and Queshi/Nanbin Road. Give the bay a dedicated coastal material. Keep land exactly where sourced outside local seafront adaptations.",
+    "turn_one": "Continue the real Haibin Road carriageway east at the Xinxing Road left turn. Build the straight paved escape road, terminal protection and a usable return route while retaining the main lap and start location.",
+    "turn_one_acceptance": "Verify the road profile and markings independently from the physical barrier opening, drivable asphalt support, off-track classification and safe return. Validate in-game from the driver and elevated replay views.",
+    "urban_depth": "Model recognisable land-side street blocks behind People's Square, nearby city landmarks and representative distant shore buildings. Keep verified square, park, jetty and other open view corridors. Ground the building massing and audit sourced versus approximate floor counts."
+  },
+  "first_release": {
+    "platform": "Windows PC offline",
+    "season": 2025,
+    "modes": [
+      "Time Trial",
+      "Grand Prix"
+    ],
+    "conditions": "daylight dry",
+    "conditions_basis": "Recommended default from approved plan; no separate answer supplied",
+    "grid": 20
+  },
+  "performance_target": {
+    "resolution": [
+      1920,
+      1080
+    ],
+    "preset": "High",
+    "ray_tracing": false,
+    "frame_generation": false,
+    "average_fps_min": 60,
+    "one_percent_low_fps_min": 55,
+    "status": "0.4.0 dry GP, 20 cars finished five laps. At 1920x1080 High with ray tracing and frame generation off, 660 complete sampled seconds averaged 206.59 fps, with a conservative 1% low bound of 75.77 fps."
+  },
+  "reference_sampling": {
+    "base_spacing_m": 50,
+    "extra_at": [
+      "Junctions",
+      "Landmarks",
+      "Occluded facades"
+    ],
+    "capture_method": "Normal online viewing; persistent images only with confirmed permission",
+    "required_fields": [
+      "Route station",
+      "Planned location versus actual camera",
+      "Road side",
+      "Capture date or unknown",
+      "Source",
+      "Building identity",
+      "Rights status"
+    ]
+  },
+  "stages": [
+    {
+      "id": 1,
+      "name": "Production baseline and environment",
+      "status": "in_progress",
+      "gate": "Pinned tools and carrier; isolated profile; reproducible coordinates",
+      "progress": "Tool and carrier pins and independent sandbox verified. The 0.4.0 development package and separate menu title addon were installed and checked in shantou-n-dev."
+    },
+    {
+      "id": 2,
+      "name": "Reference recapture and site verification",
+      "status": "in_progress",
+      "gate": "Critical geometry and representative facades documented; gaps explicit",
+      "progress": "352 planned points/32 batches;8 partial hand-viewed panorama text observations, no pixels saved. Dates2019-10,2020-10/11,2023-07 and one Yuemei unknown; actual camera coordinates/whole-street acceptance still pending.",
+      "interactive_capture_status": "resumed_by_user",
+      "resume_rule": "User explicitly said 街景继续; root performs normal browser reference viewing, stop immediately on further user pause"
+    },
+    {
+      "id": 3,
+      "name": "Minimal closed-loop toolchain smoke test",
+      "status": "menu_TT_model_normal_GP_finish_observed_pits_pending",
+      "gate": "Independent menu entry, driving, lap timing, pit operation and one custom model in game",
+      "progress": "正常菜单20车5圈大奖赛已观察玩家P6有效完赛、最佳26.548秒、0进站；规则与旗号保持开启。仅为约1.868公里技术环，实际维修服务仍待验。 TT计圈和技术骑楼可见已有先前观察；旧laps-only3圈DSQ为历史失败，正常5圈结果支持长赛规则遗留推断，未直接读到该规则位。红80横幅原因仍待核实，性能未测。",
+      "evidence": "maintenance/f125-full-loop-20261128/smoke-normal-gp-observation.json"
+    },
+    {
+      "id": 4,
+      "name": "N full-loop greybox and race logic",
+      "status": "TT_and_20car_GP_pass_pit_and_release_checks_pending",
+      "gate": "Full lap collision,20-car race, timing, AI and actual pit stops",
+      "progress": "0.2.2已完成两有效TT圈136.484/136.607s，常规菜单20车5圈GP全部完成且无时间处罚，玩家P4/best140.117s。观察到一次AI进站停车及离站；完整pit/画质/性能仍待验，结束后有CRT清理异常-1，原59文件/default已还原。",
+      "evidence": "maintenance/f125-full-loop-20261128/pit-gp01-final-receipt.json",
+      "geometry_workcopy": "F125_Shantou/n-test/wide-v1/revisions/r03-final2/mapeditor",
+      "independent_geometry_evidence": "maintenance/f125-full-loop-20261128/root-wide-surface-wide-v1-r03.json"
+    },
+    {
+      "id": 5,
+      "name": "Three representative high-fidelity street sections",
+      "status": "historical_samples_preserved_future_review_uses_whole_route",
+      "gate": "Representative material and geometry learnings inform the next whole-route batches",
+      "preparation": "0.4.0继承小公园两处立面、民权路1467和潮人码头中岸，新增民权1466两翼、1471和海滨691的两档墙材。",
+      "evidence": "maintenance/f125-full-loop-20261128/n-city040-material-and-runtime.zh-CN.md",
+      "progress": "小公园地标和民权新墙可从实机座舱识别。1471同位对照通过定位，细纹对比偏轻。海滨和河段实机高机位已拍，水面条带和远岸悬空物仍待定位处理。",
+      "material_evidence": "maintenance/f125-full-loop-20261128/n-city040-building-wall-material-readback.json"
+    },
+    {
+      "id": 6,
+      "name": "Whole-route art production",
+      "status": "whole_route_building_batches_before_next_game_start",
+      "gate": "All visible building geometry inventoried, built and checked together; then whole-route driver/replay verification and consolidated fixes; then full texture pass and combined review",
+      "parallel_rule": "Four non-overlapping physical route districts share a pinned base and map conventions. Integrate across district boundaries after reconciling shared plots. Keep local modelling and readback independent of game launches.",
+      "progress": "0.4.9作为现有实机基线使用。新兴路至月眉约0.35–2.20公里、北段约2.20–4.30公里、小公园与出口约4.30–5.30公里、海滨约5.30–6.296公里并跨发车线至1号弯分区制作。月眉路中山公园正门牌楼纳入高还原地标。"
+    },
+    {
+      "id": 7,
+      "name": "Performance and release regression",
+      "status": "pending",
+      "gate": "Performance target, installation/removal/restore and reproducible package"
+    }
+  ],
+  "rules": [
+    "Stage1 and2 may run in parallel",
+    "Use the available subagent slots for genuinely independent work. Assign distinct source folders and keep integration and in-game acceptance with the lead agent.",
+    "Produce district assets in parallel and check the complete combined geometry before any next game launch. Use consolidated revisions and runtime reviews after the whole geometry pass and after the whole texture pass.",
+    "No Git; identify inputs and deliveries by SHA256",
+    "Preserve frozen assets, shared hardlinks and current source dependencies",
+    "Reuse caches and source assets; avoid full-project copies",
+    "Do not treat editor preview or geometry checks as game acceptance"
+  ],
+  "current_validation_snapshot": {
+    "date_china": "2026-11-29",
+    "basis": "Root-reported current observations; runtime receipts maintained separately",
+    "reference_text_observations": 10,
+    "panorama_pixels_saved": false,
+    "interactive_reference_work": "resumed_by_user",
+    "carrier": "verified_original_ZIP_retained_build_cache_on_demand",
+    "technical_loop_length_m_approx": 1868,
+    "technical_tt": "loaded_driving_and_lap_count_observed",
+    "technical_gp": "normal_menu_20car_5lap_player_P6_classified_finish_observed",
+    "custom_model_visibility": "technical_arcade_windows_colours_sign_observed_at_start_right",
+    "gp_race_completion": "player_P6_0stops_best26.548s_8points_visible_P1_P14_valid_times_bottom6_uninspected",
+    "actual_pit_operation": "0.3.4 dry 12-lap GP: 19 classified single stops, timed service, distinct tyre compounds and return to racing. Player-slot crew captured, 59 km/h sampled inside the 60 km/h zone. Manual request and manual entry remain open.",
+    "production_N_derived_length_m": 6296.004228344192,
+    "production_N_game_status": "0.4.8-promenade.1官方2025晴天正午20台各完成五圈，测试AI驾驶玩家席P5完赛，最快140.806秒，全场零罚时。计时赛独立B在自然滑行后由测试AI驱动完成136.644秒有效圈，纯手动交接待验。",
+    "performance_target": "0.4.8-promenade.1在1920×1080高设置完成20车五圈晴天正赛，关闭光追、帧生成和动态分辨率。660秒采样平均194.82 FPS，最慢1%保守下界80.10 FPS。",
+    "runtime_anomaly_pending": "Time Trial manual takeover, the blank Shantou photo pane, sea and river rendering bands, a distant suspended block and wedge, and manual pit operation. The optional menu title displays Shantou and preserves the checked official track titles.",
+    "gp_best_lap_observed_s": 26.548,
+    "tyre_rule_root_cause": "long_race_dry_compound_obligation_after_lap_override_is_source_supported_hypothesis_not_confirmed_unique_cause",
+    "post_test_restoration": "maintenance/f125-full-loop-20261128/runtime-isolation/n-city049-tt-01/restoration.json",
+    "isolated_store": "0.4.9-streets.1和独立计时赛标题层已在shantou-n-dev配置安装，实机完成4个有效计时圈。",
+    "full_N_runtime_receipt": "maintenance/f125-full-loop-20261128/n-whole-loop-massing-and-promenade.zh-CN.md",
+    "formal_pit_decision": "User selected seafront B. 0.3.4 verified regular-game AI service, limiter samples, crew appearance and return on the implemented lane. Manual pit validation pending.",
+    "full_width_requirement": "wide-v1 r03-final2全宽几何6296.004m，设计宽8–24.634m（非测绘）；全宽支撑与实际TRN检查通过，565 AI/25主制动已构建。0.2.2仅将TS分块改为约2m，保留1m物理路面。旧30项建筑足迹投影仍须按实际模型逐项适配。",
+    "parallel_buildings": "0.4.0新增民权路1466两翼、1471及海滨路691两档墙材。281已交独立真实灰泥候选。潮人码头接岸和两馆身份继续按实景资料验收。",
+    "wide_geometry_candidate_length_m": 6296.004228344192,
+    "production_N_GP": "0.4.8-promenade.1 completed five dry laps with all 20 cars. The test AI drove the player car to P5 with zero penalties.",
+    "production_N_GP_best_lap_s": 140.806,
+    "production_N_GP_classified_count": 20,
+    "urban_adaptation_evidence": "F125_Shantou/project/urban-adaptation.json"
+  },
+  "pit_decision": {
+    "adopted_option": "B",
+    "adopted_by": "explicit user reply 2026-11-28",
+    "waterfront_greenbelt_and_path_adaptation_allowed": true,
+    "start_and_main_route_unchanged": true,
+    "runtime_accepted": false,
+    "main_route_preservation_scope": "Preserve start and adopted street sequence; cross-section may widen under subsequent explicit user instruction.",
+    "wide_joint_candidate": "Compact B geometry on wide r02: full-solid historic-shore clearance5.971m vs direct-shift1.771m; static only, rerun with final integrated curve."
+  }
+}

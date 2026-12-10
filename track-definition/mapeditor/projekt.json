@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "definition": "definition.json",
+  "runde_geschlossen": true,
+  "thema": "dunkel",
+  "versatz": [
+    0,
+    0,
+    0
+  ],
+  "shantou": {
+    "production_track_code": "shantou",
+    "future_build_target": "swofty",
+    "carrier_required": "Portimao 1.0.2 original ZIP",
+    "not_game_validated": true,
+    "auto_rescale_forbidden": true
+  }
+}

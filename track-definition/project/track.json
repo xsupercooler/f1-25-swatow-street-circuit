@@ -1,0 +1,2107 @@
+{
+  "schema": "shantou.f125.route/1",
+  "adopted_date_china": "2026-11-28",
+  "adoption_basis": "User accepted N and explicitly requested implementation of the production plan",
+  "candidate_id": "N",
+  "track_code": "shantou",
+  "addon_id": "track.shantou",
+  "name": "Shantou Street Circuit",
+  "name_zh": "汕头街道赛道",
+  "closed": true,
+  "status": "adopted_reference_centerline_for_mod_production_not_game_validated",
+  "length_m": 6444.706947304261,
+  "direction": "eastbound outside People Square south gate",
+  "start_wgs84": [
+    116.67892737870395,
+    23.3535416845493
+  ],
+  "start_station_m": 0.0,
+  "main_straight": {
+    "rear_aligned_distance_m": 739.8792537261506,
+    "forward_aligned_distance_m": 349.31367159279773,
+    "whole_across_finish_aligned_distance_m": 1089.1929253189483,
+    "same_name_stage_across_finish": {
+      "label": "海滨路",
+      "distance_m": 1089.192925154636,
+      "qualifier": "Combined first and last same-name stage across finish; road-stage distance, not proof of straightness."
+    },
+    "criterion": "Raw consecutive segment headings must stay within 10deg of the first 20m forward direction; not a road-name or whole-straight inference.",
+    "road": "Haibin from Zhaoshang to Xinxing",
+    "crosses_start_finish": true
+  },
+  "source": {
+    "path": "maintenance/f125-route-expansion-20261128/route-candidates-6to7km.json",
+    "sha256": "db96ec02edeea354ead2f62ec7111b98841d70460ad1920b442f3f4369338695",
+    "osm_snapshot_date_as_recorded": "2026-10-09",
+    "coordinate_system": "WGS84",
+    "local_origin_wgs84": [
+      116.67754945,
+      23.35335935
+    ],
+    "reference_caution": "Retained OSM geometry and approximate gate projection; not surveyed present-day widths or elevations"
+  },
+  "transform": {
+    "scale": 1.0,
+    "input_axes": "x=east,z=-north,y=up",
+    "input_bbox_centre_xz_m": [
+      -228.45261899999997,
+      -599.483288
+    ],
+    "rotation_deg": 19.448999999999863,
+    "world_offset_xz_m": [
+      133.65035210996479,
+      -39.53796513946713
+    ],
+    "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+  },
+  "road_sections": [
+    {
+      "label": "海滨路",
+      "station_start_m": 0,
+      "station_end_m": 349.3136710851431,
+      "width_m": 12.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        579995163
+      ]
+    },
+    {
+      "label": "新兴路",
+      "station_start_m": 349.3136710851431,
+      "station_end_m": 765.3822994297363,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133475
+      ]
+    },
+    {
+      "label": "外马路",
+      "station_start_m": 765.3822994297363,
+      "station_end_m": 1109.891524291997,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        570882032
+      ]
+    },
+    {
+      "label": "公园路",
+      "station_start_m": 1109.891524291997,
+      "station_end_m": 1630.628958488449,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133452
+      ]
+    },
+    {
+      "label": "月眉路主路",
+      "station_start_m": 1630.628958488449,
+      "station_end_m": 2159.5478799520183,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        281876844
+      ]
+    },
+    {
+      "label": "韩堤路",
+      "station_start_m": 2159.5478799520183,
+      "station_end_m": 2377.9872169886826,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133450
+      ]
+    },
+    {
+      "label": "民权路",
+      "station_start_m": 2377.9872169886826,
+      "station_end_m": 2558.651144065211,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133478
+      ]
+    },
+    {
+      "label": "瑞平路",
+      "station_start_m": 2558.651144065211,
+      "station_end_m": 2723.0122285793664,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133473
+      ]
+    },
+    {
+      "label": "中山一横路",
+      "station_start_m": 2723.0122285793664,
+      "station_end_m": 2843.098139516467,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        586781375
+      ]
+    },
+    {
+      "label": "中山中路",
+      "station_start_m": 2843.098139516467,
+      "station_end_m": 3151.1656318451087,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        586781373,
+        579124204
+      ]
+    },
+    {
+      "label": "金凤坛机动车环",
+      "station_start_m": 3151.1656318451087,
+      "station_end_m": 3183.130150515677,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        116810633
+      ]
+    },
+    {
+      "label": "民族路",
+      "station_start_m": 3183.130150515677,
+      "station_end_m": 3538.4100890128075,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        517385355
+      ]
+    },
+    {
+      "label": "韩堤路",
+      "station_start_m": 3538.4100890128075,
+      "station_end_m": 3850.0307901218107,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133450
+      ]
+    },
+    {
+      "label": "福平路",
+      "station_start_m": 3850.0307901218107,
+      "station_end_m": 4079.805450502239,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        59422820
+      ]
+    },
+    {
+      "label": "镇平路",
+      "station_start_m": 4079.805450502239,
+      "station_end_m": 4267.213320163383,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        116810627,
+        532956314,
+        147133441
+      ]
+    },
+    {
+      "label": "同平路",
+      "station_start_m": 4267.213320163383,
+      "station_end_m": 4564.234239604098,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        517385335,
+        532956319
+      ]
+    },
+    {
+      "label": "升平路",
+      "station_start_m": 4564.234239604098,
+      "station_end_m": 4656.663901361668,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        532956289
+      ]
+    },
+    {
+      "label": "小公园亭外围OSM道路",
+      "station_start_m": 4656.663901361668,
+      "station_end_m": 4701.623799615529,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        532956290
+      ]
+    },
+    {
+      "label": "安平路",
+      "station_start_m": 4701.623799615529,
+      "station_end_m": 4870.878786288473,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133469
+      ]
+    },
+    {
+      "label": "居平路",
+      "station_start_m": 4870.878786288473,
+      "station_end_m": 5070.482762189317,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        147133458
+      ]
+    },
+    {
+      "label": "外马路",
+      "station_start_m": 5070.482762189317,
+      "station_end_m": 5325.164246871968,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        586781356,
+        580506248
+      ]
+    },
+    {
+      "label": "招商横路",
+      "station_start_m": 5325.164246871968,
+      "station_end_m": 5532.280255894351,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        579995176
+      ]
+    },
+    {
+      "label": "招商路",
+      "station_start_m": 5532.280255894351,
+      "station_end_m": 5704.827692728065,
+      "width_m": 10.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        579995174
+      ]
+    },
+    {
+      "label": "海滨路",
+      "station_start_m": 5704.827692728065,
+      "station_end_m": 6444.706946797558,
+      "width_m": 12.0,
+      "width_basis": "Approved project planning default, not surveyed road width",
+      "osm_way_ids": [
+        579995163
+      ]
+    }
+  ],
+  "points": [
+    {
+      "station_m": 0.0,
+      "east_m": 140.82422,
+      "north_m": 20.297389,
+      "wgs84": [
+        116.67892737870395,
+        23.3535416845493
+      ],
+      "osm_node_id": -1,
+      "world_x_m": 289.00543,
+      "world_z_m": 629.555817,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 0.433888,
+      "east_m": 141.255637,
+      "north_m": 20.343637,
+      "wgs84": [
+        116.6789316,
+        23.3535421
+      ],
+      "osm_node_id": 5125842531,
+      "world_x_m": 289.427629,
+      "world_z_m": 629.655856,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 109.235443,
+      "east_m": 249.393385,
+      "north_m": 32.343878,
+      "wgs84": [
+        116.6799897,
+        23.3536499
+      ],
+      "osm_node_id": 5565781299,
+      "world_x_m": 395.390539,
+      "world_z_m": 654.346743,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 125.652326,
+      "east_m": 265.694274,
+      "north_m": 34.291969,
+      "wgs84": [
+        116.6801492,
+        23.3536674
+      ],
+      "osm_node_id": 5565781304,
+      "world_x_m": 411.409922,
+      "world_z_m": 657.937482,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 136.137078,
+      "east_m": 276.128887,
+      "north_m": 35.316108,
+      "wgs84": [
+        116.6802513,
+        23.3536766
+      ],
+      "osm_node_id": 5048947385,
+      "world_x_m": 421.590123,
+      "world_z_m": 660.446171,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 143.070001,
+      "east_m": 283.037603,
+      "north_m": 35.89497,
+      "wgs84": [
+        116.6803189,
+        23.3536818
+      ],
+      "osm_node_id": 5565781307,
+      "world_x_m": 428.297358,
+      "world_z_m": 662.200719,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 149.520546,
+      "east_m": 289.465979,
+      "north_m": 36.429303,
+      "wgs84": [
+        116.6803818,
+        23.3536866
+      ],
+      "osm_node_id": 5564390208,
+      "world_x_m": 434.536835,
+      "world_z_m": 663.837318,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 161.314293,
+      "east_m": 301.218971,
+      "north_m": 37.408915,
+      "wgs84": [
+        116.6804968,
+        23.3536954
+      ],
+      "osm_node_id": 5565781292,
+      "world_x_m": 445.94536,
+      "world_z_m": 666.82697,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 188.654346,
+      "east_m": 328.465473,
+      "north_m": 39.668701,
+      "wgs84": [
+        116.6807634,
+        23.3537157
+      ],
+      "osm_node_id": 5558821805,
+      "world_x_m": 472.389565,
+      "world_z_m": 673.768336,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 330.339301,
+      "east_m": 469.572919,
+      "north_m": 52.448178,
+      "wgs84": [
+        116.6821441,
+        23.3538305
+      ],
+      "osm_node_id": 5565781283,
+      "world_x_m": 609.700325,
+      "world_z_m": 708.702295,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 349.313671,
+      "east_m": 488.469687,
+      "north_m": 54.162498,
+      "wgs84": [
+        116.682329,
+        23.3538459
+      ],
+      "osm_node_id": 5048947368,
+      "world_x_m": 628.089623,
+      "world_z_m": 713.37781,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 355.534736,
+      "east_m": 487.498788,
+      "north_m": 60.307334,
+      "wgs84": [
+        116.6823195,
+        23.3539011
+      ],
+      "osm_node_id": 5564389569,
+      "world_x_m": 629.220157,
+      "world_z_m": 707.260331,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 367.841746,
+      "east_m": 485.884029,
+      "north_m": 72.50795,
+      "wgs84": [
+        116.6823037,
+        23.3540107
+      ],
+      "osm_node_id": 5564390157,
+      "world_x_m": 631.75995,
+      "world_z_m": 695.218241,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 374.243406,
+      "east_m": 485.035769,
+      "north_m": 78.853161,
+      "wgs84": [
+        116.6822954,
+        23.3540677
+      ],
+      "osm_node_id": 5564390130,
+      "world_x_m": 633.072843,
+      "world_z_m": 688.952656,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 392.939692,
+      "east_m": 482.582971,
+      "north_m": 97.387857,
+      "wgs84": [
+        116.6822714,
+        23.3542342
+      ],
+      "osm_node_id": 1603573767,
+      "world_x_m": 636.93146,
+      "world_z_m": 670.65888,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 585.168077,
+      "east_m": 461.907924,
+      "north_m": 288.501158,
+      "wgs84": [
+        116.6820691,
+        23.355951
+      ],
+      "osm_node_id": 1603408845,
+      "world_x_m": 681.070717,
+      "world_z_m": 483.566717,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 757.101152,
+      "east_m": 445.555935,
+      "north_m": 459.654875,
+      "wgs84": [
+        116.6819091,
+        23.3574885
+      ],
+      "osm_node_id": 1603408867,
+      "world_x_m": 722.640455,
+      "world_z_m": 316.734648,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 765.382299,
+      "east_m": 442.847637,
+      "north_m": 467.480636,
+      "wgs84": [
+        116.6818826,
+        23.3575588
+      ],
+      "osm_node_id": 5048947676,
+      "world_x_m": 722.692423,
+      "world_z_m": 308.453663,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 852.432206,
+      "east_m": 356.049234,
+      "north_m": 460.868258,
+      "wgs84": [
+        116.6810333,
+        23.3574994
+      ],
+      "osm_node_id": 5556861946,
+      "world_x_m": 638.645181,
+      "world_z_m": 285.787665,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 897.09102,
+      "east_m": 311.510504,
+      "north_m": 457.595465,
+      "wgs84": [
+        116.6805975,
+        23.35747
+      ],
+      "osm_node_id": 5507444797,
+      "world_x_m": 595.558175,
+      "world_z_m": 274.04375,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 952.343902,
+      "east_m": 256.27144,
+      "north_m": 458.831111,
+      "wgs84": [
+        116.680057,
+        23.3574811
+      ],
+      "osm_node_id": 5048947602,
+      "world_x_m": 543.882579,
+      "world_z_m": 254.48579,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1085.683082,
+      "east_m": 123.339988,
+      "north_m": 469.250616,
+      "wgs84": [
+        116.6787563,
+        23.3575747
+      ],
+      "osm_node_id": 5352677780,
+      "world_x_m": 422.005787,
+      "world_z_m": 200.398965,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1109.891524,
+      "east_m": 100.927543,
+      "north_m": 478.401078,
+      "wgs84": [
+        116.678537,
+        23.3576569
+      ],
+      "osm_node_id": 5048947381,
+      "world_x_m": 403.919043,
+      "world_z_m": 184.308025,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1312.587561,
+      "east_m": 178.292892,
+      "north_m": 665.751781,
+      "wgs84": [
+        116.679294,
+        23.3593399
+      ],
+      "osm_node_id": 5507445805,
+      "world_x_m": 539.251516,
+      "world_z_m": 33.408041,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1346.151221,
+      "east_m": 191.098544,
+      "north_m": 696.776523,
+      "wgs84": [
+        116.6794193,
+        23.3596186
+      ],
+      "osm_node_id": 1603408904,
+      "world_x_m": 561.656691,
+      "world_z_m": 8.417494,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1356.09803,
+      "east_m": 187.930346,
+      "north_m": 706.205284,
+      "wgs84": [
+        116.6793883,
+        23.3597033
+      ],
+      "osm_node_id": 736886405,
+      "world_x_m": 561.808748,
+      "world_z_m": -1.528153,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1368.178497,
+      "east_m": 186.540427,
+      "north_m": 718.205525,
+      "wgs84": [
+        116.6793747,
+        23.3598111
+      ],
+      "osm_node_id": 1603408915,
+      "world_x_m": 564.493833,
+      "world_z_m": -13.306437,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1424.613351,
+      "east_m": 185.651287,
+      "north_m": 774.633375,
+      "wgs84": [
+        116.679366,
+        23.360318
+      ],
+      "osm_node_id": 5509807720,
+      "world_x_m": 582.444078,
+      "world_z_m": -66.81047,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1529.688319,
+      "east_m": 183.464209,
+      "north_m": 879.685578,
+      "wgs84": [
+        116.6793446,
+        23.3612617
+      ],
+      "osm_node_id": 736886299,
+      "world_x_m": 615.360785,
+      "world_z_m": -166.596436,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1540.242049,
+      "east_m": 182.769249,
+      "north_m": 890.216402,
+      "wgs84": [
+        116.6793378,
+        23.3613563
+      ],
+      "osm_node_id": 5048947566,
+      "world_x_m": 618.211905,
+      "world_z_m": -176.757752,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1630.628958,
+      "east_m": 181.67571,
+      "north_m": 980.596696,
+      "wgs84": [
+        116.6793271,
+        23.3621682
+      ],
+      "osm_node_id": 1603408921,
+      "world_x_m": 647.27448,
+      "world_z_m": -262.344901,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1813.268046,
+      "east_m": 2.417028,
+      "north_m": 1015.57328,
+      "wgs84": [
+        116.6775731,
+        23.3624824
+      ],
+      "osm_node_id": 1603408927,
+      "world_x_m": 489.890685,
+      "world_z_m": -355.013005,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1852.379667,
+      "east_m": -32.780628,
+      "north_m": 1032.627426,
+      "wgs84": [
+        116.6772287,
+        23.3626356
+      ],
+      "osm_node_id": 5509806663,
+      "world_x_m": 462.379948,
+      "world_z_m": -382.813693,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1883.942205,
+      "east_m": -55.714293,
+      "north_m": 1054.312463,
+      "wgs84": [
+        116.6770043,
+        23.3628304
+      ],
+      "osm_node_id": 5509807181,
+      "world_x_m": 447.975334,
+      "world_z_m": -410.897512,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 1963.533647,
+      "east_m": -113.549235,
+      "north_m": 1108.992597,
+      "wgs84": [
+        116.6764384,
+        23.3633216
+      ],
+      "osm_node_id": 1603408941,
+      "world_x_m": 411.647272,
+      "world_z_m": -481.714667,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2159.54788,
+      "east_m": -177.781892,
+      "north_m": 1294.183702,
+      "wgs84": [
+        116.6758099,
+        23.3649852
+      ],
+      "osm_node_id": 1603408949,
+      "world_x_m": 412.742493,
+      "world_z_m": -677.725841,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2181.909244,
+      "east_m": -194.052122,
+      "north_m": 1309.523528,
+      "wgs84": [
+        116.6756507,
+        23.365123
+      ],
+      "osm_node_id": 5134481868,
+      "world_x_m": 402.508337,
+      "world_z_m": -697.60781,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2201.701861,
+      "east_m": -212.509429,
+      "north_m": 1302.376817,
+      "wgs84": [
+        116.6754701,
+        23.3650588
+      ],
+      "osm_node_id": 5134481867,
+      "world_x_m": 382.724613,
+      "world_z_m": -697.014589,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2377.987217,
+      "east_m": -363.46895,
+      "north_m": 1211.339737,
+      "wgs84": [
+        116.673993,
+        23.364241
+      ],
+      "osm_node_id": 1603408948,
+      "world_x_m": 210.066703,
+      "world_z_m": -661.436884,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2558.651144,
+      "east_m": -374.506542,
+      "north_m": 1031.013294,
+      "wgs84": [
+        116.673885,
+        23.3626211
+      ],
+      "osm_node_id": 1603408932,
+      "world_x_m": 139.616061,
+      "world_z_m": -495.075345,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2567.704226,
+      "east_m": -365.461848,
+      "north_m": 1030.623676,
+      "wgs84": [
+        116.6739735,
+        23.3626176
+      ],
+      "osm_node_id": 1603408930,
+      "world_x_m": 148.014918,
+      "world_z_m": -491.696369,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2645.577723,
+      "east_m": -291.898337,
+      "north_m": 1005.075852,
+      "wgs84": [
+        116.6746933,
+        23.3623881
+      ],
+      "osm_node_id": 1603408925,
+      "world_x_m": 208.874167,
+      "world_z_m": -443.112078,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2723.012229,
+      "east_m": -222.402383,
+      "north_m": 970.923033,
+      "wgs84": [
+        116.6753733,
+        23.3620813
+      ],
+      "osm_node_id": 1603408920,
+      "world_x_m": 263.032776,
+      "world_z_m": -387.768173,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2758.772962,
+      "east_m": -222.995142,
+      "north_m": 935.167212,
+      "wgs84": [
+        116.6753675,
+        23.3617601
+      ],
+      "osm_node_id": 9816139913,
+      "world_x_m": 250.568308,
+      "world_z_m": -354.250012,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2843.09814,
+      "east_m": -224.405502,
+      "north_m": 850.85383,
+      "wgs84": [
+        116.6753537,
+        23.3610027
+      ],
+      "osm_node_id": 5048947344,
+      "world_x_m": 221.164796,
+      "world_z_m": -275.217304,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 2996.657384,
+      "east_m": -377.1944,
+      "north_m": 835.49174,
+      "wgs84": [
+        116.6738587,
+        23.3608647
+      ],
+      "osm_node_id": 5048947608,
+      "world_x_m": 71.979221,
+      "world_z_m": -311.605564,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3037.534579,
+      "east_m": -417.951734,
+      "north_m": 832.363663,
+      "wgs84": [
+        116.6734599,
+        23.3608366
+      ],
+      "osm_node_id": 5547092132,
+      "world_x_m": 32.506024,
+      "world_z_m": -322.226855,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3114.347562,
+      "east_m": -494.540363,
+      "north_m": 826.497125,
+      "wgs84": [
+        116.6727105,
+        23.3607839
+      ],
+      "osm_node_id": 5171342907,
+      "world_x_m": -41.665691,
+      "world_z_m": -342.196609,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3123.759433,
+      "east_m": -503.912097,
+      "north_m": 827.365417,
+      "wgs84": [
+        116.6726188,
+        23.3607917
+      ],
+      "osm_node_id": 5620005645,
+      "world_x_m": -50.213544,
+      "world_z_m": -346.135839,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3151.165632,
+      "east_m": -531.199479,
+      "north_m": 829.914634,
+      "wgs84": [
+        116.6723518,
+        23.3608146
+      ],
+      "osm_node_id": 5048947671,
+      "world_x_m": -75.095054,
+      "world_z_m": -357.625409,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3158.503325,
+      "east_m": -534.112177,
+      "north_m": 836.649463,
+      "wgs84": [
+        116.6723233,
+        23.3608751
+      ],
+      "osm_node_id": 1316036842,
+      "world_x_m": -75.599068,
+      "world_z_m": -364.945771,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3165.835884,
+      "east_m": -538.598754,
+      "north_m": 842.449208,
+      "wgs84": [
+        116.6722794,
+        23.3609272
+      ],
+      "osm_node_id": 1316037165,
+      "world_x_m": -77.898505,
+      "world_z_m": -371.908458,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3173.16862,
+      "east_m": -544.37305,
+      "north_m": 846.96878,
+      "wgs84": [
+        116.6722229,
+        23.3609678
+      ],
+      "osm_node_id": 1316036850,
+      "world_x_m": -81.838438,
+      "world_z_m": -378.092789,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3183.130151,
+      "east_m": -553.663024,
+      "north_m": 850.564399,
+      "wgs84": [
+        116.672132,
+        23.3610001
+      ],
+      "osm_node_id": 5048947596,
+      "world_x_m": -89.401085,
+      "world_z_m": -384.576497,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3212.07826,
+      "east_m": -543.44303,
+      "north_m": 877.648431,
+      "wgs84": [
+        116.672232,
+        23.3612434
+      ],
+      "osm_node_id": 5620005646,
+      "world_x_m": -70.746155,
+      "world_z_m": -406.712139,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3258.561172,
+      "east_m": -527.039941,
+      "north_m": 921.140956,
+      "wgs84": [
+        116.6723925,
+        23.3616341
+      ],
+      "osm_node_id": 5171343037,
+      "world_x_m": -40.797451,
+      "world_z_m": -442.261206,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3293.623967,
+      "east_m": -514.66353,
+      "north_m": 953.94681,
+      "wgs84": [
+        116.6725136,
+        23.3619288
+      ],
+      "osm_node_id": 5048947571,
+      "world_x_m": -18.203971,
+      "world_z_m": -469.074155,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3374.847296,
+      "east_m": -487.774727,
+      "north_m": 1030.59028,
+      "wgs84": [
+        116.6727767,
+        23.3626173
+      ],
+      "osm_node_id": 5048947674,
+      "world_x_m": 32.670307,
+      "world_z_m": -532.391112,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3377.367782,
+      "east_m": -487.621427,
+      "north_m": 1033.1061,
+      "wgs84": [
+        116.6727782,
+        23.3626399
+      ],
+      "osm_node_id": 5048947707,
+      "world_x_m": 33.652546,
+      "world_z_m": -534.712331,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3381.025364,
+      "east_m": -487.406808,
+      "north_m": 1036.75738,
+      "wgs84": [
+        116.6727803,
+        23.3626727
+      ],
+      "osm_node_id": 5048947637,
+      "world_x_m": 35.070677,
+      "world_z_m": -538.083802,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3446.798175,
+      "east_m": -483.49255,
+      "north_m": 1102.413615,
+      "wgs84": [
+        116.6728186,
+        23.3632625
+      ],
+      "osm_node_id": 5048947560,
+      "world_x_m": 60.622984,
+      "world_z_m": -598.690255,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3512.979692,
+      "east_m": -485.659189,
+      "north_m": 1168.559657,
+      "wgs84": [
+        116.6727974,
+        23.3638567
+      ],
+      "osm_node_id": 5048947376,
+      "world_x_m": 80.60447,
+      "world_z_m": -661.783309,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3538.410089,
+      "east_m": -489.215746,
+      "north_m": 1193.740125,
+      "wgs84": [
+        116.6727626,
+        23.3640829
+      ],
+      "osm_node_id": 5048947398,
+      "world_x_m": 85.635138,
+      "world_z_m": -686.711154,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3564.86142,
+      "east_m": -514.53067,
+      "north_m": 1186.070213,
+      "wgs84": [
+        116.6725149,
+        23.364014
+      ],
+      "osm_node_id": 5048947529,
+      "world_x_m": 59.210895,
+      "world_z_m": -687.907951,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3850.03079,
+      "east_m": -759.493688,
+      "north_m": 1040.0747,
+      "wgs84": [
+        116.670118,
+        23.3627025
+      ],
+      "osm_node_id": 736886419,
+      "world_x_m": -220.385888,
+      "world_z_m": -631.807963,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3870.978233,
+      "east_m": -753.923791,
+      "north_m": 1019.881345,
+      "wgs84": [
+        116.6701725,
+        23.3625211
+      ],
+      "osm_node_id": 736886896,
+      "world_x_m": -221.857553,
+      "world_z_m": -610.91228,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3898.959734,
+      "east_m": -752.646292,
+      "north_m": 991.929021,
+      "wgs84": [
+        116.670185,
+        23.36227
+      ],
+      "osm_node_id": 736886466,
+      "world_x_m": -229.960171,
+      "world_z_m": -584.129599,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3935.394747,
+      "east_m": -752.544092,
+      "north_m": 955.494151,
+      "wgs84": [
+        116.670186,
+        23.3619427
+      ],
+      "osm_node_id": 1603573850,
+      "world_x_m": -241.995436,
+      "world_z_m": -549.739738,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 3988.026797,
+      "east_m": -752.401012,
+      "north_m": 902.862296,
+      "wgs84": [
+        116.6701874,
+        23.3614699
+      ],
+      "osm_node_id": 5171343032,
+      "world_x_m": -259.385226,
+      "world_z_m": -500.063508,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4063.401501,
+      "east_m": -752.196612,
+      "north_m": 827.487869,
+      "wgs84": [
+        116.6701894,
+        23.3607928
+      ],
+      "osm_node_id": 736886607,
+      "world_x_m": -284.289737,
+      "world_z_m": -428.922019,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4079.805451,
+      "east_m": -751.051973,
+      "north_m": 811.123904,
+      "wgs84": [
+        116.6702006,
+        23.3606458
+      ],
+      "osm_node_id": 5171342911,
+      "world_x_m": -288.659084,
+      "world_z_m": -413.110683,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4105.193374,
+      "east_m": -776.172717,
+      "north_m": 807.45036,
+      "wgs84": [
+        116.6699548,
+        23.3606128
+      ],
+      "osm_node_id": 5171342910,
+      "world_x_m": -313.569566,
+      "world_z_m": -418.011153,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4126.469362,
+      "east_m": -797.440522,
+      "north_m": 806.860367,
+      "wgs84": [
+        116.6697467,
+        23.3606075
+      ],
+      "osm_node_id": 1603573845,
+      "world_x_m": -333.820241,
+      "world_z_m": -424.536318,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4165.780376,
+      "east_m": -836.736396,
+      "north_m": 805.769436,
+      "wgs84": [
+        116.6693622,
+        23.3605977
+      ],
+      "osm_node_id": 1603573844,
+      "world_x_m": -371.237068,
+      "world_z_m": -436.591892,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4171.577208,
+      "east_m": -842.531133,
+      "north_m": 805.613589,
+      "wgs84": [
+        116.6693055,
+        23.3605963
+      ],
+      "osm_node_id": 5171343055,
+      "world_x_m": -376.753039,
+      "world_z_m": -438.374398,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4204.313144,
+      "east_m": -875.255551,
+      "north_m": 804.745297,
+      "wgs84": [
+        116.6689853,
+        23.3605885
+      ],
+      "osm_node_id": 9813544938,
+      "world_x_m": -407.899258,
+      "world_z_m": -448.451826,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4234.881727,
+      "east_m": -905.813331,
+      "north_m": 803.932665,
+      "wgs84": [
+        116.6686863,
+        23.3605812
+      ],
+      "osm_node_id": 9813544935,
+      "world_x_m": -436.983937,
+      "world_z_m": -457.860317,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4253.018313,
+      "east_m": -923.943599,
+      "north_m": 803.453991,
+      "wgs84": [
+        116.6685089,
+        23.3605769
+      ],
+      "osm_node_id": 5048947548,
+      "world_x_m": -454.239043,
+      "world_z_m": -463.44575,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4267.21332,
+      "east_m": -936.64705,
+      "north_m": 809.78807,
+      "wgs84": [
+        116.6683846,
+        23.3606338
+      ],
+      "osm_node_id": 1316037178,
+      "world_x_m": -464.10857,
+      "world_z_m": -473.648233,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4311.643509,
+      "east_m": -937.75081,
+      "north_m": 765.371593,
+      "wgs84": [
+        116.6683738,
+        23.3602348
+      ],
+      "osm_node_id": 5171343065,
+      "world_x_m": -479.938598,
+      "world_z_m": -432.133755,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4383.344439,
+      "east_m": -939.539308,
+      "north_m": 693.692973,
+      "wgs84": [
+        116.6683563,
+        23.3595909
+      ],
+      "osm_node_id": 1603408901,
+      "world_x_m": -505.491704,
+      "world_z_m": -365.140755,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4462.514331,
+      "east_m": -934.582612,
+      "north_m": 614.678398,
+      "wgs84": [
+        116.6684048,
+        23.3588811
+      ],
+      "osm_node_id": 1603573822,
+      "world_x_m": -527.127144,
+      "world_z_m": -288.98447,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4477.5429,
+      "east_m": -936.89233,
+      "north_m": 599.828378,
+      "wgs84": [
+        116.6683822,
+        23.3587477
+      ],
+      "osm_node_id": 1603573820,
+      "world_x_m": -534.249642,
+      "world_z_m": -275.75088,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4517.88677,
+      "east_m": -935.502411,
+      "north_m": 559.508459,
+      "wgs84": [
+        116.6683958,
+        23.3583855
+      ],
+      "osm_node_id": 9813582766,
+      "world_x_m": -546.364263,
+      "world_z_m": -237.268888,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4564.23424,
+      "east_m": -933.908092,
+      "north_m": 513.188419,
+      "wgs84": [
+        116.6684114,
+        23.3579694
+      ],
+      "osm_node_id": 1603408879,
+      "world_x_m": -560.283995,
+      "world_z_m": -193.061094,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4656.663901,
+      "east_m": -841.478473,
+      "north_m": 513.277474,
+      "wgs84": [
+        116.6693158,
+        23.3579702
+      ],
+      "osm_node_id": 5171342825,
+      "world_x_m": -473.098919,
+      "world_z_m": -162.368993,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4663.232053,
+      "east_m": -845.218991,
+      "north_m": 507.878479,
+      "wgs84": [
+        116.6692792,
+        23.3579217
+      ],
+      "osm_node_id": 5171342822,
+      "world_x_m": -478.423688,
+      "world_z_m": -158.523546,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4669.628589,
+      "east_m": -846.83375,
+      "north_m": 501.689115,
+      "wgs84": [
+        116.6692634,
+        23.3578661
+      ],
+      "osm_node_id": 5171342821,
+      "world_x_m": -482.007164,
+      "world_z_m": -153.225021,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4676.030153,
+      "east_m": -846.29209,
+      "north_m": 495.310508,
+      "wgs84": [
+        116.6692687,
+        23.3578088
+      ],
+      "osm_node_id": 5171342817,
+      "world_x_m": -483.620282,
+      "world_z_m": -147.030033,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4682.425643,
+      "east_m": -843.645112,
+      "north_m": 489.488499,
+      "wgs84": [
+        116.6692946,
+        23.3577565
+      ],
+      "osm_node_id": 5171342816,
+      "world_x_m": -483.062886,
+      "world_z_m": -140.65888,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4688.821962,
+      "east_m": -839.209635,
+      "north_m": 484.879872,
+      "wgs84": [
+        116.669338,
+        23.3577151
+      ],
+      "osm_node_id": 5171342815,
+      "world_x_m": -480.415029,
+      "world_z_m": -134.836359,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4695.229525,
+      "east_m": -833.476219,
+      "north_m": 482.018961,
+      "wgs84": [
+        116.6693941,
+        23.3576894
+      ],
+      "osm_node_id": 5171342814,
+      "world_x_m": -475.961362,
+      "world_z_m": -130.229654,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4701.6238,
+      "east_m": -827.129603,
+      "north_m": 481.239725,
+      "wgs84": [
+        116.6694562,
+        23.3576824
+      ],
+      "osm_node_id": 1603408873,
+      "world_x_m": -470.236356,
+      "world_z_m": -127.381665,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4721.090464,
+      "east_m": -832.832359,
+      "north_m": 462.627106,
+      "wgs84": [
+        116.6694004,
+        23.3575152
+      ],
+      "osm_node_id": 5171342824,
+      "world_x_m": -481.811103,
+      "world_z_m": -111.729948,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4740.314979,
+      "east_m": -840.742634,
+      "north_m": 445.105418,
+      "wgs84": [
+        116.669323,
+        23.3573578
+      ],
+      "osm_node_id": 1603408866,
+      "world_x_m": -495.104159,
+      "world_z_m": -97.841944,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4769.842405,
+      "east_m": -860.252601,
+      "north_m": 422.941707,
+      "wgs84": [
+        116.6691321,
+        23.3571587
+      ],
+      "osm_node_id": 5171342789,
+      "world_x_m": -520.880652,
+      "world_z_m": -83.439121,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4816.996047,
+      "east_m": -896.768637,
+      "north_m": 393.108084,
+      "wgs84": [
+        116.6687748,
+        23.3568907
+      ],
+      "osm_node_id": 1603408861,
+      "world_x_m": -565.246651,
+      "world_z_m": -67.466516,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4870.878786,
+      "east_m": -945.374925,
+      "north_m": 369.853442,
+      "wgs84": [
+        116.6682992,
+        23.3566818
+      ],
+      "osm_node_id": 1603408859,
+      "world_x_m": -618.822423,
+      "world_z_m": -61.723147,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4899.454763,
+      "east_m": -928.205336,
+      "north_m": 347.010683,
+      "wgs84": [
+        116.6684672,
+        23.3564766
+      ],
+      "osm_node_id": 5501763355,
+      "world_x_m": -610.238461,
+      "world_z_m": -34.466918,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4928.706018,
+      "east_m": -907.50985,
+      "north_m": 326.338653,
+      "wgs84": [
+        116.6686697,
+        23.3562909
+      ],
+      "osm_node_id": 5573741587,
+      "world_x_m": -597.607013,
+      "world_z_m": -8.083543,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4931.160068,
+      "east_m": -905.465851,
+      "north_m": 324.980555,
+      "wgs84": [
+        116.6686897,
+        23.3562787
+      ],
+      "osm_node_id": 9814277644,
+      "world_x_m": -596.131851,
+      "world_z_m": -6.122355,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4955.145017,
+      "east_m": -885.485764,
+      "north_m": 311.711272,
+      "wgs84": [
+        116.6688852,
+        23.3561595
+      ],
+      "osm_node_id": 1603408851,
+      "world_x_m": -581.710105,
+      "world_z_m": 13.042482,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4973.809728,
+      "east_m": -868.489915,
+      "north_m": 303.996831,
+      "wgs84": [
+        116.6690515,
+        23.3560902
+      ],
+      "osm_node_id": 5573741586,
+      "world_x_m": -568.252728,
+      "world_z_m": 25.975792,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 4994.195756,
+      "east_m": -849.031048,
+      "north_m": 297.918787,
+      "wgs84": [
+        116.6692419,
+        23.3560356
+      ],
+      "osm_node_id": 5573741605,
+      "world_x_m": -551.92801,
+      "world_z_m": 38.186186,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5023.021826,
+      "east_m": -820.241327,
+      "north_m": 296.471634,
+      "wgs84": [
+        116.6695236,
+        23.3560226
+      ],
+      "osm_node_id": 1603408849,
+      "world_x_m": -525.262937,
+      "world_z_m": 49.136808,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5050.682827,
+      "east_m": -792.606466,
+      "north_m": 297.673884,
+      "wgs84": [
+        116.669794,
+        23.3560334
+      ],
+      "osm_node_id": 1603408848,
+      "world_x_m": -498.804659,
+      "world_z_m": 57.204675,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5070.482762,
+      "east_m": -772.830779,
+      "north_m": 296.694273,
+      "wgs84": [
+        116.6699875,
+        23.3560246
+      ],
+      "osm_node_id": 1603408844,
+      "world_x_m": -480.483586,
+      "world_z_m": 64.713052,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5087.103967,
+      "east_m": -783.551552,
+      "north_m": 283.992719,
+      "wgs84": [
+        116.6698826,
+        23.3559105
+      ],
+      "osm_node_id": 5171342732,
+      "world_x_m": -494.82182,
+      "world_z_m": 73.120163,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5101.543631,
+      "east_m": -787.159209,
+      "north_m": 270.010991,
+      "wgs84": [
+        116.6698473,
+        23.3557849
+      ],
+      "osm_node_id": 5556829114,
+      "world_x_m": -502.879081,
+      "world_z_m": 85.102836,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5125.046103,
+      "east_m": -788.968148,
+      "north_m": 246.578238,
+      "wgs84": [
+        116.6698296,
+        23.3555744
+      ],
+      "osm_node_id": 5556829115,
+      "world_x_m": -512.387148,
+      "world_z_m": 106.596156,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5131.301752,
+      "east_m": -789.949267,
+      "north_m": 240.400006,
+      "wgs84": [
+        116.66982,
+        23.3555189
+      ],
+      "osm_node_id": 5556829113,
+      "world_x_m": -515.369434,
+      "world_z_m": 112.095167,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5138.748661,
+      "east_m": -791.799086,
+      "north_m": 233.186503,
+      "wgs84": [
+        116.6698019,
+        23.3554541
+      ],
+      "osm_node_id": 1603408839,
+      "world_x_m": -519.515562,
+      "world_z_m": 118.281125,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5183.866454,
+      "east_m": -808.048875,
+      "north_m": 191.096604,
+      "wgs84": [
+        116.6696429,
+        23.355076
+      ],
+      "osm_node_id": 5594550263,
+      "world_x_m": -548.852685,
+      "world_z_m": 152.558646,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5192.996124,
+      "east_m": -811.339713,
+      "north_m": 182.580663,
+      "wgs84": [
+        116.6696107,
+        23.3549995
+      ],
+      "osm_node_id": 1603408833,
+      "world_x_m": -554.791275,
+      "world_z_m": 159.49291,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5204.139331,
+      "east_m": -810.838934,
+      "north_m": 171.448714,
+      "wgs84": [
+        116.6696156,
+        23.3548995
+      ],
+      "osm_node_id": 5594550264,
+      "world_x_m": -558.02565,
+      "world_z_m": 170.156393,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5247.218315,
+      "east_m": -808.917575,
+      "north_m": 128.412599,
+      "wgs84": [
+        116.6696344,
+        23.3545129
+      ],
+      "osm_node_id": 5171342750,
+      "world_x_m": -570.543562,
+      "world_z_m": 211.376543,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5315.035318,
+      "east_m": -805.882237,
+      "north_m": 60.663557,
+      "wgs84": [
+        116.6696641,
+        23.3539043
+      ],
+      "osm_node_id": 5594550265,
+      "world_x_m": -590.239666,
+      "world_z_m": 276.270375,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5325.164247,
+      "east_m": -805.432557,
+      "north_m": 50.544615,
+      "wgs84": [
+        116.6696685,
+        23.3538134
+      ],
+      "osm_node_id": 5472455868,
+      "world_x_m": -593.184926,
+      "world_z_m": 285.961641,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5343.801207,
+      "east_m": -786.821949,
+      "north_m": 51.535358,
+      "wgs84": [
+        116.6698506,
+        23.3538223
+      ],
+      "osm_node_id": 5594550266,
+      "world_x_m": -575.306387,
+      "world_z_m": 291.224162,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5399.078162,
+      "east_m": -731.623766,
+      "north_m": 54.485325,
+      "wgs84": [
+        116.6703907,
+        23.3538488
+      ],
+      "osm_node_id": 5556829109,
+      "world_x_m": -522.275665,
+      "world_z_m": 306.821736,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5418.984161,
+      "east_m": -711.745879,
+      "north_m": 55.54286,
+      "wgs84": [
+        116.6705852,
+        23.3538583
+      ],
+      "osm_node_id": 5556829108,
+      "world_x_m": -503.179921,
+      "world_z_m": 312.443239,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5509.989264,
+      "east_m": -620.869699,
+      "north_m": 60.385258,
+      "wgs84": [
+        116.6714744,
+        23.3539018
+      ],
+      "osm_node_id": 5594550267,
+      "world_x_m": -415.876933,
+      "world_z_m": 338.135986,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5532.280256,
+      "east_m": -598.610554,
+      "north_m": 61.576376,
+      "wgs84": [
+        116.6716922,
+        23.3539125
+      ],
+      "osm_node_id": 5472455867,
+      "world_x_m": -394.49133,
+      "world_z_m": 344.424411,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5608.193585,
+      "east_m": -593.347257,
+      "north_m": -14.154273,
+      "wgs84": [
+        116.6717437,
+        23.3532322
+      ],
+      "osm_node_id": 5553579140,
+      "world_x_m": -414.744223,
+      "world_z_m": 417.586244,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5700.386581,
+      "east_m": -586.969982,
+      "north_m": -106.126437,
+      "wgs84": [
+        116.6718061,
+        23.352406
+      ],
+      "osm_node_id": 5564389576,
+      "world_x_m": -439.354604,
+      "world_z_m": 506.433741,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5704.827693,
+      "east_m": -586.663382,
+      "north_m": -110.556952,
+      "wgs84": [
+        116.6718091,
+        23.3523662
+      ],
+      "osm_node_id": 5048947595,
+      "world_x_m": -440.540717,
+      "world_z_m": 510.713531,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 5884.016205,
+      "east_m": -411.952597,
+      "north_m": -70.749102,
+      "wgs84": [
+        116.6735186,
+        23.3527238
+      ],
+      "osm_node_id": 5048947369,
+      "world_x_m": -262.544509,
+      "world_z_m": 531.350229,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6137.161977,
+      "east_m": -163.964462,
+      "north_m": -19.909491,
+      "wgs84": [
+        116.6759451,
+        23.3531805
+      ],
+      "osm_node_id": 5565781356,
+      "world_x_m": -11.779066,
+      "world_z_m": 565.983646,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6152.919632,
+      "east_m": -148.481172,
+      "north_m": -16.981788,
+      "wgs84": [
+        116.6760966,
+        23.3532068
+      ],
+      "osm_node_id": 5565781363,
+      "world_x_m": 3.795551,
+      "world_z_m": 568.378438,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6159.290531,
+      "east_m": -142.165216,
+      "north_m": -16.146892,
+      "wgs84": [
+        116.6761584,
+        23.3532143
+      ],
+      "osm_node_id": 5048947670,
+      "world_x_m": 10.029101,
+      "world_z_m": 569.694192,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6170.102163,
+      "east_m": -131.464883,
+      "north_m": -14.599551,
+      "wgs84": [
+        116.6762631,
+        23.3532282
+      ],
+      "osm_node_id": 736886822,
+      "world_x_m": 20.634069,
+      "world_z_m": 571.798009,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6175.269046,
+      "east_m": -126.375326,
+      "north_m": -13.708995,
+      "wgs84": [
+        116.6763129,
+        23.3532362
+      ],
+      "osm_node_id": 5565781367,
+      "world_x_m": 25.729733,
+      "world_z_m": 572.652928,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6181.644545,
+      "east_m": -120.090031,
+      "north_m": -12.640328,
+      "wgs84": [
+        116.6763744,
+        23.3532458
+      ],
+      "osm_node_id": 5565781371,
+      "world_x_m": 32.01221,
+      "world_z_m": 573.738041,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6199.655332,
+      "east_m": -102.194822,
+      "north_m": -10.603181,
+      "wgs84": [
+        116.6765495,
+        23.3532641
+      ],
+      "osm_node_id": 5565781347,
+      "world_x_m": 49.564591,
+      "world_z_m": 577.775663,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6281.974124,
+      "east_m": -20.925436,
+      "north_m": 2.499123,
+      "wgs84": [
+        116.6773447,
+        23.3533818
+      ],
+      "osm_node_id": 5565781324,
+      "world_x_m": 130.559246,
+      "world_z_m": 592.481077,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6302.350677,
+      "east_m": -0.73073,
+      "north_m": 5.215318,
+      "wgs84": [
+        116.6775423,
+        23.3534062
+      ],
+      "osm_node_id": 5048947824,
+      "world_x_m": 150.506012,
+      "world_z_m": 596.644057,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6330.154711,
+      "east_m": 26.924572,
+      "north_m": 8.087361,
+      "wgs84": [
+        116.6778129,
+        23.353432
+      ],
+      "osm_node_id": 5565781321,
+      "world_x_m": 177.539552,
+      "world_z_m": 603.144219,
+      "height_m": 0.0
+    },
+    {
+      "station_m": 6444.706947,
+      "east_m": 140.82422,
+      "north_m": 20.297389,
+      "wgs84": [
+        116.67892737870395,
+        23.3535416845493
+      ],
+      "osm_node_id": -1,
+      "world_x_m": 289.00543,
+      "world_z_m": 629.555817,
+      "height_m": 0.0
+    }
+  ],
+  "unvalidated": [
+    "Widths and elevations",
+    "Spline smoothing and corner radii",
+    "Real pit and grid footprint",
+    "Generated road collision",
+    "AI, timing and game operation"
+  ]
+}

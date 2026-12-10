@@ -1,0 +1,58 @@
+[
+  {
+    "type": "TrackSpace",
+    "resource": "eaid://environment_package/tracks/portimao/ai/portimao_ai_track.trackspacespline",
+    "fragment": 0,
+    "file": "TrackSpace-0.bin",
+    "size": 47812,
+    "sha256": "50c59e8943232cf8ea5c5452491304d5c83afe1561bd5c449c861465ba7c971a"
+  },
+  {
+    "type": "AISplineData",
+    "resource": "eaid://environment_package/tracks/portimao/ai/portimao_ai_track.aispline",
+    "fragment": 0,
+    "file": "AISplineData-0.bin",
+    "size": 393993,
+    "sha256": "18ac8bdb31dab24e41dbb2ebc3bcb440025be566110b0ee43f1dc35264943e05"
+  },
+  {
+    "type": "AISplineData",
+    "resource": "eaid://environment_package/tracks/portimao/ai/portimao_ai_track.aispline",
+    "fragment": 1,
+    "file": "AISplineData-1.bin",
+    "size": 120,
+    "sha256": "8c602918417f4fd3ccf6a2d89354e4bde3ee43801db3b3449083376988731bd2"
+  },
+  {
+    "type": "TM",
+    "resource": "eaid://environment_package/tracks/portimao/track_space_data/portimao_common.trackmarkup",
+    "fragment": 0,
+    "file": "TM-0.bin",
+    "size": 28244,
+    "sha256": "d0e58bc202d45664bb2e9a18b2ac682abfb55591f008b958403064b4319b61c9"
+  },
+  {
+    "type": "TS",
+    "resource": "eaid://environment_package/tracks/portimao/track_space_data/portimao_common.trackspacedata",
+    "fragment": 0,
+    "file": "TS-0.bin",
+    "size": 1268422,
+    "sha256": "bdd593cc787bde6dbd2f1bff766a6e7f9858a72945daabfebaa1be79f9868603"
+  },
+  {
+    "type": "TSQuadTree",
+    "resource": "eaid://environment_package/tracks/portimao/ai/portimao_ai_track.trackspacespline?context=quadtree",
+    "fragment": 0,
+    "file": "TSQuadTree-0.bin",
+    "size": 5864,
+    "sha256": "507ee5187744d5a020c1b24fcf9b1db0de6191c8db5b847ab2923126ccb1c756"
+  },
+  {
+    "type": "vehicles_layer",
+    "resource": "eaid://environment_package/tracks/portimao/wep/portimao-vehicles.layer",
+    "fragment": 0,
+    "file": "vehicles_layer-0.bin",
+    "size": 20280,
+    "sha256": "77b1559f603e83212c6e8123b4d8b9fb17f9329a6994766e8ab08e20fcbddb09"
+  }
+]

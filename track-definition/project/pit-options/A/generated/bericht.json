@@ -1,0 +1,274 @@
+{
+  "name": "Shantou Pit Option A",
+  "laenge_m": 6341.859474128699,
+  "kurven": 31,
+  "rundenzeit_s": 153.54804381761306,
+  "rundenzeit": "2:33.548",
+  "geschwindigkeit_kmh": {
+    "min": 50.689308002153865,
+    "max": 307.91414231808363
+  },
+  "berechnung_s": 10.776438899998539,
+  "optimierung": {
+    "verfahren": "zyklische_fuenf_diagonalen_projektion",
+    "iterationen": 34600,
+    "kkt_rest": 9.967338820970895e-08,
+    "kkt_toleranz": 1e-07,
+    "aktiv_unten": 106,
+    "aktiv_oben": 70,
+    "unbekannte": 2114,
+    "schritt_m": 2.9999335260779088,
+    "sicherheitsabstand_m": 1.5,
+    "zielwert_mittellinie": 108.65745321780946,
+    "zielwert_ideallinie": 30.332806684286084,
+    "zielfunktion": "Quadrat der linearisierten Krümmung, skaliert mit h^4",
+    "iterationen_aussen": 10,
+    "konvergiert": true,
+    "toleranz_m": 0.01,
+    "verlauf": [
+      {
+        "iteration": 1,
+        "verschiebung_max_m": 4.5,
+        "zielwert": 30.332806684286084,
+        "kkt_rest": 9.967338820970895e-08
+      },
+      {
+        "iteration": 2,
+        "verschiebung_max_m": 5.689435966966119,
+        "zielwert": 52.30195914033194,
+        "kkt_rest": 9.974794656919528e-08,
+        "qp_iterationen": 19000
+      },
+      {
+        "iteration": 3,
+        "verschiebung_max_m": 4.22795031232717,
+        "zielwert": 36.652800371453175,
+        "kkt_rest": 9.876319140289525e-08,
+        "qp_iterationen": 21100
+      },
+      {
+        "iteration": 4,
+        "verschiebung_max_m": 2.7946640812771264,
+        "zielwert": 30.472986713592576,
+        "kkt_rest": 9.874042092294921e-08,
+        "qp_iterationen": 10300
+      },
+      {
+        "iteration": 5,
+        "verschiebung_max_m": 1.1837428801891334,
+        "zielwert": 28.917236533105168,
+        "kkt_rest": 8.73908546916713e-08,
+        "qp_iterationen": 3400
+      },
+      {
+        "iteration": 6,
+        "verschiebung_max_m": 1.4241198585188815,
+        "zielwert": 28.139497830533127,
+        "kkt_rest": 9.842216601094189e-08,
+        "qp_iterationen": 2600
+      },
+      {
+        "iteration": 7,
+        "verschiebung_max_m": 0.14758861959126268,
+        "zielwert": 27.52040392677826,
+        "kkt_rest": 9.742872561502303e-08,
+        "qp_iterationen": 2800
+      },
+      {
+        "iteration": 8,
+        "verschiebung_max_m": 0.045029041203312824,
+        "zielwert": 27.47243478479486,
+        "kkt_rest": 8.8256104056883e-08,
+        "qp_iterationen": 900
+      },
+      {
+        "iteration": 9,
+        "verschiebung_max_m": 0.018114897915391174,
+        "zielwert": 27.46352702103202,
+        "kkt_rest": 8.439394992760564e-08,
+        "qp_iterationen": 700
+      },
+      {
+        "iteration": 10,
+        "verschiebung_max_m": 0.004870321313369719,
+        "zielwert": 27.46137214080019,
+        "kkt_rest": 9.290291624105412e-08,
+        "qp_iterationen": 500
+      }
+    ],
+    "rueckprojektion_clip_max_m": 0.35418301239131145,
+    "normalen_schranke_ueberschritten_max_m": 0.38052385734746075,
+    "hart_gekappt_max_m": 0.0,
+    "randreserve_euklidisch_min_m": 1.1194761426525657,
+    "mindestzeit": {
+      "rundenzeit_vorher_s": 130.90780334866258,
+      "rundenzeit_nachher_s": 130.86472783297802,
+      "gewinn_s": 0.04307551568456347,
+      "versuche": 48,
+      "angenommen": 0,
+      "verformungen": 93,
+      "fahrzeug": "f1_25_ki_portimao",
+      "scheitel": {
+        "rundenzeit_vorher_s": 130.90780334866258,
+        "rundenzeit_nachher_s": 130.86472783297802,
+        "gewinn_s": 0.04307551568456347,
+        "kurven": [
+          {
+            "kurve": 13,
+            "durchgang": 1,
+            "zentrum": "Krümmungsgipfel",
+            "lage_m": -20.0,
+            "halbbreite_m": 25.0,
+            "form": 4,
+            "tiefe_m": 2.39,
+            "rundenzeit_s": 130.865
+          }
+        ]
+      }
+    }
+  },
+  "vertices": 98484,
+  "dreiecke": 97814,
+  "entfernt_entartet": 88920,
+  "oberflaechen": [
+    {
+      "id": 0,
+      "name": "asphalt",
+      "code": "SDT+",
+      "code_status": "sehr plausibel",
+      "dreiecke": 6342,
+      "flaeche_m2": 62679.2
+    },
+    {
+      "id": 1,
+      "name": "randstein",
+      "code": "RMBL",
+      "code_status": "sehr plausibel",
+      "dreiecke": 11190,
+      "flaeche_m2": 1797.9
+    },
+    {
+      "id": 2,
+      "name": "gras",
+      "code": "GRS+",
+      "code_status": "sehr plausibel",
+      "dreiecke": 25556,
+      "flaeche_m2": 24225.6
+    },
+    {
+      "id": 3,
+      "name": "kies",
+      "code": "HDG+",
+      "code_status": "sehr plausibel",
+      "dreiecke": 0,
+      "flaeche_m2": 0.0
+    },
+    {
+      "id": 4,
+      "name": "mauer",
+      "code": "SCON",
+      "code_status": "vermutet",
+      "dreiecke": 38740,
+      "flaeche_m2": 36134.4
+    },
+    {
+      "id": 5,
+      "name": "boxengasse",
+      "code": "SDT+",
+      "code_status": "sehr plausibel",
+      "dreiecke": 560,
+      "flaeche_m2": 4222.6
+    },
+    {
+      "id": 6,
+      "name": "linie",
+      "code": "MKNG",
+      "code_status": "sehr plausibel",
+      "dreiecke": 12690,
+      "flaeche_m2": 2542.6
+    },
+    {
+      "id": 7,
+      "name": "auslauf",
+      "code": "SDT+",
+      "code_status": "sehr plausibel",
+      "dreiecke": 0,
+      "flaeche_m2": 0.0
+    },
+    {
+      "id": 8,
+      "name": "startbox",
+      "code": "MKNG",
+      "code_status": "sehr plausibel",
+      "dreiecke": 1044,
+      "flaeche_m2": 85.3
+    },
+    {
+      "id": 9,
+      "name": "gebaeude",
+      "code": "SCON",
+      "code_status": "vermutet",
+      "dreiecke": 1038,
+      "flaeche_m2": 5896.5
+    },
+    {
+      "id": 10,
+      "name": "wulst",
+      "code": "BUMP",
+      "code_status": "sehr plausibel",
+      "dreiecke": 0,
+      "flaeche_m2": 0.0
+    },
+    {
+      "id": 11,
+      "name": "randstein_anfang",
+      "code": "RMBL",
+      "code_status": "sehr plausibel",
+      "dreiecke": 402,
+      "flaeche_m2": 64.1
+    },
+    {
+      "id": 12,
+      "name": "randstein_ende",
+      "code": "RMBL",
+      "code_status": "sehr plausibel",
+      "dreiecke": 252,
+      "flaeche_m2": 19.4
+    },
+    {
+      "id": 13,
+      "name": "randstein_tief",
+      "code": "RMBO",
+      "code_status": "sehr plausibel",
+      "dreiecke": 0,
+      "flaeche_m2": 0.0
+    },
+    {
+      "id": 14,
+      "name": "kunstrasen",
+      "code": "ASTR",
+      "code_status": "sehr plausibel",
+      "dreiecke": 0,
+      "flaeche_m2": 0.0
+    }
+  ],
+  "fahrbahnpruefung": {
+    "name": "fahrbahnraender",
+    "ok": true,
+    "faltungen_links": 0,
+    "faltungen_rechts": 0,
+    "faltung_s": [],
+    "schnitte": [],
+    "anzahl_schnitte": 0,
+    "min_radius_m": 4.345008819010663
+  },
+  "warnungen": [
+    "links: less than 2.0 m of space to the next part of the track at 55 stations (barrier set to minimum distance)",
+    "Pit lane: not enough space beside the track at 18 stations (may overlap another part of the track)",
+    "rechts: less than 2.0 m of space to the next part of the track at 43 stations (barrier set to minimum distance)",
+    "Nur 0 geeignete DRS-Gerade(n) statt 1 gefunden"
+  ],
+  "anzahl_drs": 0,
+  "anzahl_startplaetze": 20,
+  "anzahl_boxen": 11
+}

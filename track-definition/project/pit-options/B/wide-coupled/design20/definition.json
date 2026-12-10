@@ -1,0 +1,146 @@
+{
+  "name": "Shantou design20 independent pit-B geometry",
+  "beschreibung": "400m pit before the line, on the sea/right side of western seafront. Canonical main and start stay unchanged; pit uses the opposite sea carriageway and compact garages extend toward the observed grass/tree/walkway strip. No mapped green boundary or measured kerb clearance exists. Negative exit-after-start means exit280m before the line, tested with official generator. Unadopted footprint analysis only.",
+  "mittellinie": {
+    "art": "csv",
+    "datei": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\B\\wide-coupled\\design20\\road-centreline.csv",
+    "csv_achsen": "y_oben_rechtshaendig",
+    "abtastung_m": 1.0,
+    "approximation_m": 0.0,
+    "glaettung_m": 0.0,
+    "hoehen_glaettung_m": 0.0,
+    "umkehren": false
+  },
+  "fahrbahn": {
+    "breite": 10.0,
+    "uebergang_m": 20.0,
+    "randlinie_breite": 0.2
+  },
+  "randstein": {
+    "breite": 0.5,
+    "profil_hoehe_m": 0.025
+  },
+  "gruenstreifen": {
+    "breite": 0.5
+  },
+  "kiesbett": {
+    "aktiv": false
+  },
+  "barriere": {
+    "abstand": 2.0,
+    "mindestabstand": 2.0,
+    "hoehe": 1.2,
+    "dicke": 0.4,
+    "luecke_m": 2.0
+  },
+  "start_ziel": {
+    "punkt": [
+      289.00543,
+      629.555817
+    ],
+    "s": 0.0
+  },
+  "startaufstellung": {
+    "anzahl": 20,
+    "abstand_m": 8.0,
+    "abstand_pole_m": 6.0,
+    "pole_seite": "rechts"
+  },
+  "boxengasse": {
+    "aktiv": true,
+    "seite": "rechts",
+    "einfahrt_vor_start_m": 680.0,
+    "ausfahrt_nach_start_m": -280.0,
+    "breite": 6.5,
+    "abstand_fahrbahn": 1.2,
+    "boxen": 11,
+    "ausfahrt_spur_m": 100.0,
+    "gebaeude": true,
+    "gebaeude_modell": "generiert",
+    "anlauf_m": 30.0,
+    "uebergang_m": 70.0,
+    "box_abstand_m": 13.2,
+    "gebaeude_tiefe_m": 7.5,
+    "hinter_box_m": 0.6,
+    "tempolimit_kmh": 60.0,
+    "mauer_abstand_m": 0.6,
+    "mauer_dicke": 0.4
+  },
+  "drs": {
+    "anzahl": 1
+  },
+  "geometrie": {
+    "schritt_m": 2.0
+  },
+  "ausgabe": {
+    "achsen": "y_oben_rechtshaendig",
+    "netz_json_voll": false
+  },
+  "shantou_provenance": {
+    "canonical_source": "D:\\Codex\\RacingGame\\F125_Shantou\\project\\track.json",
+    "sha256": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+    "candidate": "N",
+    "reference_polyline_length_m": 6444.706947304261,
+    "source_transform": {
+      "scale": 1.0,
+      "input_axes": "x=east,z=-north,y=up",
+      "input_bbox_centre_xz_m": [
+        -228.45261899999997,
+        -599.483288
+      ],
+      "rotation_deg": 19.448999999999863,
+      "world_offset_xz_m": [
+        133.65035210996479,
+        -39.53796513946713
+      ],
+      "formula": "Q=rotate([east,-north]-input_bbox_centre,rotation_deg)+world_offset; apply identically to road, buildings, collision and AI"
+    },
+    "coordinates_already_in_world_space": true,
+    "extra_world_offset": [
+      0,
+      0,
+      0
+    ],
+    "automatic_fit_or_rescale": false,
+    "flat_elevation_not_surveyed": true,
+    "local_width_adjustments": [
+      {
+        "station_start_m": 4620.0,
+        "station_end_m": 4730.0,
+        "width_m": 8.0,
+        "basis": "Explicit short Xiaogongyuan entry/perimeter/exit greybox adjustment to preserve landmark alignment, not a surveyed road width"
+      },
+      {
+        "station_start_m": 5030.0,
+        "station_end_m": 5115.0,
+        "width_m": 8.0,
+        "basis": "Explicit constrained Juping-Waima corner greybox adjustment, not a surveyed road width"
+      }
+    ],
+    "rounding_design": "rounding-design.json",
+    "explicit_corner_radii": [
+      {
+        "osm_node_id": 1603408844,
+        "source_station_m": 5070.482762,
+        "requested_radius_m": 5.0,
+        "reason": "Explicit derived corner design; street reference and game verification remain required"
+      },
+      {
+        "osm_node_id": 1603408859,
+        "source_station_m": 4870.878786,
+        "requested_radius_m": 10.0,
+        "reason": "Explicit derived corner design; street reference and game verification remain required"
+      }
+    ]
+  },
+  "seitenraum": {
+    "abschnitte": [
+      {
+        "von_s": 6202.101152221527,
+        "bis_s": 140.0,
+        "seite": "links",
+        "barriere_abstand": 0.5
+      }
+    ]
+  }
+}

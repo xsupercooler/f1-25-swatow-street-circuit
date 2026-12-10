@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>汕头赛道 F1 25 Mod 实施调研报告</title><style>body{max-width:900px;margin:40px auto;font:17px/1.8 "Microsoft YaHei",sans-serif;color:#20272d;padding:0 24px}h1,h2{color:#000}section{margin-bottom:60px}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:10px;border-bottom:1px solid #ccd5da;text-align:left;vertical-align:top}th{background:#e7ecef}link,a{color:#1b5378} @media print{section{break-before:page}body{font-size:11pt;margin:0}}</style><section><h1>汕头赛道 F1 25 Mod
+实施调研报告</h1>
+<p>建议把现有汕头赛道转为 F1 25 的独立新增赛道 Mod，复用游戏的赛车、驾驶物理、比赛与渲染系统。社区已经实现新增赛道，本机也已有三条扩展赛道；这条路线具备实际基础。汕头约 9.96 公里的原比例整圈尚未完成 EGO 转换，不能承诺直接导入即可使用。</p>
+<table><tr><th>问题</th><th>结论</th></tr><tr><td>能否成为菜单里的一条新赛道</td><td>可以作为明确开发目标，已有独立赛道注册机制及社区实例 [R01 R03 R08]。</td></tr><tr><td>是否必须覆盖上海等原赛道</td><td>不必。赛道内容与数据库注册要一起完成；copy_from_track 指克隆基础数据。</td></tr><tr><td>现有 Godot 工程能否直接转成 Mod</td><td>不能一键转换。路线、模型与贴图可复用，赛道物理表面和竞赛数据需要适配。</td></tr><tr><td>当前最主要阻塞</td><td>F1MapEditor 0.6.0 的 Portimão 模板范围容不下汕头原比例整圈 [R05 R06]。</td></tr><tr><td>建议首个交付</td><td>海滨路原比例技术样板加独立测试回路，验证计圈、碰撞、AI 与自有建筑。</td></tr></table>
+<h2>本次工作边界</h2>
+<p>完成资产再审计、可确认历史生成物清理、本机只读检查与实现方案。未安装新工具、未启动游戏、未生成或安装汕头 Mod。报告中的阶段计划属于工程建议；社区作者的验证结果与本机汕头实测明确分开。</p>
+<p>调研日期 2026 年 11 月 28 日  时区 Asia/Shanghai
+当前工具版本以当日核实为准  F1MapEditor v0.6.0  Swofty 本机 1.10.6</p></section>
+<section><h1>一  已经能做到什么</h1>
+<h2>独立新增赛道已有多条证据链</h2>
+<p>Sepang 作者发布页明确说明不替换现有赛道，使用 EGO GameDatabases Editor 1.6.0 及以上安装。Kalinago 作者说明它是从另一模拟器的赛道转换而来，拥有独立赛道与可用 AI；这比单纯移植旧 F1 场景更贴近本项目的自制内容目标。它们证明技术方向存在，不能证明汕头资产自动兼容。[R01 R02]</p>
+<p>更直接的本机证据是 D:/mod 中已安装 Autopolis、Sochi 和 Istanbul Park。三份 addon 都使用 track.add 操作、独立 track_code 和对应 ERP；游戏内也已有三个独立赛道目录，原版目录仍存在。此次没有进入菜单确认当前配置的实际运行结果。[L02]</p>
+<h2>可用工具及分工</h2>
+<table><tr><th>工具</th><th>适合承担的工作</th><th>本项目定位</th></tr><tr><td>Blender</td><td>原件编辑、模型分块、UV、PBR、LOD 与 GLB 导出</td><td>继续作为美术制作工具</td></tr><tr><td>F1MapEditor 0.6.0</td><td>新路线、道路横断面、维修区、AI 与赛道包生成</td><td>短段技术验证与转换基础</td></tr><tr><td>Swofty Launcher 1.10.6 本机</td><td>赛道注册、菜单、数据库和资源加载</td><td>优先复用本机现有链路</td></tr><tr><td>EGO GameDatabases Editor</td><td>数据库及 Track Installer</td><td>辅助参考；Mapeditor 对其构建已标记 deprecated，仍保留</td></tr><tr><td>Ego ERP Archiver 等</td><td>查看或导入导出资源、定位封包问题</td><td>诊断工具，不是完整赛道编译器</td></tr></table>
+<p>0.6.0 于北京时间 11 月 28 日 06:39 发布，新增三维预览、更多路肩及动画能力。三维预览用于检查编辑结果，不能代替 F1 25 中的驾驶验证。0.5.0 起已有自有模型导入，不能沿用“只能换贴图”的旧判断。[R03 R04]</p>
+<p>未找到对外公开、可供本项目使用的 EA 官方完整赛道 SDK。EA 官方 PC 功能页列出的创意工坊用途是车辆调校和控制映射，不能将其当作赛道发布入口。[R16]</p></section>
+<section><h1>二  本机游戏与 Mod 环境</h1>
+<table><tr><th>检查项</th><th>2026 年 11 月 28 日只读结果</th></tr><tr><td>游戏位置</td><td>D:/SteamLibrary/steamapps/common/F1 25</td></tr><tr><td>Steam 安装</td><td>App ID 3059520；StateFlags 4；buildid 26566308</td></tr><tr><td>游戏 EXE</td><td>FileVersion 1,0,145,2472</td></tr><tr><td>Steam 清单大小</td><td>106,687,030,758 字节，约 99.36 GiB；是清单记录，不是逐文件重新求和</td></tr><tr><td>Mod 启动器</td><td>D:/mod/bin/swofty-launcher.exe，版本 1.10.6</td></tr><tr><td>现有扩展赛道</td><td>Autopolis 1.1.5；Sochi 1.1.0；Istanbul Park 1.1.0</td></tr><tr><td>显卡</td><td>NVIDIA GeForce RTX 5060，8151 MiB，驱动 617.42</td></tr><tr><td>原工程 Python</td><td>development/.venv 指向的旧解释器已失效，不能沿用历史启动命令</td></tr></table>
+<h2>当前安装已经包含 Mod 痕迹</h2>
+<p>游戏目录存在 swofty、swofty-cache、version.dll 链接以及反作弊启动器的 .bak。它不是一个已证明纯净的原版基线；此次检查不自动恢复或覆盖这些文件。后续第一次运行前应先确认没有残留会话，再按启动器恢复机制核对基础文件。[L02 R14]</p>
+<p>本机 Smarter AI Strategies 已是 1.3.3，清单仍限定游戏 build 25251167，与当前 Steam 26566308 不同。这个差异可能造成额外干扰，不能直接断定插件已损坏。汕头应使用仅启用必要赛道依赖的独立测试 profile，先排除赛季、AI 和图形增强插件。[L02]</p>
+<h2>可直接复用的本地参考</h2>
+<p>先只读研究三份已装赛道的 manifest、ERP 资源命名、AI 文件及安装日志，避免重复下载数 GB 示例。以只含汕头和必要 carrier 的 profile 测试，再逐一恢复其他插件。现有 Swofty 是较新版本，旧 1.7.9 兼容安装包不再作为当前开发入口。</p></section>
+<section><h1>三  资产整理结果与当前入口</h1>
+<p>“只保留最新”按每项资产的最新有效成果与必要依赖执行。历史 r 目录经常是增量制作包，较新模型仍引用较早贴图、原件或共用材质；目录名更旧不等于文件已经被替代。未安装候选也不能覆盖已验证的当前资产。</p>
+<table><tr><th>资产类别</th><th>保留与使用方式</th></tr><tr><td>当前路线与竞赛参考</td><td>game/content/tracks/shantou 下 route.json、racing_line.json、collision_barriers.json；以 SHA-256 固定当前输入</td></tr><tr><td>海滨路样本</td><td>shantou_f125_feasibility_r1/haibin_corridor_preflight.json；仅为开放路段前测</td></tr><tr><td>汕头美术源</td><td>Shantou_20261010 以及 P8_CurrentDevelopment 中相关原件、模型、纹理与制作脚本</td></tr><tr><td>原始资料</td><td>Shantou_Street_Circuit_Handoff_v2_20261009 的地图、采集与来源证据</td></tr><tr><td>共享与迁移数据</td><td>deduplicated-assets 硬链接库、relocated-c-workspaces 汕头工作区及 compact 恢复索引，按依赖保留</td></tr><tr><td>最新未验候选</td><td>如 506、金凤坛等后续制作记录，独立列出；不记成已在 F1 25 中使用</td></tr></table>
+<h2>本次实际清理</h2>
+<p>实际删除 69 项，共 962,946,415 字节，约 0.897 GiB：61 个 Blender 自动前次存档、2 份过期 Smarter AI 1.3.0 安装包，以及 6 项安装日志、历史网页和目录元数据。61 个对应较新 .blend 均经 Blender 只读列库验证，删除前后 SHA 不变；路线等 5 项关键输入也保持。</p>
+<p>另有 20 个冻结交接备份的时间晚于对应 .blend，无法可靠认定已被替代，继续保留；未按版本号、时间或文件夹大小整批删源。</p>
+<p>11 月 15 日已经完成过三阶段历史清理，记录净释放约 72.71 GiB，包括 Godot 旧试玩包、物理轨迹和重复导出。该数字是历史成果，本次不重复计入。大型共享源库和唯一原件不在本次白名单删除范围内。[L01 L03]</p>
+<h2>以后从一个位置进入</h2>
+<p>根目录 F125_Shantou 提供当前说明、报告和 current-assets.json。索引指向原文件，避免为新方向复制整套场景。新转换输出只进入该目录内专用工作区；保留源、当前转换成果和必要故障证据，成功替代后再退役旧生成物。完整删除收据记录删除理由、路径、大小和哈希。</p></section>
+<section><h1>四  从现有资产到 F1 25</h1>
+<p>需要同时打通两条链：可见场景的几何材质转换，以及赛车实际使用的赛道空间和竞赛数据。建筑出现在画面中，只代表前一条链的部分成功；车辆不掉落、能够计圈、AI 能比赛，依赖后一条链。</p>
+<h2>路线与场景建立同一坐标基准</h2>
+<p>现有路线为米制坐标，Godot 的 Y 为高度。建议先固定海滨路起点、首弯和第三个非共线地标，记录平移、旋转与轴转换。Blender 导出规定为 1 单位 1 米，GLB 使用其标准坐标转换；进入 EGO 后用实物尺寸与三锚点复核，禁止靠目测摆放整城。原导航点 Y 中的 0.025 m 偏置不能当成路面实际高度。[L01]</p>
+<h2>建立项目自己的适配层</h2>
+<p>读取当前 route、道路宽度、护栏与建筑变换，输出编辑器定义、分块模型清单、材质与引用关系。原文件只读；转换清单保存输入 SHA、工具版本、变换矩阵、输出资源名。生成后从 ERP 重新读回边界、点位及资源引用，防止“导出成功但游戏没有加载”。</p>
+<p>Godot 的场景节点、脚本、着色器、车辆物理和 .pck 不会成为 EGO 赛道功能。可以借助原制作脚本还原模型与材质，但需生成目标格式。现阶段无需继续开发独立游戏的联网、车辆控制器或自有损伤系统；这部分能力以 F1 25 的可用功能为准。</p>
+<p>实现建议：先复用社区生成器与本机赛道包，只有遇到明确格式缺口时才扩展工具。Ego ERP Archiver 可以处理资源容器，但单独使用它不能自动构造道路、碰撞、AI、世界与注册数据。[R15]</p></section>
+<section><h1>五  汕头全尺寸是首要技术门</h1>
+<p>当前目标全长 9,956.382 m，中心线平面范围约 3,672.5 × 1,272.6 m，海滨路发车、沿已确认方向。原比例和整圈布局作为正式目标保留。路线至少有一对点相距约 3,725.2 m；当前模板矩形对角线仅约 2,812.4 m，因此任意平移或旋转都无法完整放入。[L01]</p>
+<h2>最新版本仍有具体模板限制</h2>
+<p>v0.6.0 的 importe.py 仍固定 WELT_BEREICH 为 X -920.13 至 1024、Z -1008.23 至 1024；pruefregeln.py 仍定义 Portimão 外地形洞及 AO 范围。AO 越界与外地形相交有不同检查级别，不能仅放宽校验常量就宣称完成扩展。[R05 R06]</p>
+<h2>解决顺序</h2>
+<p>先完成原比例短段闭合测试；随后验证可扩展范围的其他编辑器或构建链。若仍沿用 Mapeditor，需要连同地形洞、道路物理范围、空间树、可见性分区、贴图映射、摄像机和赛道跟踪边界一起重建。用全圈低模先测最远端掉落、错误复位和计圈，再装整城。</p>
+<p>社区勒芒发布描述约 13.6 km，说明长赛道值得继续验证；赛道长度和空间占地是不同指标，其已知碰撞问题也说明“能进图”不等于完整比赛可用。该案例不能证明当前 Portimão 生成器无需修改。[R17]</p>
+<p>Pajko’s Track Editor 0.9.5 被作者描述为另一套可创建和导入赛道的 WIP 工具，可作为范围验证候选；其汕头全尺寸、任意 GLB 与当前 build 兼容性尚未本机验证。[R18]</p></section>
+<section><h1>六  建筑与纹理如何复用</h1>
+<h2>优先导入最能代表汕头的资产</h2>
+<p>首轮只选一栋骑楼、一处海滨路建筑和带透明叶片的树，检查体量、朝向、色彩、法线、玻璃与远景切换。成功后按街段扩展。不要把整座城市合成一个 GLB：大对象、材质过多、碰撞包围盒和显存常驻都会妨碍驾驶与性能。</p>
+<table><tr><th>现有内容</th><th>转换动作</th><th>验收重点</th></tr><tr><td>原生 .blend 与 GLB</td><td>应用变换；静态几何分块；导出无 Draco 的 GLB</td><td>米制、地面原点、朝向</td></tr><tr><td>墙面与中文招牌</td><td>保留可读字形；必要时合并材质或烘焙贴图</td><td>驾驶距离清晰、无拉伸</td></tr><tr><td>PBR 与玻璃</td><td>使用目标支持的基础颜色、法线、金属粗糙度与透明模式</td><td>与原件对照颜色和反射</td></tr><tr><td>植物与围网</td><td>保留 Alpha Clip；低模实例与 LOD</td><td>叶片裁切、双面成本</td></tr><tr><td>路边楼体碰撞</td><td>优先由赛道屏障定义；装饰模型碰撞单独控制</td><td>不侵入道路和维修区</td></tr></table>
+<p>编辑器的自有模型导入已经获得作者游戏测试。其碰撞选项是模型外的盒体，AI 不感知这个盒子；不能把一整个带骑楼通道的街区勾选碰撞，也不能靠它替代道路物理。道路和阻挡边界应与模型外形分别验收。[R07]</p>
+<h2>先按现有工具预算建立样板</h2>
+<p>当前导入文档建议单模型 LOD0 在 5 万三角以内，超过 25 万会拒绝；贴图默认最长边 1024，可配至 2048，自有模型总纹理内存超过 256 MB 会预警。这些是该工具的规则，并非本机显卡或 EGO 的绝对上限。全城应分块、共用贴图并制作 LOD，避免照搬 Godot 的资源预算。[R07]</p>
+<p>Godot 特有的多层材质、程序纹理和反射捕获需要重做或烘焙。EGO 光照与 carrier 场景也会改变观感；复用模型不意味着旧场景截图的色彩、光影和质量原样迁移。</p></section>
+<section><h1>七  道路碰撞与 AI 需要重建</h1>
+<h2>可见路面和实际接触面必须一致</h2>
+<p>用现有中心线与宽度生成道路、路肩、围墙及可驾驶缓冲区；标明沥青、路肩、草地等表面。旧 collision_barriers.json 用作位置参考，不能直接作为 EGO 碰撞文件。检查缝隙、尖锐三角、急弯内侧、路肩外沿和维修区，尤其防止有画面无支撑、车辆穿地或被错误复位。</p>
+<h2>旧赛车线是参考，不是最终 AI</h2>
+<p>原 racing_line.json 由另一套车辆模型使用。F1 25 的车宽、制动、抓地和 AI 决策不同，需要生成对应主线、维修区路线、门点和连接、刹车与弯道数据，并按 F1 2025 赛车调节。自动赛车线生成只能作为起点；窄路会车、首弯拥堵、超车和进站需在游戏中观察。</p>
+<p>Swofty 文档明确列出 AI 门点引用、路线类型和刹车列表的完整性要求，错误可能在开赛时崩溃。它也说明维修区通道参数不变化等问题可能触发 AI 崩溃。因此要保存 ERP 读回检查结果，而非只看 JSON 能解析。[R09]</p>
+<p>Portimão 模板还只有 15 个主路线刹车段，生成器遇到更多弯段会合并；这不等于道路最多只能有 15 个弯。需要核对汕头每个弯的制动点和驾驶辅助，必要时扩展驾驶数据，不能把生成完成等同于 AI 已正确。[R19]</p>
+<table><tr><th>竞赛数据</th><th>必须完成的内容</th></tr><tr><td>起终点与计圈</td><td>首尾闭合、顺向门点、计时分段、切弯与无效圈判定</td></tr><tr><td>发车格与维修区</td><td>2025 目标 20 车；车轮支撑、车身净距、维修位、限速及出入口</td></tr><tr><td>DRS 与比赛区域</td><td>按路线独立设置；不得照搬模板的区间与安全车触发位置</td></tr><tr><td>AI 与调校</td><td>弯道速度、制动、白线通道、进站、超车、退赛及安全车</td></tr><tr><td>车辆策略</td><td>圈数、燃油、轮胎、进站窗口和 AI 圈速，先校准再扩展模式</td></tr></table>
+<p>起始工程假设：先固定白天干地、2025 赛车、计时赛和大奖赛。雨天、夜景、生涯以及 2026 内容各自增加验收，不与首轮样板混在一起。</p></section>
+<section><h1>八  新赛道注册与交付包</h1>
+<h2>一份 ERP 还不足以让游戏识别新赛道</h2>
+<p>Swofty 的安装机制会将新增赛道的数据库数据、资源组和菜单入口关联起来。现代运行时可以注册独立资源组；缺少对应能力时使用的兼容路径有不同槽位限制。应以本机 1.10.6 的实际功能与构建日志为准，不把“无安装槽位限制”理解为游戏可无限加载赛道。[R08]</p>
+<p>当前文档还记录游戏赛道列表最多 64 项，以及旧兼容路径最多启用八条赛道。前者是当前列表容量，并非数据库总行数上限。这是启动器作者记录的当前行为，不是 EA 的稳定接口契约。只新增汕头一条时仍应校验启用总量与 track_code 冲突。[R08]</p>
+<h2>建议的目标结构</h2>
+<table><tr><th>包内内容</th><th>作用</th></tr><tr><td>swofty.json</td><td>稳定 addon ID、版本、游戏兼容性、依赖与操作清单</td></tr><tr><td>track/manifest.json</td><td>shantou 等唯一赛道代码、基础数据克隆与覆盖项</td></tr><tr><td>track/shantou.erp</td><td>世界、几何、道路物理与 AI 等目标资源</td></tr><tr><td>assets/track.json</td><td>track.add，以及需要的语言和数据库操作</td></tr><tr><td>mipmaps 与 ui</td><td>贴图、缩略图、国旗、小地图及放置参数</td></tr><tr><td>说明与校验</td><td>安装/卸载、版本矩阵、SHA-256、已测与未测项、素材来源</td></tr></table>
+<p>“汕头街道赛道”需要独立名称和城市信息。文档推荐 track.add 配合 lang.set 和 db.set；只克隆基础赛道会留下它的名字。还需确认 2025 实际读取的数据集，避免只改 f1_2025 却漏了基础 f1 的显示与比赛数据。[R10]</p>
+<p>交付时以自有赛道资源、转换成果和依赖说明为主；carrier 和原游戏文件的获取遵循各自作者说明。使用现有 Portimão 基包时优先复用共享副本，不随每个街段再打包一份。发布前检查授权范围，工具开源许可不能自动覆盖游戏和第三方素材。[R11]</p></section>
+<section><h1>九  分阶段实施与验收</h1>
+<table><tr><th>阶段</th><th>交付内容</th><th>通过条件</th></tr><tr><td>A</td><td>独立测试环境与样板</td><td>固定本机 build 和启动器；基础赛道可运行，日志与恢复正常</td></tr><tr><td>B</td><td>海滨路原比例样板</td><td>保留原段，明确标注人工测试回路；人工连续 3 圈、无掉落、计圈与首弯正确</td></tr><tr><td>C</td><td>整圈低模技术版</td><td>原比例 9.96 km；最远端可驾驶；全程碰撞与计圈有效，地形和范围阻塞闭合</td></tr><tr><td>D</td><td>汕头分段美术</td><td>骑楼与海滨地标、招牌、植被逐段导入；驾驶视角和 LOD 合格</td></tr><tr><td>E</td><td>20 车大奖赛版</td><td>发车、追逐、进站和完赛稳定；AI 能完整比赛，燃油轮胎可用</td></tr><tr><td>F</td><td>可安装发布版</td><td>新名字、新图标、原赛道仍在；重启、卸载、恢复和版本检查通过</td></tr></table>
+<h2>海滨路样本不能直接用来计圈</h2>
+<p>现有样本含 260 点，覆盖发车前约 222.5 m 至发车后 1,199.6 m，范围约 1,229 × 315 m，是开放路段。技术样板若需要闭合，必须额外设计并标注临时返回段；不能把样本端点直接硬连、改变汕头正式路线，或将测试回路称作整圈成果。[L01]</p>
+<h2>建议验证规模</h2>
+<p>先人工单车，再 1 玩家加 19 AI，最后才叠加天气与其他 Mod。整圈低模阶段建议完成至少两场含进站的 20 车比赛，并覆盖起终点、最远端、路肩和坑道。具体圈数不是质量保证；要记录失败、重现位置和是否修复。</p>
+<p>同一分辨率与画质下记录基础参考和汕头的 FPS、P95 帧耗时、显存、加载时间与卡顿点，尤其检查旧城密集材质。编辑器预览、无头检查、自动脚本通过均不能代替这些游戏内证据。</p></section>
+<section><h1>十  工作量与风险处理</h1>
+<h2>建议的投入方式</h2>
+<p>首轮以 3 至 5 个实际工作日为调查和技术样板预算，目标是关闭“可运行链路、自有 GLB、计圈、碰撞”四个问题；这是工程估算，不是已完成状态或交付承诺。若缺 carrier、账户下载或需要解决启动器兼容，日历时间会延长。</p>
+<p>全尺寸世界扩展建议单独设置 1 至 2 周的验证窗口。只有整圈低模技术版通过后，才估算整线美术转换。现有资产很多，但没有逐栋转换合格率和性能测量，现阶段无法诚实给出完整精制赛道的固定完成日期。</p>
+<table><tr><th>风险</th><th>影响</th><th>处理</th></tr><tr><td>模板范围</td><td>全圈无法原比例生成</td><td>先验证可扩展编辑器；必要时扩展生成器，禁止静默缩小</td></tr><tr><td>碰撞与空间跟踪</td><td>穿地、重置或崩溃</td><td>地形物理和跟踪边界一起读回并实跑</td></tr><tr><td>模型与材质转换</td><td>外形正确但画面差</td><td>三种代表资产样板；分块、LOD 与材质预算</td></tr><tr><td>AI 与维修区</td><td>能计时但不能比赛</td><td>分层生成路线、调速，实际 20 车与进站测试</td></tr><tr><td>游戏更新或插件冲突</td><td>旧插件导致错误归因</td><td>独立 profile、固定版本与日志，更新后重测</td></tr><tr><td>资源引用被删</td><td>旧贴图或原件失联</td><td>资产级依赖清单；替代验证后再删除旧成果</td></tr></table>
+<h2>明确产品范围</h2>
+<p>Swofty 作者说明 Mod 会话为离线单机并停用 EA AntiCheat，退出后恢复；作者也提示这不等于 EA 对该方式的认可。[R13] 因此本方案按 Windows PC 离线使用评估。旧项目的 Mac、跨平台局域网和自研车辆功能不自动继承为本 Mod 的承诺。</p>
+<p>下一步优先做海滨路技术样板，同时保留原比例全圈。任何工具只提供缩放导入时，都应转入世界扩展验证，而不是把缩小后的赛道当作需求已经实现。</p></section>
+<section><h1>十一  资料来源与适用范围</h1>
+<p>以下均为工具作者、Mod 作者或官方的一手资料。链接可点击；网页内容可能更新。源码限制以 v0.6.0 固定标签为准。相对时间 Today 等不用于推定 Mod 的精确首发日期。</p>
+<p>[R01] <a href="https://www.overtake.gg/downloads/sepang-international-circuit-for-f1-25.87244/">PavelGames  Sepang International Circuit for F1 25</a><br/>独立新增、不替换原赛道以及安装器要求。</p>
+<p>[R02] <a href="https://www.overtake.gg/downloads/kalinago-circuit-fictional.88366/">Zhenix  Kalinago Circuit</a><br/>外部自制赛道移植、独立赛道及 AI 的作者声明。</p>
+<p>[R03] <a href="https://github.com/sticktor/F1MapEditor/releases/tag/v0.6.0">F1MapEditor 0.6.0 发布页</a><br/>当日最新版和新增功能；发布 2026-11-27 22:39 UTC。</p>
+<p>[R04] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/RELEASE_NOTES.md">F1MapEditor 固定版本发布说明</a><br/>自有模型与 Swofty 优先、EGO 构建目标弃用状态。</p>
+<p>[R05] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/ego-werkzeuge/strecke/importe.py">v0.6.0 importe.py</a><br/>AO 范围、WELT_BEREICH 和旋转缩放逻辑。</p>
+<p>[R06] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/ego-werkzeuge/strecke/pruefregeln.py">v0.6.0 pruefregeln.py</a><br/>Portimão 外地形洞与范围检查；这不是引擎总体上限。</p>
+<p>[R07] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/Mapeditor/docs/own_models_blender.md">Own 3D models from Blender</a><br/>米制、GLB、材质、LOD、纹理与盒体碰撞的适用约束。</p>
+<p>[R08] <a href="https://f1.swofty.net/reference/installing-tracks.html">Swofty  How tracks are installed</a><br/>资源组注册、独立赛道表以及当前兼容路径容量。</p>
+<p>[R09] <a href="https://f1.swofty.net/reference/mods/tracks.html">Swofty  Track packages</a><br/>manifest、copy_from_track、copy_slot 与 AI 数据一致性。</p></section>
+<section><h1>十二  补充来源与本地证据</h1>
+<p>[R10] <a href="https://f1.swofty.net/reference/data/track-names.html">Swofty  A track with its own name</a><br/>track.add、lang.set、db.set 及多数据集名称。</p>
+<p>[R11] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/README.md">F1MapEditor v0.6.0 README</a><br/>carrier 要求、验证模式、已知限制与许可。</p>
+<p>[R12] <a href="https://f1.swofty.net/make/track.html">Swofty  Add a track</a><br/>赛道内容、注册与竞赛数据的总体构成。</p>
+<p>[R13] <a href="https://f1.swofty.net/reference/safety.html">Swofty  Offline play</a>　[R14] <a href="https://f1.swofty.net/reference/restore.html">Backups and recovery</a><br/>离线运行条件与恢复机制；不代表 EA 批准。</p>
+<p>[R15] <a href="https://p2t5r.itch.io/ego-erp-archiver">Petar  Ego ERP Archiver</a><br/>资源容器编辑能力；旧支持列表不能自动证明完整 F1 25 导入链。</p>
+<p>[R16] <a href="https://www.ea.com/sv/games/f1/f1-25/news/f1-25-pc-features">EA SPORTS F1 25 PC Features</a><br/>官方创意工坊用途为车辆调校和控制映射。</p>
+<p>[R17] <a href="https://www.overtake.gg/downloads/circuit-de-la-sarthe-le-mans-24h-for-f1-25-swofty.88513/">YUMIHU  Circuit de la Sarthe</a><br/>约 13.6 km 的社区赛道及尚需改善的碰撞、边界与画面。</p>
+<p>[R18] <a href="https://www.overtake.gg/downloads/pajkos-track-editor.88916/">PavelGames  Pajko’s Track Editor 0.9.5</a><br/>WIP 候选工具；未下载及本机验证，不能据此保证全尺寸转换。</p>
+<p>[R19] <a href="https://github.com/sticktor/F1MapEditor/blob/v0.6.0/ego-werkzeuge/strecke/spiel_welt.py">v0.6.0 spiel_welt.py</a><br/>主路线刹车线数量与过多弯段合并的模板适配逻辑。</p>
+<h2>本地证据位置</h2>
+<p>[L01] F125_Shantou/current-assets.json 与 maintenance/f125-transition-20261128/route-audit.json，当前输入、路线尺寸及 SHA。
+[L02] 同目录 local-f125-evidence.json，游戏清单、版本与已装 addon。
+[L03] 同目录 cleanup-receipt.json 与资产审计摘要；11 月 15 日收据位于 maintenance/ea-shantou-prune-20261115。
+源码核实笔记与快照见同目录 agent_research.md 和 research-source。</p></section></html>

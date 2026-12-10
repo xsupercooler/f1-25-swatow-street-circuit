@@ -1,0 +1,300 @@
+{
+  "schema": "f125.shantou.pit-options/1",
+  "date": "2026-11-28",
+  "status": "B_layout_adopted_current12m_workcopy_not_installed",
+  "current_definition_not_changed": true,
+  "inputs_sha256": {
+    "F125_Shantou/project/track.json": "412b6c1e2511e7ae13c2fff0677c49726b7905a32bc2056ecfdbfd975cf0c6bf",
+    "F125_Shantou/mapeditor/N/definition.json": "a5f7504fd44c7fc1ba41a483ef5771993a6bb85fe492e70d72f5d32691150144",
+    "F125_Shantou/mapeditor/N/derived_centerline.csv": "27292ccf1569fc33acab1c7677554beab2a60a7ebec89172a3a03c516d73bb33",
+    "Shantou_Street_Circuit_Handoff_v2_20261009/Shantou_Street_Circuit_20261009/sources/osm_raw.json": "7713cc134c3c7783ce41f461d251fe249e59147383c83b7418cd7fef027f5dcc",
+    "Shantou_Street_Circuit_Handoff_v2_20261009/Shantou_Street_Circuit_20261009/sources/osm_buildings.geojson": "aae623615dcacce15642eafa794526fe5fede62fbc72f6b7b64ebfd4775d087a"
+  },
+  "geometry_method": "Official Mapeditor0.6 generated neutral mesh; union of projected pit-lane and garage triangles via retained GEOS C API. Areas are polygon intersections, not triangle-centroid estimates.",
+  "land_cover_source": "Retained unrounded OSM raw park polygons, building polygons and mapped coastline. Not cadastral or present-day survey.",
+  "geos_library": "development/.venv/Lib/site-packages/shapely.libs/geos_c-072b7a9224d16d3e4ab2395bb855b2d3.dll",
+  "geos_library_sha256": "7e4d87ccb640eda92f150b7cee178ef13abe282acd36af08f6dca5eddaf931a4",
+  "mapped_dual_carriageway": [
+    {
+      "way": 579995163,
+      "tags": {
+        "bicycle": "no",
+        "foot": "no",
+        "highway": "secondary",
+        "lanes": "2",
+        "motor_vehicle": "yes",
+        "name": "海滨路",
+        "name:en": "Haibin Road",
+        "name:zh": "海滨路",
+        "name:zh-Latn-pinyin": "Hǎibīn Lù",
+        "oneway": "yes",
+        "source": "DigitalGlobe-Premium"
+      }
+    },
+    {
+      "way": 571517879,
+      "tags": {
+        "bicycle": "no",
+        "foot": "no",
+        "highway": "secondary",
+        "lanes": "3",
+        "motor_vehicle": "yes",
+        "name": "海滨路",
+        "name:en": "Haibin Road",
+        "name:zh": "海滨路",
+        "name:zh-Latn-pinyin": "Hǎibīn Lù",
+        "oneway": "yes",
+        "source": "DigitalGlobe-Premium"
+      }
+    }
+  ],
+  "centreline_separation_m": {
+    "min": 10.491444624704735,
+    "median": 11.759246754074695,
+    "max": 13.12189883889619
+  },
+  "tool_parameter_limits": {
+    "pit_width": "Definition validates finite>0, no physical minimum; this does not establish FIA or crew safety",
+    "minimum_effective_boxes": 11,
+    "garage_spacing_m": 13.2,
+    "extra_garage_reservation": "One MyTeam module,12 total modules in158.4m",
+    "min_entry_run_m": 25,
+    "min_lateral_transition_m": 40,
+    "minimum400m_candidate_length_formula_m": 381.6,
+    "2m_gap_note": "Explicit gap2m is preserved; automatic short-lane shrink lower bound is min(input,10m), not a hard minimum10m."
+  },
+  "options": [
+    {
+      "id": "A",
+      "title": "海侧比赛道＋城市侧紧凑维修区",
+      "entry_before_m": 250,
+      "exit_after_m": 150,
+      "pit_side": "links",
+      "sea_carriageway_main": true,
+      "description": "Main straight body uses the actual mapped southern3-lane centreline;140m lateral blends at the two ends preserve existing canonical corner geometry.8m pit lane uses the northern side,8m generated garages extend farther cityward. Gate-front longitudinal station retained; start centre shifts laterally and needs explicit review.",
+      "status": "unadopted_candidate_only",
+      "canonical_main_route_file_modified": false,
+      "start_same_gate_longitudinal_position": true,
+      "exact_canonical_start_coordinate_retained": false,
+      "candidate_start_wgs84": [
+        116.67893845212876,
+        23.35344258492737
+      ],
+      "start_lateral_move_m": 11.09480470068162,
+      "pit_interval_signed_from_gate_start_m": [
+        -250,
+        150
+      ],
+      "longitudinal_length_m": 400,
+      "garage_row_length_m": 158.4,
+      "garage_note": "11 pit boxes with13.2m spacing; official generator reserves one extra MyTeam garage:12 modules158.4m. Preserve this footprint.",
+      "cross_section": {
+        "race_width_m": 12,
+        "gap_road_edge_to_pit_near_edge_m": 2,
+        "pit_lane_m": 8,
+        "garage_depth_m": 8,
+        "total_main_road_to_garage_back_m": 30,
+        "pit_outer_reach_from_main_center_m": 24,
+        "garage_outer_wall_thickness_m": 0.3,
+        "extra_outer_barrier_setback_m": 2.0,
+        "status": "Author-planned widths; no measured road or physical safety acceptance",
+        "total_including_garage_outer_wall_m": 30.3,
+        "outer_barrier_note": "Extra2m behind garage and0.4m barrier thickness remain in actual generated mesh; not hidden in30m core width."
+      },
+      "tool_generated": {
+        "exit_code": 0,
+        "derived_lap_length_m": 6341.859474128699,
+        "pit_box_count": 11,
+        "pit_lane_actual_length_m": 463.8018785972806,
+        "stdout": "maintenance/f125-production-20261128/pit-layout-A-generator.stdout.txt",
+        "warning_text": "Shantou Pit Option A: 6341.9 m, 31 Kurven, Runde 2:33.548\r\n97814 Dreiecke; Berechnung 10.78 s; Ausgabe: D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\A\\generated\r\nWarnung: links: less than 2.0 m of space to the next part of the track at 55 stations (barrier set to minimum distance)\r\nWarnung: Pit lane: not enough space beside the track at 18 stations (may overlap another part of the track)\r\nWarnung: rechts: less than 2.0 m of space to the next part of the track at 43 stations (barrier set to minimum distance)\r\nWarnung: Nur 0 geeignete DRS-Gerade(n) statt 1 gefunden\r\n"
+      },
+      "mapped_land_cover_overlap_m2": {
+        "people_square": 1021.7846195320536,
+        "other_park": 0.0,
+        "building": 0.0
+      },
+      "individual_conflicts": [
+        {
+          "id": "way/527201447",
+          "name": "人民广场",
+          "category": "people_square",
+          "area_m2": 1021.7846195320536
+        }
+      ],
+      "pit_box_centres_in_people_square": 0,
+      "footprint_nearest_mapped_coastline_m": 38.54497466552647,
+      "component_areas_m2": {
+        "asphalt": 16421.43831505004,
+        "boxengasse": 4222.598479305742,
+        "gebaeude": 1314.675832440323,
+        "mauer": 1277.8683160947608
+      },
+      "official_mesh_world_xz_min": [
+        -622.3179931640625,
+        -704.7405395507812
+      ],
+      "official_mesh_world_xz_max": [
+        729.6614990234375,
+        719.2071533203125
+      ],
+      "overlay_png": "F125_Shantou/project/pit-options/A/footprint-overlay.png",
+      "unknowns": [
+        "Selected carriageway/kerb/median clear widths and gates not surveyed",
+        "Observed seafront trees/grass/walkway have no complete OSM area boundary; zero mapped overlap is not free land",
+        "A needs real cross-carriageway intersection re-fillet and explicit lateral start review; B negative exit-before-line works in generator but race/pit AI still untested",
+        "8m lane and8m temporary garages are compact author design; crew, two cars, equipment, fire access and20-car actual pit operations untested"
+      ],
+      "template_mesh_bounds_fit_20m_edge_reserve": true,
+      "unmeasured_carriageway_envelope_sensitivity": {
+        "status": "assumption_only_not_measured_green_land_area",
+        "scenarios": [
+          {
+            "assumed_each_lane_width_m": 3.0,
+            "assumed_city_carriageway_m": 6.0,
+            "assumed_sea_carriageway_m": 9.0,
+            "garage_outside_assumed_both_carriageways_m2": 1314.6758324403238,
+            "pit_and_garage_outside_assumed_both_carriageways_m2": 2162.4877895703016
+          },
+          {
+            "assumed_each_lane_width_m": 3.75,
+            "assumed_city_carriageway_m": 7.5,
+            "assumed_sea_carriageway_m": 11.25,
+            "garage_outside_assumed_both_carriageways_m2": 1314.6758324403238,
+            "pit_and_garage_outside_assumed_both_carriageways_m2": 1806.8880059579844
+          }
+        ],
+        "meaning": "Outside these illustrative centreline buffers identifies required off-road/median/kerb verification. It is NOT an observed grass/walkway polygon or a licence to occupy it."
+      },
+      "review_conclusion": "Not a square-avoiding solution: requires about1022m2 of mapped People Square footprint despite0 pit-box centres inside. Gate-front centre shifts11.1m seaward; city/sea blends and main-straight/DRS need refinement. Do not adopt silently.",
+      "validation_notes": [
+        "400m is longitudinal entry-to-exit budget along main; generated pit spline is about460–464m and must be assessed separately for AI/timing.",
+        "A official generator reports0 automatic DRS candidates; lateral fit and long-straight curvature need redesign before recommendation.",
+        "Both inherit unresolved track-side distance warnings; generation success is not collision/AI/race acceptance."
+      ],
+      "additional_context_barriers_vs_square_m2": 70.73664181605903,
+      "pit_garage_plus_context_barrier_vs_square_m2": 1092.5212613804806,
+      "overlap_scope": "Main table counts union of pit asphalt and garage projections, not rear working reserve. Context barriers shown separately include the unchanged main road's barriers; no zero-conflict claim is made for unmeasured green/path land."
+    },
+    {
+      "id": "B",
+      "title": "保留比赛道，海侧维修区西移",
+      "entry_before_m": 680,
+      "exit_after_m": -280,
+      "pit_side": "rechts",
+      "sea_carriageway_main": false,
+      "description": "400m pit before the line, on the sea/right side of western seafront. Canonical main and start stay unchanged; pit uses the opposite sea carriageway and compact garages extend toward the observed grass/tree/walkway strip. No mapped green boundary or measured kerb clearance exists. Negative exit-after-start means exit280m before the line, tested with official generator.",
+      "status": "unadopted_candidate_only",
+      "canonical_main_route_file_modified": false,
+      "start_same_gate_longitudinal_position": true,
+      "exact_canonical_start_coordinate_retained": true,
+      "candidate_start_wgs84": [
+        116.67892737870395,
+        23.3535416845493
+      ],
+      "start_lateral_move_m": 0.0,
+      "pit_interval_signed_from_gate_start_m": [
+        -680,
+        -280
+      ],
+      "longitudinal_length_m": 400,
+      "garage_row_length_m": 158.4,
+      "garage_note": "11 pit boxes with13.2m spacing; official generator reserves one extra MyTeam garage:12 modules158.4m. Preserve this footprint.",
+      "cross_section": {
+        "race_width_m": 12,
+        "gap_road_edge_to_pit_near_edge_m": 2,
+        "pit_lane_m": 8,
+        "garage_depth_m": 8,
+        "total_main_road_to_garage_back_m": 30,
+        "pit_outer_reach_from_main_center_m": 24,
+        "garage_outer_wall_thickness_m": 0.3,
+        "extra_outer_barrier_setback_m": 2.0,
+        "status": "Author-planned widths; no measured road or physical safety acceptance",
+        "total_including_garage_outer_wall_m": 30.3,
+        "outer_barrier_note": "Extra2m behind garage and0.4m barrier thickness remain in actual generated mesh; not hidden in30m core width."
+      },
+      "tool_generated": {
+        "exit_code": 0,
+        "derived_lap_length_m": 6342.101152221527,
+        "pit_box_count": 11,
+        "pit_lane_actual_length_m": 460.472907693433,
+        "stdout": "maintenance/f125-production-20261128/pit-layout-B-generator.stdout.txt",
+        "warning_text": "Shantou Pit Option B: 6342.1 m, 30 Kurven, Runde 2:33.819\r\n97828 Dreiecke; Berechnung 8.46 s; Ausgabe: D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\B\\generated\r\nWarnung: links: less than 2.0 m of space to the next part of the track at 54 stations (barrier set to minimum distance)\r\nWarnung: rechts: less than 2.0 m of space to the next part of the track at 42 stations (barrier set to minimum distance)\r\nWarnung: Pit lane: not enough space beside the track at 13 stations (may overlap another part of the track)\r\n"
+      },
+      "mapped_land_cover_overlap_m2": {
+        "people_square": 0.0,
+        "other_park": 0.0,
+        "building": 0.0
+      },
+      "individual_conflicts": [],
+      "pit_box_centres_in_people_square": 0,
+      "footprint_nearest_mapped_coastline_m": 15.229974190850369,
+      "component_areas_m2": {
+        "asphalt": 16413.22234297752,
+        "boxengasse": 4212.104427371591,
+        "gebaeude": 1314.6398971178296,
+        "mauer": 1277.218869351697
+      },
+      "official_mesh_world_xz_min": [
+        -622.3187255859375,
+        -704.7368774414062
+      ],
+      "official_mesh_world_xz_max": [
+        729.6768798828125,
+        719.0970458984375
+      ],
+      "overlay_png": "F125_Shantou/project/pit-options/B/footprint-overlay.png",
+      "unknowns": [
+        "Selected carriageway/kerb/median clear widths and gates not surveyed",
+        "Observed seafront trees/grass/walkway have no complete OSM area boundary; zero mapped overlap is not free land",
+        "A needs real cross-carriageway intersection re-fillet and explicit lateral start review; B negative exit-before-line works in generator but race/pit AI still untested",
+        "8m lane and8m temporary garages are compact author design; crew, two cars, equipment, fire access and20-car actual pit operations untested"
+      ],
+      "template_mesh_bounds_fit_20m_edge_reserve": true,
+      "unmeasured_carriageway_envelope_sensitivity": {
+        "status": "assumption_only_not_measured_green_land_area",
+        "scenarios": [
+          {
+            "assumed_each_lane_width_m": 3.0,
+            "assumed_city_carriageway_m": 6.0,
+            "assumed_sea_carriageway_m": 9.0,
+            "garage_outside_assumed_both_carriageways_m2": 1256.8662855228488,
+            "pit_and_garage_outside_assumed_both_carriageways_m2": 1465.9392337636966
+          },
+          {
+            "assumed_each_lane_width_m": 3.75,
+            "assumed_city_carriageway_m": 7.5,
+            "assumed_sea_carriageway_m": 11.25,
+            "garage_outside_assumed_both_carriageways_m2": 1078.6749207354483,
+            "pit_and_garage_outside_assumed_both_carriageways_m2": 1149.8083664245178
+          }
+        ],
+        "meaning": "Outside these illustrative centreline buffers identifies required off-road/median/kerb verification. It is NOT an observed grass/walkway polygon or a licence to occupy it."
+      },
+      "review_conclusion": "Preferred site-verification option, conditional on explicit seafront green/walkway adaptation. Main route/start preserved; no mapped square/building overlap. Garages extend beyond illustrative sea-carriageway widths and need measured kerbs, trees, path and shore verification. No adoption.",
+      "validation_notes": [
+        "400m is longitudinal entry-to-exit budget along main; generated pit spline is about460–464m and must be assessed separately for AI/timing.",
+        "A official generator reports0 automatic DRS candidates; lateral fit and long-straight curvature need redesign before recommendation.",
+        "Both inherit unresolved track-side distance warnings; generation success is not collision/AI/race acceptance."
+      ],
+      "additional_context_barriers_vs_square_m2": 90.33801375014684,
+      "pit_garage_plus_context_barrier_vs_square_m2": 90.33801375014684,
+      "overlap_scope": "Main table counts union of pit asphalt and garage projections, not rear working reserve. Context barriers shown separately include the unchanged main road's barriers; no zero-conflict claim is made for unmeasured green/path land."
+    }
+  ],
+  "rejected_city_side_west_shift": "F125_Shantou/project/pit-options/rejected-city-side-west.json; square0 but3 mapped buildings overlap1464.4m2, no demolition authorised.",
+  "streetview_evidence": {
+    "path": "F125_Shantou/reference/observations/20261128-haibin-south-gate.json",
+    "capture_date": "2023-07",
+    "observed": "Median metal divider, multiple vehicle lanes, sea-side grass/tree row/walkway, square fence/palms. No measured widths or exact camera coordinate."
+  },
+  "game_modified": false,
+  "pit_option_adopted": false,
+  "conclusion": "A still occupies mapped square; moving city-side pits west hits3 buildings and was excluded. B sea-side west shift is the next site-verification candidate, requiring explicit use/adaptation of the unmapped but observed waterfront green/path strip. Neither adopted.",
+  "official_source_pins": {
+    "definition.py": "9959068f7dd92d5c72410cd6312728357579883114b8baa9ed8b731ff4a550d2",
+    "querprofil.py": "a8fa2162c45ab4f5f141521ad44528695ca2ca5787fcdbe248b905fab7d35603"
+  },
+  "current_adoption": "adoption.json",
+  "width_basis": "12m greybox seafront; real outer-kerb width audit pending, asymmetric sea-side widening must reflow pit/garages"
+}

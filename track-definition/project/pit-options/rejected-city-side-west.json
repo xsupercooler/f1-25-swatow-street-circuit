@@ -1,0 +1,91 @@
+{
+  "id": "B",
+  "title": "保留比赛道，维修区西移",
+  "entry_before_m": 680,
+  "exit_after_m": -280,
+  "sea_carriageway_main": false,
+  "description": "400m pit before the line, along western seafront. Canonical main and start stay unchanged; generated garage row moves west of the mapped square. Negative exit-after-start means exit280m before the line, tested with official generator.",
+  "status": "rejected_city_side_west_shift_building_conflicts",
+  "canonical_main_route_file_modified": false,
+  "start_same_gate_longitudinal_position": true,
+  "exact_canonical_start_coordinate_retained": true,
+  "candidate_start_wgs84": [
+    116.67892737319265,
+    23.3535417308844
+  ],
+  "start_lateral_move_m": 0.0,
+  "pit_interval_signed_from_gate_start_m": [
+    -680,
+    -280
+  ],
+  "longitudinal_length_m": 400,
+  "garage_row_length_m": 158.4,
+  "garage_note": "11 pit boxes with13.2m spacing; official generator reserves one extra MyTeam garage:12 modules158.4m. Preserve this footprint.",
+  "cross_section": {
+    "race_width_m": 12,
+    "gap_road_edge_to_pit_near_edge_m": 2,
+    "pit_lane_m": 8,
+    "garage_depth_m": 8,
+    "total_main_road_to_garage_back_m": 30,
+    "pit_outer_reach_from_main_center_m": 24,
+    "status": "Author-planned widths; no measured road or physical safety acceptance"
+  },
+  "tool_generated": {
+    "exit_code": 0,
+    "derived_lap_length_m": 6342.101152221527,
+    "pit_box_count": 11,
+    "pit_lane_actual_length_m": 463.7467929855705,
+    "stdout": "maintenance/f125-production-20261128/pit-layout-B-generator.stdout.txt",
+    "warning_text": "Shantou Pit Option B: 6342.1 m, 30 Kurven, Runde 2:33.819\r\n97846 Dreiecke; Berechnung 8.95 s; Ausgabe: D:\\Codex\\RacingGame\\F125_Shantou\\project\\pit-options\\B\\generated\r\nWarnung: links: less than 2.0 m of space to the next part of the track at 54 stations (barrier set to minimum distance)\r\nWarnung: Pit lane: not enough space beside the track at 21 stations (may overlap another part of the track)\r\nWarnung: rechts: less than 2.0 m of space to the next part of the track at 42 stations (barrier set to minimum distance)\r\n"
+  },
+  "mapped_land_cover_overlap_m2": {
+    "people_square": 0.0,
+    "other_park": 0.0,
+    "building": 1464.407352246896
+  },
+  "individual_conflicts": [
+    {
+      "id": "way/568896268",
+      "name": "OSM建筑",
+      "category": "building",
+      "area_m2": 478.4734589559658
+    },
+    {
+      "id": "way/572662028",
+      "name": "OSM建筑",
+      "category": "building",
+      "area_m2": 260.90547679611404
+    },
+    {
+      "id": "way/1069451083",
+      "name": "OSM建筑",
+      "category": "building",
+      "area_m2": 748.2155655342065
+    }
+  ],
+  "pit_box_centres_in_people_square": 0,
+  "footprint_nearest_mapped_coastline_m": 47.5300014584316,
+  "component_areas_m2": {
+    "asphalt": 16413.22234297752,
+    "boxengasse": 4220.934801514998,
+    "gebaeude": 1314.8001505278235,
+    "mauer": 1277.8149002666137
+  },
+  "official_mesh_world_xz_min": [
+    -622.3187255859375,
+    -704.7368774414062
+  ],
+  "official_mesh_world_xz_max": [
+    729.6768798828125,
+    719.0970458984375
+  ],
+  "overlay_png": "F125_Shantou/project/pit-options/B/footprint-overlay.png",
+  "unknowns": [
+    "Selected carriageway/kerb/median clear widths and gates not surveyed",
+    "Observed seafront trees/grass/walkway have no complete OSM area boundary; zero mapped overlap is not free land",
+    "A needs real cross-carriageway intersection re-fillet and explicit lateral start review; B negative exit-before-line works in generator but race/pit AI still untested",
+    "8m lane and8m temporary garages are compact author design; crew, two cars, equipment, fire access and20-car actual pit operations untested"
+  ],
+  "template_mesh_bounds_fit_20m_edge_reserve": true,
+  "reason": "Avoids square but intersects3 existing mapped building footprints; no demolition or landmark movement authorised."
+}

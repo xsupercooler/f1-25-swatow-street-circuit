@@ -1,0 +1,330 @@
+{
+  "models": [
+    {
+      "batches": 17,
+      "id": "OSM_way_573786074",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_573786074_lod0.scn",
+      "scene_sha256": "e7dea0f479853d37983f915724e2c9b9b2c9aae30b4fb1287036dd9ec2bbff42",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "e662e5b7800c257e11bad0171022ff61c3c82084f44afa082358fb98e57e17be",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 1448
+    },
+    {
+      "batches": 17,
+      "id": "OSM_way_573786074",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_573786074_lod1.scn",
+      "scene_sha256": "700926f26300d8270f4a1aa622054ad446677915f2c1043c41896d02ddc3a7b9",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "fcec7b78afce12c468b228d5fcad8aa9592c791b8caada4ff508646cf60da6d6",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 1376
+    },
+    {
+      "batches": 16,
+      "id": "OSM_way_575546363",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546363_lod0.scn",
+      "scene_sha256": "b2c0464b28e68578d74ef8b80310ec039c56765f2ccf4247f0d2c524758c83e5",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "327c1d39f594c74f36d08b83d213692e3ea1ace07b1d1ebfd4a9a12f246e2e5c",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 7612
+    },
+    {
+      "batches": 16,
+      "id": "OSM_way_575546363",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546363_lod1.scn",
+      "scene_sha256": "caae4b0214e58718dd6a17e8bf621cbd6147977a4a312323f0038a96916b943d",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "2a0b8440966a349b0daea4511b404f90368b32fb416073070d0d0583109b232c",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 7516
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546375",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546375_lod0.scn",
+      "scene_sha256": "d36ab390a08e125beeab758592fc398672e1582bd959585cc5555d33dad59ec8",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "ef6f52a4cfae2e249e541c9d39d5cdd8ea8da19d144d1d211e7b07c667ed12b2",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 24428
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546375",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546375_lod1.scn",
+      "scene_sha256": "df04355ccf15ac3f2dce40ac4459f348a659a4d3e762617adb3b0934e9d46194",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "d1bee015734807624c8ee0b89831e3a9eb0f403be6daf0b2f4501478c7232d3a",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 12188
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546384",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546384_lod0.scn",
+      "scene_sha256": "bc4c5f20fad5e1755e97ce5d88762cee8ca542d81fefdee1f8b444dfe74037ef",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "72ab999d812a3351801444e0ad2e03632e7d4097bc5dc5424b0cb976b2a8698d",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 16496
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546384",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546384_lod1.scn",
+      "scene_sha256": "ef087f5c08d9032839aee16f17b836976917a8cbaca6dfd99592323dbf6a04e3",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "124575c93afba772d2696fa84dedf2f141c0b55a49d11583b962de074581c086",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 7808
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546386",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546386_lod0.scn",
+      "scene_sha256": "dbbbca46476fc185d2a8ca2a9bd2ba3280927ebbc47bbb279858b2eccfbe6b5e",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "2f62e315fcaddf54a1ea534ed0bdf33d368ea1f0ae45345a2dc904e26263528d",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 16720
+    },
+    {
+      "batches": 18,
+      "id": "OSM_way_575546386",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_575546386_lod1.scn",
+      "scene_sha256": "50637fc46cc02138cf1cca7d874174a2a1aa8f681c1dca72f1bea312509e7cae",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "308edd2746f896da590417033cfddfcfcbf3ad57aa89f373e2c20b2d42ffb754",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 8044
+    },
+    {
+      "batches": 9,
+      "id": "OSM_way_571889764",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_571889764_lod0.scn",
+      "scene_sha256": "d466a07f0d227078686e91277a439b5d1743ec4a00666382865234932bf9d42f",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "a5cd156c38ebbde2f7e035163f26895e819b8d8441448394365ecab9ae010611",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 4900
+    },
+    {
+      "batches": 9,
+      "id": "OSM_way_571889764",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_571889764_lod1.scn",
+      "scene_sha256": "0388dfde0f645e4a7ddbbc26fc9340ae13b623cb34300be9f0134d4a05c11857",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "800c63a08724eb173969b45eceee2f61fd1ca1b3e4ce561b08bb3172d6cea291",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 3952
+    },
+    {
+      "batches": 11,
+      "id": "OSM_way_572832858",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572832858_lod0.scn",
+      "scene_sha256": "228454e9717989faef5bb372bd80af704ff27eda1f119cff2d3735766e768e58",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "b562d55f98a04db136500f12c5569a1d8c1479699cd51e89944ba8a69c96ab58",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 9811
+    },
+    {
+      "batches": 11,
+      "id": "OSM_way_572832858",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572832858_lod1.scn",
+      "scene_sha256": "a94720cecdb73d16c13706722ba2d33c075448582415a61c0f8c2eacbceb6e59",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "15133c409953ad098975fd26aa89f838cc0a31a17eff8aa3547da1b29e150c5f",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 6523
+    },
+    {
+      "batches": 10,
+      "id": "OSM_way_572764951",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572764951_lod0.scn",
+      "scene_sha256": "848b5b81f1816543fdeb56ed567ce6d5bc0edfc6116e4278ce57d5e0a00d94cd",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "57d2b46465cb85a76374da818564b170dd1166f6d3ba64332a50d6d3afbe0821",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 10700
+    },
+    {
+      "batches": 10,
+      "id": "OSM_way_572764951",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572764951_lod1.scn",
+      "scene_sha256": "1f030e97a8dbfef34c2269b6010515954b8790e04d8f47b79279fea1a8d43f4c",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "eae0984122049e31c7103455ec2fc563253fcdfe32a849f50e7cefc4dadbd25d",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 7304
+    },
+    {
+      "batches": 12,
+      "id": "OSM_way_572764953",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572764953_lod0.scn",
+      "scene_sha256": "5880191c0bf34d6fbd4c854a9dc5c2e8280a5f74973037b34ccb7f99a669891e",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "8cbc608d1b973d011c9276566ad3ad5be91feafdf554ab095d1e5c3c81f302d3",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 20184
+    },
+    {
+      "batches": 12,
+      "id": "OSM_way_572764953",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_572764953_lod1.scn",
+      "scene_sha256": "a6860390ba0b5f7612a8b58c4d73284774280403b1e85ba59b2d48472f081e36",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "c304bccb3aa9fffa1301c571bd7fd0d0d596f8a9c6cc81b62c267f3cfa39bd16",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 10619
+    },
+    {
+      "batches": 8,
+      "id": "OSM_way_570881988",
+      "lod": 0.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_570881988_lod0.scn",
+      "scene_sha256": "7aa3f0d316e10b8128364e139e265b56776d45331482ac2fa88afe899e2d1a7d",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "4bb4cd57db57e3466c828bb900c0614fae5777365203f90fc16808c47eba5325",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 4208
+    },
+    {
+      "batches": 8,
+      "id": "OSM_way_570881988",
+      "lod": 1.0,
+      "scene": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/OSM_way_570881988_lod1.scn",
+      "scene_sha256": "384c8316ea2e71a7c2151c9c88d8532f5d54a693796ff92f90ac263b869f5d03",
+      "source_geometry_bounds_uv_and_pose_held": true,
+      "source_materials_sha256": "b7b561ff397a85a1bdf5f66f966efe489aa446c57e40549d29058f276bd157fe",
+      "source_pbr_and_base_pixels_held": true,
+      "triangles": 3524
+    }
+  ],
+  "new_native_textures_created": 6,
+  "no_authored_source_edits": true,
+  "passed": true,
+  "scope": "Native packed-scene and mip/texture roundtrip; source base pixels, geometry, UVs, local poses and batches held. Full-world visual/integration pending.",
+  "shared_native_textures": 11,
+  "textures": [
+    {
+      "base_sha256": "2ac96d0181598cf3527568ade74f16c4dde30629d54375b5c345b925843dc18e",
+      "height": 1254.0,
+      "mipmaps": 10.0,
+      "native_mips_sha256": "dca542ea63708231346d7086bfb5823fe0bdb751b972e57a4cc1c0680762c94f",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_first/texture_03.res",
+      "width": 1254.0
+    },
+    {
+      "base_sha256": "14e608fb965efed5dccc7bded75e2891fc8803ea5050c55fa174ec6680ee0fda",
+      "height": 600.0,
+      "mipmaps": 9.0,
+      "native_mips_sha256": "8ca0e852e7af57295780edfed7324f86fdc3502855ce369eebc10f746cf0f2a2",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_third/texture_11.res",
+      "width": 1000.0
+    },
+    {
+      "base_sha256": "b4158c01a3697c46c776dc0635ff45e83bbe33234061fac96858fc90f9e7596f",
+      "height": 600.0,
+      "mipmaps": 9.0,
+      "native_mips_sha256": "3242e8c7cc50e5894221b79349e4ba1fd7fbd31a405726468375d6a4a38cdda2",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_third/texture_12.res",
+      "width": 1000.0
+    },
+    {
+      "base_sha256": "551f3276035c76cd83a9ead920663df3fe2c2cfccbfcccc7fe2ee14d76c06bd0",
+      "height": 600.0,
+      "mipmaps": 9.0,
+      "native_mips_sha256": "8f40aa3fcbf7ac30d5a5bad0489b9ec48657971dd8ce1f86346991229812fad4",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_third/texture_13.res",
+      "width": 1000.0
+    },
+    {
+      "base_sha256": "fbcf7472a35ae5bfca29504861950a0ac567e95625eb86a7d693ea85648ed2e5",
+      "height": 600.0,
+      "mipmaps": 9.0,
+      "native_mips_sha256": "edf7f9de045cd4db458593be9156109f3e7b1cd0d32618ef756b0ea9ca46095c",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_third/texture_14.res",
+      "width": 1000.0
+    },
+    {
+      "base_sha256": "53566d573916f0d59b3e64985fb8ac8b9956fa7acecd93a26b4dce13bf24aede",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "50194d6554435caf4106027f91758f45f56b2ca0f8973ed935531febf1567980",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_10.res",
+      "width": 1000
+    },
+    {
+      "base_sha256": "34ca7143037e75dc0c7f7ace3d1458ac7f72e803d2a693e498d7bed35685cf05",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "c95bf372d93d85284035c02c627bd12782444e892ce80010c67858f4becf9721",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_11.res",
+      "width": 1000
+    },
+    {
+      "base_sha256": "e63df487e13c66dc3eb2b81a83a1092f985af0871f698bb552a17301e9a13c1c",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "d382de4d9f5a5dc6f46f144f51e704734b12b5bf8b388f366108de036685e061",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_12.res",
+      "width": 1000
+    },
+    {
+      "base_sha256": "2bb2f4e06e21ba4c398cd7e67d8de99a48af5bbd401555b5c8dd5ad5ec87567a",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "dcf9a85a21ec7bc93640490fd7b3a5a82bf59e3feccac4828d20afd69193672a",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_13.res",
+      "width": 1000
+    },
+    {
+      "base_sha256": "a88d3b88db0cc236cd4da77b0872224b93a49631b4e29f4e1548c52700e1d456",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "7fb106ff7ff78d09d2628f18e9906767d937707158cf7eb983dd825cf72cacf0",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_14.res",
+      "width": 1000
+    },
+    {
+      "base_sha256": "b7c8af2199448c43031a93ca58a05ba7df399720ae9a48b1963ea1001605eaab",
+      "height": 600,
+      "mipmaps": 9,
+      "native_mips_sha256": "6df1ad3d35223d350b5a2c45e57d45871bee783826092b4e9514ea31c2cc80bf",
+      "normal_renormalized_mips": false,
+      "path": "res://content/tracks/shantou/city_asset_batches/20261012_fourth/texture_15.res",
+      "width": 1000
+    }
+  ]
+}
