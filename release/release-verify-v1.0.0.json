@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "version": "1.0.0",
+  "author": "supercooler",
+  "id": "track.shantou_n_dev",
+  "name": "Swatow Street Circuit",
+  "standalone_zero_dependency": true,
+  "requires": [],
+  "erp_path": "D:\\Codex\\RacingGame\\release\\shantou_n_dev.erp",
+  "erp_sha256": "262d3bdf64d32234eed1303e82bc1536fd57884edffd2548eea860ed11f9843e",
+  "erp_bytes": 654083407,
+  "zip_path": "D:\\Codex\\RacingGame\\release\\swatow-street-circuit-v1.0.0.zip",
+  "zip_sha256": "8ba5972470c51c4a626f8f35766c40b0b2f1582d61c1d6a92a62e9eb314468af",
+  "zip_bytes": 1263377216,
+  "traeger_byte_hits_remaining": 0,
+  "official_stock_mips_verified": 751,
+  "shantou_custom_mips": 3361,
+  "meshes_checked": 2069,
+  "empty_draws": 0,
+  "elapsed_s": 3.5
+}

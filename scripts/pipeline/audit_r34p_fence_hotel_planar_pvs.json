@@ -1,0 +1,514 @@
+{
+  "catchfence_count": 24,
+  "catchfence_slot_variants": {
+    "0": {
+      "eaid://environment_package/tracks/shantou_n_dev/stage8/459f038c1d3f4f165ad51a7bd6b25a5d/fence_wire_main_a_04.material": 24
+    },
+    "1": {
+      "eaid://environment_package/tracks/shantou_n_dev/stage8/1c43452d200af6d28384587a41e215b5/core_barr_fence_bend_a_03.material": 23,
+      "eaid://environment_package/tracks/shantou_n_dev/stage8/459f038c1d3f4f165ad51a7bd6b25a5d/fence_wire_main_a_04.material": 1
+    }
+  },
+  "b210_slots": [
+    {
+      "idx": 0,
+      "name": "01",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_01.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 1,
+      "name": "02",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_02.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 2,
+      "name": "03",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_03.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 3,
+      "name": "04",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_04.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 4,
+      "name": "05",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_05.material",
+      "shader": "eaid://shader_package/object_shader/lightmap_object_opaque_windows.nefx2"
+    },
+    {
+      "idx": 5,
+      "name": "06",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_06.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 6,
+      "name": "07",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_07.material",
+      "shader": "eaid://shader_package/object_shader/lightmap_object_opaque_windows.nefx2"
+    },
+    {
+      "idx": 7,
+      "name": "08",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_08.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 8,
+      "name": "09",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_09.material",
+      "shader": "eaid://shader_package/object_shader/lightmap_object_opaque_windows.nefx2"
+    },
+    {
+      "idx": 9,
+      "name": "10",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_10.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 10,
+      "name": "11",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_11.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 11,
+      "name": "12",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_12.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 12,
+      "name": "13",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_13.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 13,
+      "name": "14",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_14.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 14,
+      "name": "15",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_15.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 15,
+      "name": "16",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_16.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 16,
+      "name": "17",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_17.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 17,
+      "name": "18",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_18.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 18,
+      "name": "19",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_19.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    },
+    {
+      "idx": 19,
+      "name": "20",
+      "mat": "eaid://environment_package/tracks/shantou_n_dev/objects/materials/usr_rc03_b210_582929201_20.material",
+      "shader": "eaid://shader_package/object_shader/object_opaque.nefx2"
+    }
+  ],
+  "b210_mesh_rep": [
+    {
+      "lod": 0,
+      "draw_idx": 6,
+      "tris": 20,
+      "uniq_v": 40,
+      "shared_other_draws": [],
+      "u0": [
+        -0.99658203125,
+        -0.6376953125
+      ],
+      "v0": [
+        0.0,
+        0.0
+      ],
+      "u1": [
+        -0.77001953125,
+        0.69873046875
+      ],
+      "v1": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "lod": 0,
+      "draw_idx": 7,
+      "tris": 432,
+      "uniq_v": 864,
+      "shared_other_draws": [],
+      "u0": [
+        -0.9990234375,
+        0.9990234375
+      ],
+      "v0": [
+        0.0,
+        0.0
+      ],
+      "u1": [
+        -0.9990234375,
+        0.9990234375
+      ],
+      "v1": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "lod": 1,
+      "draw_idx": 6,
+      "tris": 20,
+      "uniq_v": 40,
+      "shared_other_draws": [],
+      "u0": [
+        -0.99658203125,
+        -0.6376953125
+      ],
+      "v0": [
+        0.0,
+        0.0
+      ],
+      "u1": [
+        -0.77001953125,
+        0.69873046875
+      ],
+      "v1": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "lod": 1,
+      "draw_idx": 7,
+      "tris": 432,
+      "uniq_v": 864,
+      "shared_other_draws": [],
+      "u0": [
+        -0.9990234375,
+        0.9990234375
+      ],
+      "v0": [
+        0.0,
+        0.0
+      ],
+      "u1": [
+        -0.9990234375,
+        0.9990234375
+      ],
+      "v1": [
+        -1.0,
+        1.0
+      ]
+    }
+  ],
+  "woi_summary": {
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-ai.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-animatedcharacters_pitboard.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-audio_crowd.layer": {
+      "inst_count": 12,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-audio_env.layer": {
+      "inst_count": 38,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-audio_occlusion_next_gen.layer": {
+      "inst_count": 109,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-barriers_dynamic.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-barriers_static.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-braking_boards.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-buildings.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_hero.layer": {
+      "inst_count": 20,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_intro.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_introplacement.layer": {
+      "inst_count": 52,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_pitstop.layer": {
+      "inst_count": 30,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_replay_main.layer": {
+      "inst_count": 117,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_replay_pitbox.layer": {
+      "inst_count": 8,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_replay_safety.layer": {
+      "inst_count": 38,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cameras_spectator.layer": {
+      "inst_count": 2,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cutsceneplacement.layer": {
+      "inst_count": 29,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-cutsceneplacementcareer.layer": {
+      "inst_count": 5,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-decals.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-dressing.layer": {
+      "inst_count": 2082,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-drs.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-dynamic_racing_line.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-fog.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-grandstand-crowd.layer": {
+      "inst_count": 21,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-groundcover.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-lightprobes.layer": {
+      "inst_count": 84,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-lights.layer": {
+      "inst_count": 150,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-marshal-crowd.layer": {
+      "inst_count": 18,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1_26.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1_26_myteam.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1_myteam.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1_previous_myteam.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f1_story.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f2.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_garages_f2_26.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_sponsors.layer": {
+      "inst_count": 2,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_sponsors_pit_limits_f1.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-objects_sponsors_pit_limits_f2.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-offtrack_vehicles.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-podium-crowd.layer": {
+      "inst_count": 13,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-podium.layer": {
+      "inst_count": 16,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-postprocess.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-safety_car.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-sky.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-standing-crowd.layer": {
+      "inst_count": 679,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-terrain.layer": {
+      "inst_count": 2,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-terrain_sponsors.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-timeofday.layer": {
+      "inst_count": 2,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_ai.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_audio.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_audio_corner_assist.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_audio_whoosh_left.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_audio_whoosh_right.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_cannedevent.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_design.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_drl.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_drs.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_game.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackmarkup_xmode.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trackspace.layer": {
+      "inst_count": 1,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trees.layer": {
+      "inst_count": 29,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-trees_distant.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-vehicles.layer": {
+      "inst_count": 62,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-vehicles_current_myteam.layer": {
+      "inst_count": 6,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-vehicles_myteam.layer": {
+      "inst_count": 4,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-vfx.layer": {
+      "inst_count": 35,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-zone_signs_drs_6ec64306a0eb1f26b9c36bedb8489db7.layer": {
+      "inst_count": 0,
+      "flags": {}
+    },
+    "eaid://environment_package/tracks/shantou_n_dev/wep/shantou_n_dev-zone_signs_xmode.layer": {
+      "inst_count": 0,
+      "flags": {}
+    }
+  }
+}
