@@ -4,6 +4,15 @@ All notable changes to **Swatow Street Circuit (`f1-25-swatow-street-circuit`)**
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-13
+
+- **Pit lane.** The entry sign and the configured limit now agree at **80 km/h**. The warning zone has grown from about 62 m to 127 m. The speed restriction begins nearer the gantry and covers 273 m. Revised triggers and a shorter, 50 m pit-exit detection zone aim to reduce false line warnings. Keep inside the marked exit lane when rejoining.
+- **AI and race flow.** AI drivers have more usable road at 528 points on the racing line. Braking, cornering and target times across difficulty levels have been retuned. Both DRS zones now register in a 2025 Grand Prix. The first starts 50 m beyond the final corner’s exit marker. The speed trap and circuit maps have also been updated.
+- **Local landmarks.** The new podium draws on Yingge drumsticks and the Swatow skyline. The Zhongshan Memorial Pavilion has rebuilt tiled roofs, timber latticework, carved railings, stone steps and warmer lantern light. The waterfront lawn now reaches the barrier alongside the promenade.
+- **Day and night.** Revised surface finishes distinguish glass, masonry and painted metal. Car highlights, street lighting and selected shop windows have been rebalanced. This update also fixes torn facades and reversed direction signs, clears a flickering group of waterfront buildings and adds lighting for three recovery cranes.
+- **Driver portraits.** We removed four experimental volumetric spotlights to address black driver silhouettes on the starting grid and results screens. Street lights, building lights and podium lights remain in place.
+- **Rendering.** Revised visibility data, distant geometry, mirror rendering and texture references reduce unnecessary work. We removed 27 unused external texture files from the distribution. Brief changes to individual objects in mirrors may still be visible. Performance varies with the system and graphics settings.
+
 ## [1.0.0] - 2026-12-10
 
 ### Added

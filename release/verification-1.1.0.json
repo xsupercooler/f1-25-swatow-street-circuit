@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "archive": "swatow-street-circuit-v1.1.0.zip",
+  "bytes": 1230080411,
+  "sha256": "b57cf59f86b0f5541b7307b25af0b5c0f14c66475e6e758e80546b6b741869ef",
+  "erp_sha256": "9131a703507f93b440919b38f76d0ed64737f400cdd0b7d46c218d084c95fdbe",
+  "archive_entries": 3343,
+  "custom_mipmaps": 3334,
+  "standalone_zero_dependency": true,
+  "requires": [],
+  "verified": [
+    "Every archive entry passed CRC validation",
+    "Swofty install, verify and file comparison",
+    "Five-lap 2025 Grands Prix at noon and midnight",
+    "Two DRS zones reported, with wing openings measured in both",
+    "Grid and race result portraits checked in daylight and at night"
+  ],
+  "first_drs_m_after_exit_gate_480": 50.01
+}
